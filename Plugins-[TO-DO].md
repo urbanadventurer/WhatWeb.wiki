@@ -49,15 +49,16 @@ These applications are currently allocated for fingerprinting and plugin develop
 ** bcoles **
 
 * SVN
-
-* Update Apache
+* X-Vortech-PHP
+* proxy-agent
+* Update Apache:
               - mod_security
               - mod_perl
               - mod_python
-              - mod_fastcgi/2.4.2
-              - mod_psoft_traffic/0.2
-              - mod_macro/1.1.2 
-              - mod_throttle/3.1.2
+              - mod_fastcgi
+              - mod_psoft_traffic
+              - mod_macro
+              - mod_throttle
 
 * Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search metasploit for the CVE and parse the URL for exploitation.
 
