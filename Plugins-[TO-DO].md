@@ -48,6 +48,17 @@ These applications are currently allocated for fingerprinting and plugin develop
               
 ** bcoles **
 
+* SVN
+
+* Update Apache
+              - mod_security
+              - mod_perl
+              - mod_python
+              - mod_fastcgi/2.4.2
+              - mod_psoft_traffic/0.2
+              - mod_macro/1.1.2 
+              - mod_throttle/3.1.2
+
 * Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search metasploit for the CVE and parse the URL for exploitation.
 
 
@@ -80,13 +91,11 @@ The Danish Interpretation Systems (DIS) CU 6005 Central Unit is a powerful micro
 
 Separate plugins for ease of maintainability and cleaner output.
 
-From `server:` and `Server:` HTTP header.
+From `server:` HTTP header.
 
               - More at [[ShodanHQ|http://www.shodanhq.com/?q=server%3A]] and [[http-stats.com|http://www.http-stats.com/]]
-              - mod_security
               - mod_apreq (also handles mod_apreq2-20090110)
-              - mod_perl
-              - mod_python
+
 
 **Third-Party Addons**
 
@@ -103,7 +112,7 @@ There have been vulnerabilities in third party addons - [[http://jeremiahgrossma
 
 Mostly from seclists and exploit-db. go go go
 
-               - [[4site|http://www.4site.com/]]
+              - [[4site|http://www.4site.com/]]
               - Allomani - E-Store
               - AlstraSoft E-Friends
               - Allomani - Super Multimedia
