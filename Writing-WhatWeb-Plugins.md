@@ -71,39 +71,32 @@ The matches [] array contains a set of ways to match a website to a system.
 
 The methods are:
 
-	* :text			Matches text within the webpage
+	* :text			Matches text within the webpage (case sensitive)
 	* :regexp		A regular expression. Append /i for case insensitive matches
-	* :ghdb			Like a google query
+	* :ghdb			Like a google query (supports intitle, inurl, and filetype)
 	* :md5			MD5 hash of the HTML page
 	* :tagpattern		Pattern of HTML tags
-	* :name			This is the name of the match, and is optional.
 	* :url			The URL has to match this. Used for passive and agressive testing
+	* :status		Matches HTTP status code. 
+	* :name			This is the name of the match, and is optional.
 	* :certainty		Optional, defaults to 100. Values are maybe (25), probably (75) and certain (100).
+
 	* :version		As a string or number this is a version returned when other methods match
-	* :version		As a regular expression, this extracts the version information from the HTML. Also requires :version_regexp_offset=>1
-
-
-If you port a GHDB match, use :ghdb. I usually rewrite the GHDB matches with regular expressions, especially if they require inurl:
-
-Example:
-
-	# http://johnny.ihackstuff.com/ghdb?function=detail&id=1840
-
-	{ :ghdb=>'"Powered by Vsns Lemon" intitle:"Vsns Lemon"' }
-
-Note the GHDB queries are case insensitive, as a Google query is.
-
-Supported GHDB codes are:
-
-	* intitle:
-	* inurl:
-	* filetype:
-
+	* :version		As a regular expression, this extracts the version information from the HTML. Also requires :regexp_offset=>1
+	* :model		As a string or number this is a device model returned when other methods match
+	* :model		As a regular expression, this extracts the device model information from the HTML. Also requires :regexp_offset=>11
+	* :modules		As a string or number this is a web application module returned when other methods match
+	* :modules		As a regular expression, this extracts the web application module information from the HTML. Also requires :regexp_offset=>1
+	* :firmware		As a string or number this is a device firmware version returned when other methods match
+	* :firmware		As a regular expression, this extracts the device firmware version information from the HTML. Also requires :regexp_offset=>1
+	* :filepath		As a string or number this is a file path returned when other methods match
+	* :filepath		As a regular expression, this extracts the file path information from the HTML. Also requires :regexp_offset=>1
+	* :accounts		As a string or number this is a user credential returned when other methods match
+	* :accounts		As a regular expression, this extracts the user credential information from the HTML. Also requires :regexp_offset=>1
 
 Each plugin can access @body, @meta, @status, @base_uri, @md5, @ip and @tagpattern variables. 
 
-Passive tests add matches to the m array, each match is a hash containing the name of the match, probability and more.
-The entire hash is returned with Full output, Brief output returns just the match, :version and :string
+Passive tests add matches to the `m` array. Each match is a hash containing the name of the match, probability and more. The entire hash is returned with Full output. Brief output returns just the match and any associated information, such as :version, :string, :modules, :accounts, etc
 
 To discover the regular expressions to match against, wget about 20-30 examples into the tests/ folder. Be aware that some software can have dramatic variations between versions.
 
@@ -129,17 +122,28 @@ If the software uses a unique phrase (such as `intitle:"Powered by ABC Software"
 
 **HTML Tag Pattern**
 
-Although it's not foolproof, we can use this approach as a final pattern. You can generate a page url pattern easily by using get-pattern script:
+Although it's not foolproof, we can use this approach as a final pattern. You can generate a page URL pattern easily by using get-pattern script:
 
-     #./plugin-development/get-pattern http://www.google.com/
+     $ [[./plugin-development/get-pattern|http://github.com/urbanadventurer/WhatWeb/blob/master/plugin-development/get-pattern]] http://www.google.com/
+
+**GHDB**
+
+If you port a GHDB match, use :ghdb. GHDB matches support the intitle, inurl, and filetype Google codes. For example:
+
+```ruby
+	# http://johnny.ihackstuff.com/ghdb?function=detail&id=1840
+	{ :ghdb=>'"Powered by Vsns Lemon" intitle:"Vsns Lemon"' }
+```
+
+I usually rewrite the GHDB matches with regular expressions, especially if they require `inurl:` Note the GHDB queries are case insensitive, as a Google query is.
 
 
 Resources
 --------------------
 
-* Search ShodanHQ for example software with customer HTTP headers.
+* Search [[ShodanHQ|http://www.shodanhq.com/]] for example software with customer HTTP headers (server, set-cookie, x-powered-by, etc).
 
-* Search Google for unique phrases, titles or URL structures.
+* Search [[Google|http://www.google.com/]] for unique phrases, titles or URL structures.
 
 * Check for demonstration or showcase websites hosted by the vendor.
 
@@ -171,11 +175,10 @@ Passive matches in the `def passive` section require the same regex in both the 
 	# Version Detection # Powered by text
 	def passive
 		m=[]
-		@body =~ /powered by ABC software version ([\d\.]+)/
+		if @body =~ /powered by ABC software version ([\d\.]+)/
 			m << { :version=>@body.scan(/powered by ABC software version ([\d\.]+)/) }
 		end
 		m
-	end
 	end
 ```
 
@@ -184,4 +187,4 @@ If the two regular expressions differ then the plugin will fail.
 
 **lrn2regexp**
 
-Learn it, Live it, Love it http://www.rubular.com/
+Learn it, Live it, Love it [[http://www.rubular.com/|http://www.rubular.com/]]
