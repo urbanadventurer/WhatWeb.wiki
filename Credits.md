@@ -25,6 +25,8 @@ A [[Snort IDS rule for WhatWeb|http://article.gmane.org/gmane.comp.security.ids.
 
 [[WhatWeb has been Integrated Into Backtrack|http://www.backtrack-linux.org/forums/tool-requests/2582-whatweb-website-fingerprinting.html]]. Check out Archangel Amael's [[Quick guide to get Whatweb going in BT4|http://archangelamael.blogspot.com/2010/04/install-whatweb-042-in-bt4.html]].
 
+[[WhatWeb has been Integrated Into Pentoo|https://www.pentoo.ch/pentoo/browser/portage/trunk/net-analyzer/whatweb?rev=1701]]
+
 WhatWeb 0.4.5 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during August 2010.
 
 WhatWeb 0.4.4 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during July 2010.
