@@ -58,6 +58,7 @@ Most plugins have a primary aim which is to identify a type of system based on s
 * Application Framework
 
 Secondary aims include:
+
 * Detect version, return in :version, :model, :firmware
 * Detect modules, return in :module or :modules
 * Detect usernames, return in :account or :accounts
