@@ -627,6 +627,7 @@ Using whatweb before the plugin is written may show some interesting information
 
 This is also useful to find more samples that are not SilverStripe
 
+```text
 $ ./whatweb -i ./plugin-development/tests/silverstripe/list
 
 http://belitsky.info/work/hartmann [301] md5[c112335e6a56038ca4ba4b906d6aee05], redirect-location[http://belitsky.info/work/hartmann/], server-header[Apache], title[301 Moved Permanently]
@@ -690,29 +691,38 @@ http://www.verus.com.tr/ [200] Google-Analytics-GA[7233761], md5[54bfe62b41b88b4
 http://www.whileyouwait.co.nz/ [200] Mailto, md5[05df26cf45f8410dea2272f6c0ff269b], meta-generator[SilverStripe 2.0 - http://www.silverstripe.com], server-header[Apache], title[While You Wait Studios - Christchurch, New Zealand - PTFOTO], x-powered-by-header[PHP/5.2.11]
 http://www.kitesurfnelson.co.nz/ [200] Google-Analytics-GA[1921819], md5[f7618ec4d8da26579e5df948d80ba5b8], server-header[Apache/2.2.8 (Unix) mod_ssl/2.2.8 OpenSSL/0.9.8e-fips-rhel5 mod_bwlimited/1.4 mod_perl/2.0.4 Perl/v5.8.8], title[Kite Surf Nelson - kitesurfing lessons, equipment sales and advice - in Nelson, New Zealand], x-powered-by-header[PHP/5.2.6]
 http://www.resoba.com/ ERROR: EOF error end of file reached
-
+```
 
 Remove more incorrectly identified samples with the whatweb report
 ------------------------------------------------------------------
 
+```text
     http://belitsky.info/work/hartmann [301] md5[c112335e6a56038ca4ba4b906d6aee05], redirect-location[http://belitsky.info/work/hartmann/], server-header[Apache], title[301 Moved Permanently]
     http://belitsky.info/work/hartmann/ [200] index-of, md5[21577203b9abc6091d99203295712f0c], server-header[Apache], title[Index of /work/hartmann]
-
+```
 This matches the 'Index of' plugin. By loading this URL into a web browser I can see that this webpage isn't a CMS, instead it's a directory listing so I can delete http://belitsky.info/work/hartmann from the list.
 
+```text
     http://charcoalinteriors.com.au/ [200] md5[bff9a28ebdc1cdfdb80743458606df1d], server-header[Apache/2.2.13 (Unix) mod_ssl/2.2.13 OpenSSL/0.9.8e-fips-rhel5 mod_bwlimited/1.4 mod_perl/2.0.4 Perl/v5.8.8], title[Home -Charcoal Interiors], x-powered-by-header[PHP/5.2.10]
+```
 
 There's no way to be sure if this is SilverStripe because it has the meta generator tag removed.
 
+```text
     http://comtel.com.au/ [200] Google-Analytics-GA[1388941], probably Joomla[com_search], md5[050d35f63e2d9cd46065cde83f876989], server-header[Apache/2.0.55 (Ubuntu) PHP/5.1.2], title[Comtel - Telephone Radio & Data Systems | Comtel], x-powered-by-header[PHP/5.1.2]
+```
 
 This appears to be powered by the Joomla CMS. A website cannot be two CMSs at the same time with the same URL so if Joomla is present then SilverStripe cannot be. Note that other plugin matches such as Jquery identify a javascript library and will be found with many different CMSs including SilverStripe. Manual verification by testing http://comtel.com.au/administrator proves it is Joomla.
 
+```text
     http://kunstforum.as/ ERROR: Socket error getaddrinfo: Name or service not known
+```
 
 This website doesn't exist anymore.
 
+```text
     http://www.arprostatecancer.org/ [200] Google-Analytics-GA[2447233], Mailto, md5[dc1a9f02efc52b1ebc72f2c8a0b03ae6], server-header[Apache/1.3.41 (Unix) PHP/5.2.6 mod_auth_passthrough/1.8 mod_log_bytes/1.2 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a], title[Arkansas Prostate Cancer Foundation], x-powered-by-header[PHP/5.2.6]
+```
 
 I can't be sure if this is SilverStripe yet.
 
@@ -734,6 +744,7 @@ find-common-stuff will identify and count the occurances of:
 
 It has threshold setting that adjusts how many uncommon things are displayed.
 
+```text
     $ ../../find-common-stuff
     Usage: find-common-stuff FILES
     --threshold, -t The lowest % of files an item occurs in to display. Eg. 0.25 and 0.50
@@ -773,7 +784,7 @@ It has threshold setting that adjusts how many uncommon things are displayed.
     ["\"http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd\"", 14],
     ["\"http://www.w3.org/TR/html4/strict.dtd\"", 14],
     ["\"header\"", 14]]
-
+```
 In this case, the automated tool, find-common-stuff has failed to identify anything I didn't noticed while reading the HTML source.
 
 
@@ -782,7 +793,7 @@ Analyse HTTP headers and cookies
 The .meta files contain the HTTP headers and any cookies set by the websites.
 Use the cat command to display all of them.
 
-
+```text
 $ cat *meta
 HTTP/1.1 200 OK
 Date: Thu, 04 Mar 2010 04:04:35 GMT
@@ -1367,7 +1378,7 @@ Vary: Accept
 Set-Cookie: PHPSESSID=b63d92df808dc2f1edafa1c1e8830409; path=/
 Set-Cookie: PastVisitor=1; expires=Wed, 02-Jun-2010 04:28:56 GMT; path=/
 Content-Type: text/html; charset=utf-8
-
+```
 
 I noticed two uncommon HTTP headers. The expiry date in 1981 and the cookie, PastVisitor.
 
