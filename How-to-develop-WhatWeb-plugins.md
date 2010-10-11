@@ -107,20 +107,18 @@ Anatomy of a plugin
 This is a typical plugin. It identifies the Drupal framework and it's split into sections and given line numbers.
 
 
-->-----------------------------------------------------------------------------------------------------------
-
+```ruby
 1. Plugin.define "Drupal" do
 2. author "Andrew Horton"
 3. version "0.1"
 4. description "Drupal is an opensource CMS written in PHP. Homepage: http://www.drupal.org"
-
--<-----------------------------------------------------------------------------------------------------------
+```
 
 Line 1. has the name. This name can be referred to on the commandline in a case insensitive way.
 
 For example, the following works:
 
-$ ./whatweb -pdrupal www.example.com
+`$ ./whatweb -pdrupal www.example.com`
 
 Line 2. has the author. Just fill in your name between the double quotes.
 Line 3. contains the version number. It's up to you what number to choose.
@@ -140,9 +138,9 @@ The list of variable names that can be declared in a plugin in this manner are:
     * examples
     * matches
 
+[[Page Name]]
 
-->-----------------------------------------------------------------------------------------------------------
-
+```ruby
 5. \# hard to identify
 6. \#<a href="http://drupal.org"><img src="/dagboek/misc/powered-black-80x15.png" alt="Powered by Drupal, an open source content management system" title="Powered by Drupal, an open source content management system" width="80" height="15" /></a> </div>
 7. \# <script type="text/javascript" src="/misc/drupal.js"></script>
@@ -154,8 +152,8 @@ The list of variable names that can be declared in a plugin in this manner are:
 13. 
 14. examples %w| amnesty.org/ appel.nasa.gov/ beta.worldbank.org/ entergy.pewclimate.org/ labs.divx.com/ lindenlab.com/ littlestarprints.com moby.com/ myplay.com/ sequelnaturals.com/ teen.secondlife.com/ www.artwaves.de www.asys.com.br/ www.atomicbop.net www.cristal.com.pe/?adulto=si www.dutchbutnotfromholland.eu/ www.elespectador.com/ www.ensembles.com.ph/ www.foxsearchlight.com/index.php www.freshbrain.org/ www.icsalabs.com/ www.johnnycashonline.com/ www.journalismcenter.org/ www.jovenscriativos.com.br/ www.koalafoundation.org.au/ www.la2day.com/ www.moove.be www.mtv.co.uk/channel/flux www.mulinobianco.it/ www.multiways.com/ www.nowpublic.com/ www.pravda.lt/ www.realismssoftware.com/ www.save-your-future.com www.shock.com.co/ www.sosojuicy.com/ www.spreadfirefox.com/ www.tidningenresultat.se www.ubuntu.com/ www.universitytowers.net/ www.warnerbrosrecords.com |
 15. 
+```
 
--<-----------------------------------------------------------------------------------------------------------
 
 Lines 5 through to 11 are comments. Each commented line must begin with a # character and this is a standard ruby way to comment code.
 
@@ -163,14 +161,15 @@ Line 14 is a list of example websites. The examples prefix of %w| means an array
 
 If you prefer you can list the examples like this:
 
+```ruby
     examples %w|
     http://www.example.com
     http://www.example2.com
     http://www.site.com/blah/
     |
+```
 
-->-----------------------------------------------------------------------------------------------------------
-
+```ruby
 16. matches [
 17. {:name=>"/misc/drupal.js",
 18. :regexp=>/<script type="text\/javascript" src="[^\"]*\/misc\/drupal.js[^\"]*"><\/script>/},
@@ -185,8 +184,8 @@ If you prefer you can list the examples like this:
 27. 
 28. {:text=>'Drupal.extend('}
 29. ]
+```
 
--<-----------------------------------------------------------------------------------------------------------
 
 This section is a list of patterns to match against the webpage. Matches is an array and each element of the array is a hash and is surrounded by {} brackets. Notice that each pattern has a comma after it except for the last one. This is the normal ruby method of defining an array except that there is whitespace between matches and the content.
 
@@ -210,12 +209,11 @@ The parameters supported by ghdb are:
     * - the following string is not matched on the page
 
 The match used on Line 18 is regexp and the pattern is:
-/<script type="text\/javascript" src="[^\"]*\/misc\/drupal.js[^\"]*"><\/script>/
+`/<script type="text\/javascript" src="[^\"]*\/misc\/drupal.js[^\"]*"><\/script>/`
 
 The slash needs to be escaped with a backslash. That is why "text/javascript" is written as "text\/javascript". This is a standard ruby regular expression which differs slightly from regular expressions in other languages. To learn to write regular expressions visit http://rubular.com/ where you can copy & paste some HTML into the box then test out different regular expressions to see if they match.
 
-->-----------------------------------------------------------------------------------------------------------
-
+```ruby
 38. def passive
 39. m=[]
 40. \#SESS 9795bcd4ea70e3f846e84f29f9491636 =6b74f8aff4bf7d34d181a6a380d1ec7b; expires=Tue, 15-Dec-2009 15:21:24 GMT; path=/; domain=.save-your-future.com
@@ -224,8 +222,8 @@ The slash needs to be escaped with a backslash. That is why "text/javascript" is
 43. end
 
 44. end
+```
 
--<-----------------------------------------------------------------------------------------------------------
 
 Lines 38 through 43 defined the passive function. This function is called every time the plugin is matched against a web page.
 Functions are able to access the following variables:
