@@ -57,6 +57,11 @@ Most plugins have a primary aim which is to identify a type of system based on s
 * HTTP Server
 * Application Framework
 
+Secondary aims include:
+* Detect version, return in :version, :model, :firmware
+* Detect modules, return in :module or :modules
+* Detect usernames, return in :account or :accounts
+
 Some plugins do not have the aim to identify a specific type of system. Instead they try to give information that can be used to identify unanticipated systems or can be used for all types of websites. Some examples are:
 
 * Title - The HTML Page Title
