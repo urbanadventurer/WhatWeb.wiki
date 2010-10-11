@@ -142,13 +142,13 @@ The list of variable names that can be declared in a plugin in this manner are:
 [[Page Name]]
 
 ```ruby
-5. \# hard to identify
-6. \#<a href="http://drupal.org"><img src="/dagboek/misc/powered-black-80x15.png" alt="Powered by Drupal, an open source content management system" title="Powered by Drupal, an open source content management system" width="80" height="15" /></a> </div>
-7. \# <script type="text/javascript" src="/misc/drupal.js"></script>
-8. \# <script type="text/javascript" src="/main/misc/drupal.js"></script>
-9. \# @import "/misc/drupal.css";
-10. \# Set-Cookie: SESS6bdd09d4debccdc3a0f49becc449e8d5=2sq674vjn6vig48e3podh3j8e2; expires=Fri, 11 Dec 2009 15:37:52 GMT; path=/; domain=.moby.com
-11. \# Set-Cookie: SESS9795bcd4ea70e3f846e84f29f9491636=57eafcca6400d894772a136fb5889b92; expires=Fri, 11-Dec-2009 15:38:25 GMT; path=/; domain=.save-your-future.com
+5. # hard to identify
+6. #<a href="http://drupal.org"><img src="/dagboek/misc/powered-black-80x15.png" alt="Powered by Drupal, an open source content management system" title="Powered by Drupal, an open source content management system" width="80" height="15" /></a> </div>
+7. # <script type="text/javascript" src="/misc/drupal.js"></script>
+8. # <script type="text/javascript" src="/main/misc/drupal.js"></script>
+9. # @import "/misc/drupal.css";
+10. # Set-Cookie: SESS6bdd09d4debccdc3a0f49becc449e8d5=2sq674vjn6vig48e3podh3j8e2; expires=Fri, 11 Dec 2009 15:37:52 GMT; path=/; domain=.moby.com
+11. # Set-Cookie: SESS9795bcd4ea70e3f846e84f29f9491636=57eafcca6400d894772a136fb5889b92; expires=Fri, 11-Dec-2009 15:38:25 GMT; path=/; domain=.save-your-future.com
 12. 
 13. 
 14. examples %w| amnesty.org/ appel.nasa.gov/ beta.worldbank.org/ entergy.pewclimate.org/ labs.divx.com/ lindenlab.com/ littlestarprints.com moby.com/ myplay.com/ sequelnaturals.com/ teen.secondlife.com/ www.artwaves.de www.asys.com.br/ www.atomicbop.net www.cristal.com.pe/?adulto=si www.dutchbutnotfromholland.eu/ www.elespectador.com/ www.ensembles.com.ph/ www.foxsearchlight.com/index.php www.freshbrain.org/ www.icsalabs.com/ www.johnnycashonline.com/ www.journalismcenter.org/ www.jovenscriativos.com.br/ www.koalafoundation.org.au/ www.la2day.com/ www.moove.be www.mtv.co.uk/channel/flux www.mulinobianco.it/ www.multiways.com/ www.nowpublic.com/ www.pravda.lt/ www.realismssoftware.com/ www.save-your-future.com www.shock.com.co/ www.sosojuicy.com/ www.spreadfirefox.com/ www.tidningenresultat.se www.ubuntu.com/ www.universitytowers.net/ www.warnerbrosrecords.com |
@@ -749,7 +749,7 @@ find-common-stuff will identify and count the occurances of:
 
 It has threshold setting that adjusts how many uncommon things are displayed.
 
-
+```text
     $ ../../find-common-stuff
     Usage: find-common-stuff FILES
     --threshold, -t The lowest % of files an item occurs in to display. Eg. 0.25 and 0.50
@@ -789,7 +789,7 @@ It has threshold setting that adjusts how many uncommon things are displayed.
     ["\"http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd\"", 14],
     ["\"http://www.w3.org/TR/html4/strict.dtd\"", 14],
     ["\"header\"", 14]]
-
+```
 In this case, the automated tool, find-common-stuff has failed to identify anything I didn't noticed while reading the HTML source.
 
 
