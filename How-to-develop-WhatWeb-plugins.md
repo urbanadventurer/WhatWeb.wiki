@@ -1,7 +1,7 @@
 How to develop WhatWeb plugins
 =================================================
 by Andrew Horton aka urbanadventurer. MorningStar Security http://www.morningstarsecurity.com/
-Revision 1.1, 29th March 2010.
+Revision 1.2, 12th October 2010.
 
 
 Contents
@@ -52,27 +52,29 @@ General aims of a plugin
 
 Most plugins have a primary aim which is to identify a type of system based on signatures. The system could be a:
 
-    * Content Management System
-    * Javascript Library
-    * HTTP Server
-    * Application Framework
+* Content Management System
+* Javascript Library
+* HTTP Server
+* Application Framework
 
-Some plugins do not have the aim to identify a specific type of system. Instead they try to give information that can be used to identify unanticipated systems or can be used for all types of websites. These plugins are:
+Some plugins do not have the aim to identify a specific type of system. Instead they try to give information that can be used to identify unanticipated systems or can be used for all types of websites. Some examples are:
 
-    * Title
-    * MD5 hash
-    * Meta generator tag name
-    * Uncommon HTTP headers
-
+* Title - The HTML Page Title
+* MD5 hash
+* Header hash
+* Footer hash
+* Meta generator tag name
+* Uncommon HTTP headers
+* Tag-hash (Hash of the HTML tag pattern)
 
 Methods to identify systems
 ---------------------------
 There are 4 main methods to identify a CMS or web application. They are:
 
-    1. Matching patterns in the HTTP headers and HTML of a simple webpage request
-    2. Testing for URLs and identifying patterns in the HTML
-    3. Testing for URLs and recognising the MD5 hash of the HTML
-    4. Testing for URLs and simply noting they exist or return an HTTP status 200 code.
+1. Matching patterns in the HTTP headers and HTML of a simple webpage request
+2. Testing for URLs and identifying patterns in the HTML
+3. Testing for URLs and recognising the MD5 hash of the HTML
+4. Testing for URLs and simply noting they exist or return an HTTP status 200 code.
 
 WhatWeb supports all 4 methods however the 1st method is the most useful in large scale scanning. It is also the most efficient by trading off knowledge for network bandwidth and time.
 Support for the first method is the most developed method within WhatWeb and is discussed in detail in this document. Future development of WhatWeb will add more user friendly support for methods 2 through 4 which come under the purview of aggressive plugins.
