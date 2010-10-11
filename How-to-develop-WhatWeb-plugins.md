@@ -8,24 +8,24 @@ Contents
 ----------------------------------
 1. Introduction to WhatWeb
 2. Introduction to WhatWeb plugins
-    General aims of a plugin
-    Methods to identify systems
-    Important files and folders
-    Anatomy of a plugin
+    1. General aims of a plugin
+    2. Methods to identify systems
+    3. Important files and folders
+    4. Anatomy of a plugin
 3. Research background information
 4. Collect samples
-    Website Showcases
-    Using Search Engines
-    Forums for website development with the cms
+    1. Website Showcases
+    2. Using Search Engines
+    3. Forums for website development with the cms
 5. Analyze samples
-    Read the source of a couple of samples
-    Collect HTML and HTTP headers from samples
-    Remove incorrectly identified samples
-    Examine the samples with WhatWeb
-    Remove more incorrectly identified samples with the whatweb report
-    Use find-common-stuff to automatically identify common strings in the samples
-    Analyse HTTP headers and cookies
-    Read more HTML source
+    1. Read the source of a couple of samples
+    2. Collect HTML and HTTP headers from samples
+    3. Remove incorrectly identified samples
+    4. Examine the samples with WhatWeb
+    5. Remove more incorrectly identified samples with the whatweb report
+    6. Use find-common-stuff to automatically identify common strings in the samples
+    7. Analyse HTTP headers and cookies
+    8. Read more HTML source
 6. Review of unique patterns identified
 7. Write the plugin
 8. Closing notes
