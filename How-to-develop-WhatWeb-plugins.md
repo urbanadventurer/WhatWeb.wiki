@@ -85,21 +85,20 @@ Important files and folders
 
 The important folders to plugins are:
 
-    * disabled-plugins/
-    * plugin-development/
-    * plugin-development/tests/
-    * plugins/
+* my-plugins/
+* plugin-development/
+* plugin-development/tests/
+* plugins/
 
-All .rb files in the plugins/ folder are loaded by WhatWeb. To disable a plugin, move it into the disabled-plugins/ folder.
+All .rb files in the plugins/ folder are loaded by WhatWeb. To disable a plugin, move it into another folder or rename it to an extension that is not .rb.
 
-The plugin-development folder contains some tools that are useful in developing plugins.
+The plugin-development folder contains some tools that are *occasionally* useful in developing plugins.
 The tools are:
 
-    * find-common-stuff - This searches for common strings among a set of HTML files
-    * wget-list - This downloads a list of example websites
+* find-common-stuff - This searches for common strings among a set of HTML files
+* wget-list - This downloads a list of example websites
 
 The plugin-development/tests folder contains example webpages of CMS's to study. The wget-list will create two files for each example webpage. A .html file and a .meta file.
-
 
 
 
@@ -134,11 +133,11 @@ On the left is the name of the variable and on the right, separated by a space i
 
 The list of variable names that can be declared in a plugin in this manner are:
 
-    * author
-    * version
-    * description
-    * examples
-    * matches
+* author
+* version
+* description
+* examples
+* matches
 
 [[Page Name]]
 
@@ -196,12 +195,12 @@ Line 17 defines the pattern name. The name can be anything that describes what i
 
 Line 18 contains the pattern to match. It is a regular expression but could be any of the following list:
 
-    * regexp - Regular Expression. Standard ruby regular expression surrounded by slashes.
-    * text - Simple string of text surrounded by " or ' quotes
-    * ghdb - Google Hacking Database. This is a google-like query that supports a few parameters.
-    * md5 - MD5 hash of the webpage
-    * tagpattern - A pattern of the HTML tags
-    * version - If set to a regular expression it extracts the version information, if set to a string, it returns the version. More about this later.
+* :regexp - Regular Expression. Standard ruby regular expression surrounded by slashes.
+* :text - Simple string of text surrounded by " or ' quotes
+* :ghdb - Google Hacking Database. This is a google-like query that supports a few parameters.
+* :md5 - MD5 hash of the webpage
+* :tagpattern - A pattern of the HTML tags
+* :version - If set to a regular expression it extracts the version information, if set to a string, it returns the version. More about this later.
 
 The parameters supported by ghdb are:
 
@@ -230,18 +229,18 @@ The slash needs to be escaped with a backslash. That is why "text/javascript" is
 Lines 38 through 43 defined the passive function. This function is called every time the plugin is matched against a web page.
 Functions are able to access the following variables:
 
-    * @body - The HTML body
-    * @meta - The HTTP Headers include cookies
-    * @cookies - Cookies. Don't use this yet.
-    * @status - The HTTP status code. 200 is successful, 404 is not found.
-    * @base_uri - The URL
-    * @md5_sum - The MD5 hash of the page
-    * @tagpattern - The pattern of HTML tags opening and closing
-    * @ip - The IP address of the webpage as a string
+* @body - The HTML body
+* @meta - The HTTP Headers include cookies
+* @cookies - Cookies. Don't use this yet.
+* @status - The HTTP status code. 200 is successful, 404 is not found.
+* @base_uri - The URL
+* @md5_sum - The MD5 hash of the page
+* @tagpattern - The pattern of HTML tags opening and closing
+* @ip - The IP address of the webpage as a string
 
 The passive plugin on line 39 creates an empty array called m. On line 42 it returns that array. The m array will either be empty or will have the same fields as the patterns in the match array.
 
-Line 40 is a comment which contains a sample session cookie
+Line 40 is a comment which contains a sample session cookie.
 
 Line 41 adds the hash to m if the @meta array element 'set-cookie' matches the regular expression /^SESS[a-z0-9]{32}=[a-z0-9]{32}/
 This regexp means a line that starts with SESS followed by 32 lowercase letters or numbers followed by the equals sign which is followed by 32 lowercase letters or numbers.
@@ -256,20 +255,20 @@ Line 44 ends the plugin which was started on line 1.
 Go to the homepage of the software or CMS you are researching and learn about it.
 
 Look for:
-    * Requirements, eg. the type of web server and languages it requires
-    * Demo sites
-    * Website showcases and portfolios
-    * Download links
-    * Documentation.
+* Requirements, eg. the type of web server and languages it requires
+* Demo sites
+* Website showcases and portfolios
+* Download links
+* Documentation
 
 Some of this information will help in writing the plugin description and some will be useful in collecting samples.
 
 The information I gathered:
-    * The SilverStripe homepage is http://www.silverstripe.com/
-    * The opensource CMS software is at http://silverstripe.org/
-    * Documentation of requirements is at http://doc.silverstripe.org/doku.php?id=server-requirements
-    * A project showcase at http://www.silverstripe.com/project-showcase/
-    * A demo site at http://demo.silverstripe.com/
+* The SilverStripe homepage is http://www.silverstripe.com/
+* The opensource CMS software is at http://silverstripe.org/
+* Documentation of requirements is at http://doc.silverstripe.org/doku.php?id=server-requirements
+* A project showcase at http://www.silverstripe.com/project-showcase/
+* A demo site at http://demo.silverstripe.com/
 
 Using the information found I wrote the following plugin description:
 "SilverStripe is an opensource CMS written in PHP. It can run on Apache, IIS or lighthttpd. Homepage: http://www.silverstripe.com"
@@ -284,9 +283,9 @@ Your website samples should be representative of all SilverStripe installations.
 
 
 Methods to find samples:
-    * Search Engines
-    * Website Showcases and Design Portfolios
-    * Forums for website development with the cms
+* Search Engines
+* Website Showcases and Design Portfolios
+* Forums for website development with the cms
 
 Website Showcases
 -----------------
@@ -481,32 +480,34 @@ Read the source of a couple of samples
 Select at random 2 or 3 websites and read the HTML source carefully. Look for anything that isn't generic or anything that you wouldn't find on any website. Good places to scrutinise are headers, footers, url structures, filenames of javascript libraries and css files, and div naming schemes.
 
 A fast visual inspection only identifies the meta generator tag:
-<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
+`<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >`
 
 A 2nd sample shows the following tag which includes a version number.
-<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
+`<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >`
 
-I also notice the URL format of some images is interesting, eg. "/assets/galleries/cakes/_resampled/Banner-Nada-090.jpg"
+I also notice the URL format of some images is interesting, eg. `"/assets/galleries/cakes/_resampled/Banner-Nada-090.jpg"`
 
-The div id names appear generic, eg. <div id="BgContainer">, <div id="Footer"> and <div class="footerTop">. At this stage they aren't interesting because I expect these div names to change with themes.
+The div id names appear generic, eg. `<div id="BgContainer">, <div id="Footer"> and <div class="footerTop">`. At this stage they aren't interesting because I expect these div names to change with themes.
 
 
 Collect HTML and HTTP headers from samples
 ------------------------------------------
 Make a separate folder for the plugin you are analyzing. I will make the folder, plugin-development/tests/silverstripe/
 
+```text
     $ cd whatweb-0.4/plugin-development/tests
     $ mkdir silverstripe
     $ cd silverstripe
-
+```
 Create a file in the silverstripe folder that contains the list of samples. I have called the file 'list'.
 
+```text
     $ ../../wget-list
     Usage: ../../wget-list <file with list of urls>
     downloads each URL's html and headers into the current directory
-
+```
 In the plugin-development/ folder there is a script called wget-list. Use the script to download the samples into the silverstripe folder.
-
+```text
     $ ../../wget-list ./list
     --2010-03-04 17:03:09-- http://beatone.co.uk/
     Resolving beatone.co.uk... 84.45.68.168
@@ -516,9 +517,9 @@ In the plugin-development/ folder there is a script called wget-list. Use the sc
     Saving to: `beatone.co.uk-.html'
 
     [ <=> ] 10,785 19.2K/s in 0.5s
-
+```
 This takes a few minutes to complete. The script creates 2 files for each sample, an HTML and a META file which contains the HTTP headers.
-
+```text
     $ ls
     beatone.co.uk-.html www.demconvention.com-.meta www.moerakihavenmotel.co.nz-.meta
     beatone.co.uk-.meta www.easycash4life.com-.html www.monjasantner.de-.html
@@ -562,9 +563,9 @@ This takes a few minutes to complete. The script creates 2 files for each sample
     www.clockwork.co.nz-.html www.maklerservice-greiz.de-.html www.whileyouwait.co.nz-.html
     www.clockwork.co.nz-.meta www.maklerservice-greiz.de-.meta www.whileyouwait.co.nz-.meta
     www.demconvention.com-.html www.moerakihavenmotel.co.nz-.html
-
+```
 The folder whatweb-0.4/plugin-development/tests/silverstripe now contains many .html and .meta files.
-
+```text
     $ head beatone.co.uk-.html
     <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
     <html>
@@ -576,9 +577,9 @@ The folder whatweb-0.4/plugin-development/tests/silverstripe now contains many .
     <meta http-equiv="Content-Language" content="en-US">
 
     <link rel="shortcut icon" href="/favicon.ico">
-
+```
 This is a standard HTML file, this is the same as what you see when you select 'View Source' in a web browser.
-
+```text
 $ cat beatone.co.uk-.meta
     HTTP/1.1 200 OK
     Date: Thu, 04 Mar 2010 04:04:35 GMT
@@ -592,36 +593,38 @@ $ cat beatone.co.uk-.meta
     Via: 1.1 bc2
     Connection: Keep-Alive
     Set-Cookie: PHPSESSID=4d463f54abb74031c117569ca3aa3c61; path=/
-
+```
 These are the HTTP Headers the webserver sends before the HTML. Look for unusual cookie names and non-standard HTTP headers.
 
 
 Remove incorrectly identified samples
 -------------------------------------
 To identify some samples that are not SilverStripe I grep for the generator tag and remove all occurances that include the word Silver. This leaves me with the following:
-
+```text
 $ grep generator *html | grep -v Silver
     omb.cl-.html: <meta name="generator" content="dospuntocero.cl" >
     www.andrewking.co.nz-.html:<meta name="generator" content="WordPress 2.8.4" />
     www.easycash4life.com-.html:<meta name="generator" content="WordPress 2.8.2" />
     www.idee-cruises.de-.html:<meta name="generator" http-equiv="generator" content="cms.Koncepts - http://www.koncepts.de" />
     www.thecelebritytruth.com-.html:<meta name="generator" content="WordPress 2.8.4" />
-
+```
 These websites are obviously not SilverStripe so I delete their files and remove them from the list.
-
+```text
 $ rm omb.cl-.* www.andrewking.co.nz-.* www.easycash4life.com-.* www.idee-cruises.de-.* www.thecelebrity truth.com-.*
-
+```
 
 How many sites can we be certain are SilverStripe?
 --------------------------------------------------
 There are 57 website samples left:
+```text
     $ ls *html | wc -l
     57
-
+```
 Of these samples, 38 include the term silverstrip in the HTML
+```text
     $ grep -li silverstripe *html | wc -l
     38
-
+```
 
 Examine the samples with WhatWeb
 --------------------------------
@@ -741,12 +744,12 @@ Use find-common-stuff to automatically identify common strings in the samples
 I can use a simple tool called find-common-stuff to find certain types of common strings in samples.
 
 find-common-stuff will identify and count the occurances of:
-    * complete HTML tags
-    * strings enclosed in double quotes
+* complete HTML tags
+* strings enclosed in double quotes
 
 It has threshold setting that adjusts how many uncommon things are displayed.
 
-```text
+
     $ ../../find-common-stuff
     Usage: find-common-stuff FILES
     --threshold, -t The lowest % of files an item occurs in to display. Eg. 0.25 and 0.50
@@ -786,7 +789,7 @@ It has threshold setting that adjusts how many uncommon things are displayed.
     ["\"http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd\"", 14],
     ["\"http://www.w3.org/TR/html4/strict.dtd\"", 14],
     ["\"header\"", 14]]
-```
+
 In this case, the automated tool, find-common-stuff has failed to identify anything I didn't noticed while reading the HTML source.
 
 
@@ -1409,8 +1412,7 @@ Many of the samples have a css file called typography.css. This by itself isn't 
 
 The -A parameter to the grep command is used to display lines after the matched line. Using this we can see the lines directly after layout.css.
 
-->-----------------------------------------------------------------------------------------------------------
-
+```text
     $ grep -A 2 layout.css *html
     customcanvas.fritzandandre.com-.html:<link rel="stylesheet" type="text/css" href="http://customcanvas.fritzandandre.com/themes/blueplanet/css/layout.css?m=1254524509" />
     customcanvas.fritzandandre.com-.html-<link rel="stylesheet" type="text/css" href="http://customcanvas.fritzandandre.com/themes/blueplanet/css/typography.css?m=1254524509" />
@@ -1435,18 +1437,19 @@ The -A parameter to the grep command is used to display lines after the matched 
     www.bradyinc.com-.html: <link rel="stylesheet" type="text/css" href="http://www.bradyinc.com/themes/bradyassociates/css/layout.css?m=1267052060" />
     www.bradyinc.com-.html-<link rel="stylesheet" type="text/css" href="http://www.bradyinc.com/themes/bradyassociates/css/typography.css?m=1266644617" />
     www.bradyinc.com-.html-<link rel="stylesheet" type="text/css" href="http://www.bradyinc.com/themes/bradyassociates/css/form.css?m=1266644611" />
-
--<-----------------------------------------------------------------------------------------------------------
+```
 
 layout.css itself is not uncommon enough to make a plugin match. However many of the samples have at least 3 css files named layout.css, typography.css and form.css. The use of these names is not exclusive to SilverStripe and is considered best practice for making CSS frameworks but the order of their appearance combined with the folder structure is unique enough for a 'probable' plugin match.
 
+```text
 <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/layout.css?m=1266347738" />
 <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/typography.css?m=1266347623" />
 <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/form.css?m=1247030621" />
-
+```
 
 Earlier I identified the format /assets/galleries/xxxx/_resampled/xxxx.jpg as worthy of investigation.
 
+```text
 $ grep -o 'src="/assets[^"]*' *html
     beatone.co.uk-.html:src="/assets/Banner-Images/Home/_resampled/croppedimage626168-BAL-Busy2.jpg
     beatone.co.uk-.html:src="/assets/Banner-Images/Home/_resampled/croppedimage626168-Cheers.jpg
@@ -1478,7 +1481,7 @@ $ grep -o 'src="/assets[^"]*' *html
 
     $ grep -lo 'src="/assets.*_resampled' *html | wc -l
     13
-
+```
 The pattern appears in only 13 of the samples. At first it doesn't appear to be a very unique match but a google query for "/assets/ _resampled/" returned almost entirely SilverStripe websites.
 
 
@@ -1490,6 +1493,7 @@ Pattern 1 - Meta generator tag
 -------------------------------
 
 Examples:
+```text
 $ grep -hi 'name="generator' *html | sed 's/^[ \t]*//g' | sort -u
     <meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
     <meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
@@ -1498,6 +1502,7 @@ $ grep -hi 'name="generator' *html | sed 's/^[ \t]*//g' | sort -u
     <meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
     <meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
     <meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
+```
 
 The meta generator tag is most likely to be removed by a web developer. It sometimes has the version number which is useful.
 I will give this pattern a certainty of 100%.
@@ -1508,6 +1513,7 @@ Pattern 2 - Cookie PastVisitor
 Googling for 'cookie "PastVisitor"' turns up results referring directly to SilverStripe and results referring to websites that turn out to be running SilverStripe. This cookie name, while generic sounding appears to be only used by SilverStripe and will make a good plugin match.
 
 Examples:
+```text
 $ grep -h PastV *meta
     Set-Cookie: PastVisitor=1; expires=Wed, 02-Jun-2010 04:05:29 GMT; path=/
     Set-Cookie: PastVisitor=1; expires=Wed, 02-Jun-2010 04:05:35 GMT; path=/
@@ -1517,19 +1523,21 @@ $ grep -h PastV *meta
     Set-Cookie: PastVisitor=1; expires=Wed, 02-Jun-2010 04:09:47 GMT; path=/
     Set-Cookie: PastVisitor=1; expires=Wed, 02-Jun-2010 04:30:20 GMT; path=/
     Set-Cookie: PastVisitor=1; expires=Wed, 02-Jun-2010 04:28:56 GMT; path=/
-
+```
 I will give this pattern a certainty of 100% because I couldn't find any examples of a non-SilverStripe website using the cookie name.
 
 
 Pattern 3 - 3 CSS files, layouts.css, typography.css and form.css
 -----------------------------------------------------------------
 Many of the samples have at least 3 css files named layout.css, typography.css and form.css. The use of these names is not exclusive to SilverStripe and is considered best practice for making CSS frameworks but the order of their appearance combined with the folder structure is unique enough for a 'probable' plugin match.
-
+```text
     <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/layout.css?m=1266347738" />
     <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/typography.css?m=1266347623" />
     <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/form.css?m=1247030621" />
-
+```
 Not all samples have the ?m= after the css filename. Here are examples without the ?m=
+
+```text
 $ grep -h -A 2 layout.css plugin-development/tests/silverstripe/*html |fgrep -v "?m="
 
     <link rel="stylesheet" type="text/css" href="themes/dcsd/css/layout.css" />
@@ -1542,7 +1550,7 @@ $ grep -h -A 2 layout.css plugin-development/tests/silverstripe/*html |fgrep -v 
     <link rel="stylesheet" href="/themes/firstgalaxies/css/layout.css" type="text/css">
     <link rel="stylesheet" href="/themes/firstgalaxies/css/typography.css" type="text/css">
     <link rel="stylesheet" href="/themes/firstgalaxies/css/form.css" type="text/css">
-
+```
 I will give this pattern a certainty of 75% because these three CSS filenames are considered best practice.
 
 
@@ -1566,7 +1574,7 @@ Build on the plugin template
 The plugin template is found in the plugin-development/ folder. Copy this into the plugins/ folder with the name of your choosing. All plugin names have the .rb extension.
 
 The template:
-
+```text
     Plugin.define "Plugin-Template" do
     author "Enter Your Name"
     version "0.1"
@@ -1587,10 +1595,10 @@ The template:
     :text=>"<title>Generic Homepage</title>" }
     ]
     end
-
+``
 
 Fill in the plugin name, author, version, description and examples fields. The examples are a ruby array delimited by whitespace and the http:// prefix is optional.
-
+```text
     Plugin.define "SilverStripe" do
     author "Andrew Horton"
     version "0.1"
@@ -1612,7 +1620,7 @@ Fill in the plugin name, author, version, description and examples fields. The e
     :text=>"<title>Generic Homepage</title>" }
     ]
     end
-
+```
 
 Match Pattern 1 - Meta generator tag
 ----------------------------------------------------
@@ -1643,7 +1651,7 @@ Note: If you don't understand regular expressions you could make a text match li
     :text=>'<meta name="generator" http-equiv="generator" content="SilverStripe'
 
 The plugin now looks like:
-
+```text
     Plugin.define "SilverStripe" do
     author "Andrew Horton"
     version "0.1"
@@ -1651,13 +1659,13 @@ The plugin now looks like:
 
     examples %w|http://beatone.co.uk/ http://charcoalinteriors.com.au/ http://customcanvas.fritzandandre.com/ http://hungryhearts.no http://maungataniwha.co.nz/ http://unbounded.org/ http://victoriaoruwari.com/ http://weonline.in http://www.arprostatecancer.org/ http://www.benpearce.co.nz/ http://www.bradyinc.com/ http://www.cavendishimaging.com/ http://www.chapmansurfboards.com/ http://www.choidoco.com/demo/ http://www.clockwork.co.nz/ http://www.enamaine.org/ http://www.executivemediasearch.com/ http://www.fairtradenap.net/ http://www.firstgalaxies.org/ http://www.frussian.com.ar/ http://www.fuel.ie/silverstripe http://www.gsbc.edu/ http://www.holistichealth.com/ http://www.hutmacherin.com/ http://www.infinitestillness.ie/ss http://www.intandemtheatre.org/ http://www.kitesurfnelson.co.nz/ http://www.latenightdisco.com/ http://www.lisamarieelliott.com/ http://www.maklerservice-greiz.de/ http://www.moerakihavenmotel.co.nz/ http://www.monjasantner.de/ http://www.moonlitekustoms.com/ http://www.moto-racepaint.com/ http://www.naciondnb.com/ http://www.nadabakery.co.nz/ http://www.peterpanvakantieclub.nl/ http://www.rcaforum.org.nz/ http://www.robert80.de/ http://www.silverstripe.com/ http://www.silverstripe.org.pl/ http://www.stillrunnin.com/ http://www.textiprints.com/ http://www.thelightboxdesigns.com/ http://www.tobychampion.co.uk/ http://www.upstreamgroup.com/ http://www.verus.com.tr/ http://www.wend.nl/ http://www.whileyouwait.co.nz/ |
 
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" />
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
+    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
+    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
+    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" />
+    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
+    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
+    #<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
+    #<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
 
     matches [
     {:name=>"meta generator tag",
@@ -1665,7 +1673,7 @@ The plugin now looks like:
 
     ]
     end
-
+```
 I have included the meta generatator tag examples within the plugin as comments because this is a good place to refer to them later.
 
 
@@ -1996,15 +2004,15 @@ Extract version numbers
 -----------------------
 
 The meta generator tag sometimes contains version numbers which we want to detect.
-
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" />
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
-
+```text
+    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
+    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
+    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" />
+    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
+    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
+    #<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
+    #<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
+```
 To extract the version number I need to write some custom ruby code in the passive function.
 
     if @body =~ /<meta name="generator"[^>]*content="SilverStripe [0-9\.]+/
@@ -2021,7 +2029,7 @@ Alternatively, as of WhatWeb 0.4.6dev you can use:
 This code checks that the regular expression that has the SilverStripe version within the meta generator tag is in the HTML body. If so, it copies it into a variable called v then includes it in a hash which is put into the array of matches.
 
 Testing the code shows that version numbers are being extracted. Note that if SilverStripe were to include letters after version number, eg. 2.3.5b that the letter wouldn't be recognised.
-
+```text
     $ ./whatweb -psilverstripe ./plugin-development/tests/silverstripe/*html
     ./plugin-development/tests/silverstripe/charcoalinteriors.com.au-.html []
     ./plugin-development/tests/silverstripe/beatone.co.uk-.html [] SilverStripe
@@ -2072,12 +2080,12 @@ Testing the code shows that version numbers are being extracted. Note that if Si
     ./plugin-development/tests/silverstripe/www.whileyouwait.co.nz-.html [] SilverStripe[2.0]
     ./plugin-development/tests/silverstripe/www.wend.nl-.html [] probably SilverStripe
     ./plugin-development/tests/silverstripe/www.verus.com.tr-.html [] SilverStripe
-
+```
 We can see that only some websites include the version number in the meta generator tag.
 
 The final plugin
 ----------------
-
+```text
     Plugin.define "SilverStripe" do
     author "Andrew Horton"
     version "0.1"
@@ -2120,7 +2128,7 @@ The final plugin
     end
 
     end
-
+```
 
 8. Closing Notes
 =======================================
