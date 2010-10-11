@@ -37,7 +37,7 @@ Contents
 
 WhatWeb lets you identify content management systems (CMS), blogging platforms, stats/analytics packages, javascript libraries, servers and more. When you visit a website in your browser the transaction includes many unseen hints about how the webserver is set up and what software is delivering the webpage. Some of these hints are obvious, eg. "Powered by XYZ" and others are more subtle. WhatWeb recognises these hints and reports what it finds.
 
-WhatWeb has many plugins and needs community support to develop more. Plugins can identify systems with obvious identifying hints removed by also looking for subtle clues. For example, a WordPress site might remove the tag &lt;meta name="generator" content="WordPress 2.6.5"&gt; but the WordPress plugin also looks for "wp-content" which is less easy to disguise. Plugins are flexible and can return any datatype, for example plugins can return version numbers, email addresses, account ID's and more.
+WhatWeb has many plugins and needs community support to develop more. Plugins can identify systems with obvious identifying hints removed by also looking for subtle clues. For example, a WordPress site might remove the tag <meta name="generator" content="WordPress 2.6.5"> but the WordPress plugin also looks for "wp-content" which is less easy to disguise. Plugins are flexible and can return any datatype, for example plugins can return version numbers, email addresses, account ID's and more.
 
 There are both passive and aggressive plugins, passive plugins use information on the page, in cookies and in the URL to identify the system. A passive request is as light weight as a simple GET / HTTP/1.1 request so it is suitable for large scale scanning of websites. Aggressive plugins guess URLs and request more files.
 
@@ -107,14 +107,14 @@ Anatomy of a plugin
 This is a typical plugin. It identifies the Drupal framework and it's split into sections and given line numbers.
 
 
--&gt;-----------------------------------------------------------------------------------------------------------
+->-----------------------------------------------------------------------------------------------------------
 
 1. Plugin.define "Drupal" do
 2. author "Andrew Horton"
 3. version "0.1"
 4. description "Drupal is an opensource CMS written in PHP. Homepage: http://www.drupal.org"
 
--&lt;-----------------------------------------------------------------------------------------------------------
+-<-----------------------------------------------------------------------------------------------------------
 
 Line 1. has the name. This name can be referred to on the commandline in a case insensitive way.
 
@@ -141,12 +141,12 @@ The list of variable names that can be declared in a plugin in this manner are:
     * matches
 
 
--&gt;-----------------------------------------------------------------------------------------------------------
+->-----------------------------------------------------------------------------------------------------------
 
 5. \# hard to identify
-6. \#&lt;a href="http://drupal.org"&gt;&lt;img src="/dagboek/misc/powered-black-80x15.png" alt="Powered by Drupal, an open source content management system" title="Powered by Drupal, an open source content management system" width="80" height="15" /&gt;&lt;/a&gt; &lt;/div&gt;
-7. \# &lt;script type="text/javascript" src="/misc/drupal.js"&gt;&lt;/script&gt;
-8. \# &lt;script type="text/javascript" src="/main/misc/drupal.js"&gt;&lt;/script&gt;
+6. \#<a href="http://drupal.org"><img src="/dagboek/misc/powered-black-80x15.png" alt="Powered by Drupal, an open source content management system" title="Powered by Drupal, an open source content management system" width="80" height="15" /></a> </div>
+7. \# <script type="text/javascript" src="/misc/drupal.js"></script>
+8. \# <script type="text/javascript" src="/main/misc/drupal.js"></script>
 9. \# @import "/misc/drupal.css";
 10. \# Set-Cookie: SESS6bdd09d4debccdc3a0f49becc449e8d5=2sq674vjn6vig48e3podh3j8e2; expires=Fri, 11 Dec 2009 15:37:52 GMT; path=/; domain=.moby.com
 11. \# Set-Cookie: SESS9795bcd4ea70e3f846e84f29f9491636=57eafcca6400d894772a136fb5889b92; expires=Fri, 11-Dec-2009 15:38:25 GMT; path=/; domain=.save-your-future.com
@@ -155,7 +155,7 @@ The list of variable names that can be declared in a plugin in this manner are:
 14. examples %w| amnesty.org/ appel.nasa.gov/ beta.worldbank.org/ entergy.pewclimate.org/ labs.divx.com/ lindenlab.com/ littlestarprints.com moby.com/ myplay.com/ sequelnaturals.com/ teen.secondlife.com/ www.artwaves.de www.asys.com.br/ www.atomicbop.net www.cristal.com.pe/?adulto=si www.dutchbutnotfromholland.eu/ www.elespectador.com/ www.ensembles.com.ph/ www.foxsearchlight.com/index.php www.freshbrain.org/ www.icsalabs.com/ www.johnnycashonline.com/ www.journalismcenter.org/ www.jovenscriativos.com.br/ www.koalafoundation.org.au/ www.la2day.com/ www.moove.be www.mtv.co.uk/channel/flux www.mulinobianco.it/ www.multiways.com/ www.nowpublic.com/ www.pravda.lt/ www.realismssoftware.com/ www.save-your-future.com www.shock.com.co/ www.sosojuicy.com/ www.spreadfirefox.com/ www.tidningenresultat.se www.ubuntu.com/ www.universitytowers.net/ www.warnerbrosrecords.com |
 15. 
 
--&lt;-----------------------------------------------------------------------------------------------------------
+-<-----------------------------------------------------------------------------------------------------------
 
 Lines 5 through to 11 are comments. Each commented line must begin with a # character and this is a standard ruby way to comment code.
 
@@ -169,84 +169,77 @@ If you prefer you can list the examples like this:
     http://www.site.com/blah/
     |
 
--&gt;-----------------------------------------------------------------------------------------------------------
+->-----------------------------------------------------------------------------------------------------------
 
 16. matches [
-17. {:name=&gt;"/misc/drupal.js",
-18. :probability=&gt;100,
-19. :regexp=&gt;/&lt;script type="text\/javascript" src="[^\"]*\/misc\/drupal.js[^\"]*"&gt;&lt;\/script&gt;/},
-20. 
-21. {:name=&gt;"Powered by link",
-22. :probability=&gt;100,
-23. :regexp=&gt;/&lt;[^&gt;]+alt="Powered by Drupal, an open source content management system"/},
-24.
-25. {:name=&gt;"/misc/drupal.css",
-26. :probability=&gt;100,
-27. :regexp=&gt;/@import "[^\"]*\/misc\/drupal.css"/},
-28.
-29. {:name=&gt;"jQuery.extend(Drupal.settings,",
-30. :probability=&gt;100,
-31. :text=&gt;'jQuery.extend(Drupal.settings,'},
-32. 
-33. {:name=&gt;"Drupal.extend(",
-34. :probability=&gt;100,
-36. :text=&gt;'Drupal.extend('}
-37. ]
+17. {:name=>"/misc/drupal.js",
+18. :regexp=>/<script type="text\/javascript" src="[^\"]*\/misc\/drupal.js[^\"]*"><\/script>/},
+29. 
+20. {:name=>"Powered by link",
+21. :regexp=>/<[^>]+alt="Powered by Drupal, an open source content management system"/},
+22.
+23. {:name=>"/misc/drupal.css",
+24. :regexp=>/@import "[^\"]*\/misc\/drupal.css"/},
+25.
+26. {:text=>'jQuery.extend(Drupal.settings,'},
+27. 
+28. {:text=>'Drupal.extend('}
+29. ]
 
--&lt;-----------------------------------------------------------------------------------------------------------
+-<-----------------------------------------------------------------------------------------------------------
 
 This section is a list of patterns to match against the webpage. Matches is an array and each element of the array is a hash and is surrounded by {} brackets. Notice that each pattern has a comma after it except for the last one. This is the normal ruby method of defining an array except that there is whitespace between matches and the content.
 
-Lines 17 through 19 define the first pattern.
-Line 17 defines the pattern name. The name can be anything that describes what it's matching.
-Line 18 defines the probability of the pattern correctly identifying the system. It's not a real probability, instead it refers to the certainty that the match correctly identifies the system:
+Lines 17 through 18 define the first pattern.
+Line 17 defines the pattern name. The name can be anything that describes what it's matching. The pattern name is optional, if included it should be unique.
 
-The probability values are:
-
-    25 = Maybe
-    75 = Probably
-    100 = Certain
-
-Line 19 contains the pattern to match. It is a regular expression but could be any of the following list:
+Line 18 contains the pattern to match. It is a regular expression but could be any of the following list:
 
     * regexp - Regular Expression. Standard ruby regular expression surrounded by slashes.
     * text - Simple string of text surrounded by " or ' quotes
     * ghdb - Google Hacking Database. This is a google-like query that supports a few parameters.
+    * md5 - MD5 hash of the webpage
+    * tagpattern - A pattern of the HTML tags
+    * version - If set to a regular expression it extracts the version information, if set to a string, it returns the version. More about this later.
 
 The parameters supported by ghdb are:
 
     * inurl: - the following string is in the URL
-    * intitle: - the following string is between the &lt;title&gt; &lt;/title&gt; tags
+    * intitle: - the following string is between the <title> </title> tags
     * filetype: - the following string is the file extension, eg. PDF, JPG, RB, etc.
-    * the following string is not matched on the page
+    * - the following string is not matched on the page
 
-The match used on Line 19 is regexp and the pattern is:
-/&lt;script type="text\/javascript" src="[^\"]*\/misc\/drupal.js[^\"]*"&gt;&lt;\/script&gt;/
+The match used on Line 18 is regexp and the pattern is:
+/<script type="text\/javascript" src="[^\"]*\/misc\/drupal.js[^\"]*"><\/script>/
 
 The slash needs to be escaped with a backslash. That is why "text/javascript" is written as "text\/javascript". This is a standard ruby regular expression which differs slightly from regular expressions in other languages. To learn to write regular expressions visit http://rubular.com/ where you can copy & paste some HTML into the box then test out different regular expressions to see if they match.
 
--&gt;-----------------------------------------------------------------------------------------------------------
+->-----------------------------------------------------------------------------------------------------------
 
 38. def passive
 39. m=[]
 40. \#SESS 9795bcd4ea70e3f846e84f29f9491636 =6b74f8aff4bf7d34d181a6a380d1ec7b; expires=Tue, 15-Dec-2009 15:21:24 GMT; path=/; domain=.save-your-future.com
-41. m &lt;&lt; {:name=&gt;"SESS Drupal Cookie", :probability=&gt;75 } if @meta["set-cookie"] =~ /^SESS[a-z0-9]{32}=[a-z0-9]{32}/
+41. m << {:name=>"SESS Drupal Cookie", :certainty=>75 } if @meta["set-cookie"] =~ /^SESS[a-z0-9]{32}=[a-z0-9]{32}/
 42. m
 43. end
 
 44. end
 
--&lt;-----------------------------------------------------------------------------------------------------------
+-<-----------------------------------------------------------------------------------------------------------
 
-Lines 38 through 43 defined the passive function. This function is called everytime the plugin is matched against a webpage.
+Lines 38 through 43 defined the passive function. This function is called every time the plugin is matched against a web page.
 Functions are able to access the following variables:
 
     * @body - The HTML body
     * @meta - The HTTP Headers include cookies
+    * @cookies - Cookies. Don't use this yet.
     * @status - The HTTP status code. 200 is successful, 404 is not found.
     * @base_uri - The URL
+    * @md5_sum - The MD5 hash of the page
+    * @tagpattern - The pattern of HTML tags opening and closing
+    * @ip - The IP address of the webpage as a string
 
-The passive plugin on line 39 creates an empty array called m. On line 42 it returns that array. The m array will either be empty or will have the sames fields as the patterns in the match array.
+The passive plugin on line 39 creates an empty array called m. On line 42 it returns that array. The m array will either be empty or will have the same fields as the patterns in the match array.
 
 Line 40 is a comment which contains a sample session cookie
 
@@ -390,7 +383,7 @@ First I searched for known google-dorks for SilverStripe by googling for "silver
 
 We won't know how to search for SilverStripe sites until we analyze some of the sample sites. Note that Google doesn't index html fragments, instead it just indexes words, titles, and urls.
 
-I pick one sample to check, www.cavendishimaging.com. By reading the HTML source code I notice that the following line is included: &lt;meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" &gt;
+I pick one sample to check, www.cavendishimaging.com. By reading the HTML source code I notice that the following line is included: <meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
 This positively identifies the site is made with SilverStripe but this content won't be indexed by google. At first glance nothing else on the page looks as though it can identify it was made with SilverStripe.
 
 
@@ -488,14 +481,14 @@ Read the source of a couple of samples
 Select at random 2 or 3 websites and read the HTML source carefully. Look for anything that isn't generic or anything that you wouldn't find on any website. Good places to scrutinise are headers, footers, url structures, filenames of javascript libraries and css files, and div naming schemes.
 
 A fast visual inspection only identifies the meta generator tag:
-&lt;meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" &gt;
+<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
 
 A 2nd sample shows the following tag which includes a version number.
-&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" &gt;
+<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
 
 I also notice the URL format of some images is interesting, eg. "/assets/galleries/cakes/_resampled/Banner-Nada-090.jpg"
 
-The div id names appear generic, eg. &lt;div id="BgContainer"&gt;, &lt;div id="Footer"&gt; and &lt;div class="footerTop"&gt;. At this stage they aren't interesting because I expect these div names to change with themes.
+The div id names appear generic, eg. <div id="BgContainer">, <div id="Footer"> and <div class="footerTop">. At this stage they aren't interesting because I expect these div names to change with themes.
 
 
 Collect HTML and HTTP headers from samples
@@ -509,7 +502,7 @@ Make a separate folder for the plugin you are analyzing. I will make the folder,
 Create a file in the silverstripe folder that contains the list of samples. I have called the file 'list'.
 
     $ ../../wget-list
-    Usage: ../../wget-list &lt;file with list of urls&gt;
+    Usage: ../../wget-list <file with list of urls>
     downloads each URL's html and headers into the current directory
 
 In the plugin-development/ folder there is a script called wget-list. Use the script to download the samples into the silverstripe folder.
@@ -522,7 +515,7 @@ In the plugin-development/ folder there is a script called wget-list. Use the sc
     Length: unspecified [text/html]
     Saving to: `beatone.co.uk-.html'
 
-    [ &lt;=&gt; ] 10,785 19.2K/s in 0.5s
+    [ <=> ] 10,785 19.2K/s in 0.5s
 
 This takes a few minutes to complete. The script creates 2 files for each sample, an HTML and a META file which contains the HTTP headers.
 
@@ -573,16 +566,16 @@ This takes a few minutes to complete. The script creates 2 files for each sample
 The folder whatweb-0.4/plugin-development/tests/silverstripe now contains many .html and .meta files.
 
     $ head beatone.co.uk-.html
-    &lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"&gt;
-    &lt;html&gt;
-    &lt;head&gt;
-    &lt;base href="http://beatone.co.uk/" &gt;&lt;!--[if IE 6]&gt;&lt;/base&gt;&lt;![endif]--&gt;
-    &lt;title&gt;Be At One - London Bar, Bookings Central London, Great Cocktails London &lt;/title&gt;
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" &gt;
-    &lt;meta http-equiv="Content-type" content="text/html; charset=utf-8" &gt;
-    &lt;meta http-equiv="Content-Language" content="en-US"&gt;
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+    <html>
+    <head>
+    <base href="http://beatone.co.uk/" ><!--[if IE 6]></base><![endif]-->
+    <title>Be At One - London Bar, Bookings Central London, Great Cocktails London </title>
+    <meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8" >
+    <meta http-equiv="Content-Language" content="en-US">
 
-    &lt;link rel="shortcut icon" href="/favicon.ico"&gt;
+    <link rel="shortcut icon" href="/favicon.ico">
 
 This is a standard HTML file, this is the same as what you see when you select 'View Source' in a web browser.
 
@@ -608,11 +601,11 @@ Remove incorrectly identified samples
 To identify some samples that are not SilverStripe I grep for the generator tag and remove all occurances that include the word Silver. This leaves me with the following:
 
 $ grep generator *html | grep -v Silver
-    omb.cl-.html: &lt;meta name="generator" content="dospuntocero.cl" &gt;
-    www.andrewking.co.nz-.html:&lt;meta name="generator" content="WordPress 2.8.4" /&gt;
-    www.easycash4life.com-.html:&lt;meta name="generator" content="WordPress 2.8.2" /&gt;
-    www.idee-cruises.de-.html:&lt;meta name="generator" http-equiv="generator" content="cms.Koncepts - http://www.koncepts.de" /&gt;
-    www.thecelebritytruth.com-.html:&lt;meta name="generator" content="WordPress 2.8.4" /&gt;
+    omb.cl-.html: <meta name="generator" content="dospuntocero.cl" >
+    www.andrewking.co.nz-.html:<meta name="generator" content="WordPress 2.8.4" />
+    www.easycash4life.com-.html:<meta name="generator" content="WordPress 2.8.2" />
+    www.idee-cruises.de-.html:<meta name="generator" http-equiv="generator" content="cms.Koncepts - http://www.koncepts.de" />
+    www.thecelebritytruth.com-.html:<meta name="generator" content="WordPress 2.8.4" />
 
 These websites are obviously not SilverStripe so I delete their files and remove them from the list.
 
@@ -653,11 +646,11 @@ http://maungataniwha.co.nz/ [200] Google-Analytics-GA[3842018], JQuery, md5[58fb
 http://victoriaoruwari.com/ [200] md5[2afe04307f5e3503efbe1c2c75b62511], server-header[Apache/1.3.41 (Unix) mod_ssl/2.8.31 OpenSSL/0.9.7a PHP/5.2.8 mod_perl/1.29 FrontPage/5.0.2.2510], title[Victoria Oruwari - Home], x-powered-by-header[PHP/5.2.8]
 http://www.benpearce.co.nz/ [200] Google-Analytics-GA[1362535], JQuery, Mailto, Prototype, md5[4b1abe022c1c40c6091366c71c367cca], server-header[Apache/2.0.54 (Debian GNU/Linux) PHP/5.2.3-0.dotdeb.0 with Suhosin-Patch mod_ssl/2.0.54 OpenSSL/0.9.7e], title[Ben Pearce - artist], x-powered-by-header[PHP/5.2.3-0.dotdeb.0]
 http://www.chapmansurfboards.com/ [200] Google-Analytics-GA[419314], JQuery, md5[9036620b334c3d2e7f6722e946277d29], meta-generator[SilverStripe 2.0 - http://www.silverstripe.com], server-header[Apache], title[Dale Chapman Surf Designs], x-powered-by-header[PHP/5.2.10]
-http://www.cavendishimaging.com/ [200] Google-Analytics-GA[11469477], JQuery, md5[ef8fbfae1dec5750a55478ed295cb34d], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/2.2.9 (Debian) PHP/5.2.6-1+lenny6 with Suhosin-Patch mod_ssl/2.2.9 OpenSSL/0.9.8g], title[Dentomaxillofacial Imaging &amp; Anatomical Model Specialists - Cavendish Imaging], x-powered-by-header[PHP/5.2.6-1+lenny6]
+http://www.cavendishimaging.com/ [200] Google-Analytics-GA[11469477], JQuery, md5[ef8fbfae1dec5750a55478ed295cb34d], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/2.2.9 (Debian) PHP/5.2.6-1+lenny6 with Suhosin-Patch mod_ssl/2.2.9 OpenSSL/0.9.8g], title[Dentomaxillofacial Imaging & Anatomical Model Specialists - Cavendish Imaging], x-powered-by-header[PHP/5.2.6-1+lenny6]
 http://www.demconvention.com/ ERROR: Socket error getaddrinfo: Name or service not known
 http://www.clockwork.co.nz/ [200] md5[70e4b614d4ae85161014d05939ebd073], server-header[Apache], title[clockwork.co.nz]
 http://www.choidoco.com/demo/ [200] md5[ccfe1940e9651416af58ff3f4a3eff77], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/2.2.12 (Unix) mod_ssl/2.2.12 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 PHP/5.2.11 mod_perl/2.0.4 Perl/v5.8.8], title[home], x-powered-by-header[PHP/5.2.11]
-http://www.bradyinc.com/ [200] Google-Analytics-GA[13121212], Prototype, md5[34d5c1f763e3ceffaeae07de7de98f3d], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/1.3.41 (Unix) FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7m], title[Staffing Productivity Benchmarks &raquo; Brady &amp; Associates], x-powered-by-header[PHP/5.2.11]
+http://www.bradyinc.com/ [200] Google-Analytics-GA[13121212], Prototype, md5[34d5c1f763e3ceffaeae07de7de98f3d], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/1.3.41 (Unix) FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7m], title[Staffing Productivity Benchmarks » Brady & Associates], x-powered-by-header[PHP/5.2.11]
 http://www.executivemediasearch.com/ [404] md5[588da43361637cd97f3096ab9ce70183], server-header[Apache], title[Error 404 - Not found]
 http://www.fairtradenap.net/ [200] Google-Analytics-GA[1362535], Mailto, md5[f4f36e648290b8fb818ea7fb297a4944], server-header[Apache], title[Home], x-powered-by-header[PHP/5.2.9]
 http://www.elijahlofgren.com/silverstripe/ [404] Google-Analytics-urchin[2328965], maybe Mambo, md5[89a0d093054c83ef60a842b2aa7ff48f], meta-generator[CMS Made Simple - Copyright (C) 2004-6 Ted Kulp. All rights reserved.], powered by...[CMSMS], server-header[lighttpd/1.4.22], title[404 Error - Elijah Lofgren's Website]
@@ -666,12 +659,12 @@ http://www.fuel.ie/silverstripe [301] md5[cbee7d5cfda4e161caffa892cc08558a], red
 http://www.firstgalaxies.org/ [200] Google-Analytics-urchin[777185], md5[fde922a270e0b438789eef03f2bbc064], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache], title[A Resource for Research on the Most Distant Galaxies], x-powered-by-header[PHP/5.2.11]
 http://www.frussian.com.ar/ [200] md5[54b8d6e69f5be47d29f8225126bf92da], meta-generator[SilverStripe 2.0 - http://www.silverstripe.com], server-header[Apache/2.2.11 (Unix) mod_ssl/2.2.11 OpenSSL/0.9.8i DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635], title[Home], x-powered-by-header[PHP/5.2.9]
 http://www.gyo.co.nz/ ERROR: Socket error getaddrinfo: Name or service not known
-http://www.gsbc.edu/ [200] Google-Analytics-GA[276990], JQuery, Prototype, md5[dc166f92e1ed43f5435f60743c0d272a], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8l DAV/2 mod_auth_passthrough/2.1 FrontPage/5.0.2.2635], title[Home &raquo; Golden State Baptist College], x-powered-by-header[PHP/5.2.11]
-http://www.fuel.ie/silverstripe/ [200] Mailto, md5[c63c8ea00aa0624fb4df7989c92b172e], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Zeus/4.3], title[The Fuel/Silverstripe Demo Site &raquo; The Fuel/Silverstripe Demo Site]
+http://www.gsbc.edu/ [200] Google-Analytics-GA[276990], JQuery, Prototype, md5[dc166f92e1ed43f5435f60743c0d272a], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8l DAV/2 mod_auth_passthrough/2.1 FrontPage/5.0.2.2635], title[Home » Golden State Baptist College], x-powered-by-header[PHP/5.2.11]
+http://www.fuel.ie/silverstripe/ [200] Mailto, md5[c63c8ea00aa0624fb4df7989c92b172e], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Zeus/4.3], title[The Fuel/Silverstripe Demo Site » The Fuel/Silverstripe Demo Site]
 http://www.infinitestillness.ie/ss [301] md5[cbee7d5cfda4e161caffa892cc08558a], redirect-location[http://www.infinitestillness.ie/ss/], server-header[Zeus/4.3], title[Error 301 Moved Permanently]
 http://www.holistichealth.com/ [200] Google-Analytics-GA[6289330], md5[b59e703ec114ea8cd99da42af210f1a1], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/1.3.41 (Unix) mod_auth_passthrough/1.8 mod_log_bytes/1.2 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a], title[Holistic Health International - Where Science and Caring Meet], x-powered-by-header[PHP/5.2.6]
 http://www.hutmacherin.com/ [301] md5[d41d8cd98f00b204e9800998ecf8427e], redirect-location[/start], server-header[Apache/2.2.9 (Debian) DAV/2 SVN/1.5.1 PHP/5.2.6-1+lenny6 with Suhosin-Patch mod_python/3.3.1 Python/2.5.2 mod_ssl/2.2.9 OpenSSL/0.9.8g]
-http://www.infinitestillness.ie/ss/ [200] Mailto, md5[77b579a3d6752d45bcd8718d906fe5c3], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Zeus/4.3], title[Infinite Stillness | Ki Massage &amp; Reiki Healing Dublin 4]
+http://www.infinitestillness.ie/ss/ [200] Mailto, md5[77b579a3d6752d45bcd8718d906fe5c3], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Zeus/4.3], title[Infinite Stillness | Ki Massage & Reiki Healing Dublin 4]
 http://www.hutmacherin.com/start [200] md5[a89fbf86cf798314dba620717b1d99b8], server-header[Apache/2.2.9 (Debian) DAV/2 SVN/1.5.1 PHP/5.2.6-1+lenny6 with Suhosin-Patch mod_python/3.3.1 Python/2.5.2 mod_ssl/2.2.9 OpenSSL/0.9.8g], title[Start | Isabell von Maltzahn | Hutmacherin aus Berlin]
 http://www.intandemtheatre.org/ [200] Google-Analytics-GA[6603467], Prototype, md5[133a6893f85c4c41034ced6a7aec3e75], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache], title[Welcome | In Tandem Theatre], x-powered-by-header[PHP/5.2.9]
 http://www.latenightdisco.com/ [200] Google-Analytics-GA[768894], md5[b81b6b18af21e3d5f7d0749aa483da64], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/2.2.8 (Ubuntu) PHP/5.2.4-2ubuntu5.4 with Suhosin-Patch], title[Experience Central Arkansas hottest night club Discovery], x-powered-by-header[PHP/5.2.4-2ubuntu5.4]
@@ -680,22 +673,22 @@ http://www.loguitos.com/ [200] Joomla[1.0], maybe Mambo, md5[0eed48ee56f6a2b784e
 http://www.moonlitekustoms.com/ [200] md5[cf3d07ae32e645d04a1acad6560ce668], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache], title[In The Shop - Moonlite Kustoms], x-powered-by-header[PHP/5.2.9]
 http://www.maklerservice-greiz.de/ [200] Google-Analytics-GA[10587433], Prototype, md5[9ac4c5710cf3e694917e2a3949680fc7], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/1.3 (Unix) mod_ssl/2.8.28 OpenSSL/0.9.8f AuthPG/1.3 FrontPage/5.0.2.2635], title[Ihr Maklerservice in Greiz: Steiniger Versicherungsmakler], x-powered-by-header[PHP/5.2.9]
 http://www.moerakihavenmotel.co.nz/ [200] md5[12e0be3129dea7738500b21aeab0ff96], meta-generator[SilverStripe 2.0 - http://www.silverstripe.com], powered by...[:], server-header[Apache], title[Moeraki Haven Motel, Moreaki Motel Accommodation, Otago Motel Accommodation.], x-powered-by-header[PHP/5.2.11]
-http://www.monjasantner.de/ [200] Google-Analytics-GA[10599117], JQuery, md5[c30a4c5e6b9aad2a7f435621deb2ef40], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache], title[Monja Santner &raquo; Home], x-powered-by-header[PHP/5.2.6-1+lenny6]
+http://www.monjasantner.de/ [200] Google-Analytics-GA[10599117], JQuery, md5[c30a4c5e6b9aad2a7f435621deb2ef40], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache], title[Monja Santner » Home], x-powered-by-header[PHP/5.2.6-1+lenny6]
 http://www.nadabakery.co.nz/ [200] Google-Analytics-GA[4761582], md5[68f3dd581e40f370927205103ca6903a], meta-generator[SilverStripe 2.3.1 - http://www.silverstripe.com], server-header[Apache/2], title[Home | Nada - New Zealand's Greatest Bakery], x-powered-by-header[PHP/5.2.12]
 http://www.naciondnb.com/ [200] md5[d443c89dc137c8286aaa173ebc806176], server-header[Apache], title[NacionDNB]
 http://www.moto-racepaint.com/ [200] Google-Analytics-GA[1912569], JQuery, md5[7c1db45c5801d09dac4539725c6cf658], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_bwlimited/1.4], title[MotoRacePaint Home], x-powered-by-header[PHP/5.2.11]
 http://www.rcaforum.org.nz/ [200] Google-Analytics-GA[4693659], Mailto, Prototype, md5[5cbb333d29fb180f42142a9551e105a2], meta-generator[SilverStripe 2.3.0 - http://www.silverstripe.com], server-header[Apache], title[Homepage - RCA Forum], x-powered-by-header[PHP/5.2.1]
 http://www.peterpanvakantieclub.nl/ [200] Google-Analytics-GA[1010482], JQuery, md5[011e5aa0e0e9599d10cd2913270959ea], meta-generator[SilverStripe 2.0 - http://www.silverstripe.com], server-header[Apache/2], title[Peter Pan Vakantieclub | Home], x-powered-by-header[PHP/5.2.4]
-http://www.robert80.de/ [200] Lightbox, md5[e12ecd879e7a24eaf6630d0097f6d0c8], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache], title[Robert Müller 80 Freunde &raquo; Robert Müller 80 Freunde helfen], x-powered-by-header[PHP/5.2.13]
+http://www.robert80.de/ [200] Lightbox, md5[e12ecd879e7a24eaf6630d0097f6d0c8], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache], title[Robert Müller 80 Freunde » Robert Müller 80 Freunde helfen], x-powered-by-header[PHP/5.2.13]
 http://www.silverstripe.com/ [200] Google-Analytics-urchin[84547], JQuery, md5[25a7a15b8e40a9443ed6bd896705b7ba], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/2.2.11 (Debian) PHP/5.2.6-1+lenny2 with Suhosin-Patch mod_ssl/2.2.11 OpenSSL/0.9.8g], title[SilverStripe.com - Open Source CMS / Framework], x-powered-by-header[PHP/5.2.6-1+lenny2]
 http://www.stillrunnin.com/ [200] Google-Analytics-GA[3359251], md5[bd3f631ef6075169b66c44031e526184], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/2.2.11 (Unix) mod_ssl/2.2.11 OpenSSL/0.9.8i DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635], title[Still Runnin Magazine - Online Gearhead Ezine], x-powered-by-header[PHP/5.2.9]
-http://www.silverstripe.org.pl/ [200] Google-Analytics-GA[8121843], md5[1d8badb4df0d05a72c665de18087ae2b], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 PHP/5.2.8], title[Serwis polskiej spolecznosci SilverStripe &raquo; SilverStripe.org.pl], x-powered-by-header[PHP/5.2.8]
+http://www.silverstripe.org.pl/ [200] Google-Analytics-GA[8121843], md5[1d8badb4df0d05a72c665de18087ae2b], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 PHP/5.2.8], title[Serwis polskiej spolecznosci SilverStripe » SilverStripe.org.pl], x-powered-by-header[PHP/5.2.8]
 http://www.thelightboxdesigns.com/ [200] Mailto, md5[763842fb73491b1ccc9090219e299ed1], server-header[Apache], title[Graphic and Web Site Design Services in Brownsville, TX, McAllen, Harlingen and the Rio Grande Valley :: The Lightbox Designs]
 http://www.textiprints.com/ [200] Google-Analytics-GA[10064088], md5[65c429cfbad7a5acccddb8eda664f13c], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache], title[TextiPrints - Digital Garment Printer - Ormond Beach, Florida], x-powered-by-header[PHP/5.2.9]
 http://www.tobychampion.co.uk/ [500] md5[c5ea88dc871f71751f932a8a9bed884b], server-header[Apache/2.0.63 (FreeBSD) DAV/2 SVN/1.5.2 mod_python/3.3.1 Python/2.5.1 PHP/5.2.6 with Suhosin-Patch mod_ssl/2.0.63 OpenSSL/0.9.7e-p1 mod_fastcgi/2.4.6 mod_perl/2.0.3 Perl/v5.8.8], title[GET /], x-powered-by-header[PHP/5.2.12]
 http://www.upstreamgroup.com/ [200] Google-Analytics-GA[3522744], md5[085964a490aa87a8d061828ebd63f35b], meta-generator[SilverStripe 2.3.1 - http://www.silverstripe.com], server-header[Apache], title[Upstream Group: Clarity, Perspective, Knowledge], x-powered-by-header[PHP/5.2.11]
 http://www.wend.nl/ [200] Google-Analytics-GA[1010482], JQuery, md5[e08dcd1b16e7210f1762b49bb45d58ff], server-header[Apache/2], title[Wend - Home], x-powered-by-header[PHP/5.2.4]
-http://www.verus.com.tr/ [200] Google-Analytics-GA[7233761], md5[54bfe62b41b88b472d9739d2ed47b30f], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/2.2.8 (Ubuntu) mod_python/3.3.1 Python/2.5.2 PHP/5.2.4-2ubuntu5.10 with Suhosin-Patch mod_ssl/2.2.8 OpenSSL/0.9.8g mod_perl/2.0.3 Perl/v5.8.8], title[VERUS &raquo; ETKINLIK ÇÖZÜMLERI &raquo; IS ÇÖZÜMLERI &raquo; WEB ÇÖZÜMLERI], x-powered-by-header[PHP/5.2.4-2ubuntu5.10]
+http://www.verus.com.tr/ [200] Google-Analytics-GA[7233761], md5[54bfe62b41b88b472d9739d2ed47b30f], meta-generator[SilverStripe - http://www.silverstripe.com], server-header[Apache/2.2.8 (Ubuntu) mod_python/3.3.1 Python/2.5.2 PHP/5.2.4-2ubuntu5.10 with Suhosin-Patch mod_ssl/2.2.8 OpenSSL/0.9.8g mod_perl/2.0.3 Perl/v5.8.8], title[VERUS » ETKINLIK ÇÖZÜMLERI » IS ÇÖZÜMLERI » WEB ÇÖZÜMLERI], x-powered-by-header[PHP/5.2.4-2ubuntu5.10]
 http://www.whileyouwait.co.nz/ [200] Mailto, md5[05df26cf45f8410dea2272f6c0ff269b], meta-generator[SilverStripe 2.0 - http://www.silverstripe.com], server-header[Apache], title[While You Wait Studios - Christchurch, New Zealand - PTFOTO], x-powered-by-header[PHP/5.2.11]
 http://www.kitesurfnelson.co.nz/ [200] Google-Analytics-GA[1921819], md5[f7618ec4d8da26579e5df948d80ba5b8], server-header[Apache/2.2.8 (Unix) mod_ssl/2.2.8 OpenSSL/0.9.8e-fips-rhel5 mod_bwlimited/1.4 mod_perl/2.0.4 Perl/v5.8.8], title[Kite Surf Nelson - kitesurfing lessons, equipment sales and advice - in Nelson, New Zealand], x-powered-by-header[PHP/5.2.6]
 http://www.resoba.com/ ERROR: EOF error end of file reached
@@ -750,25 +743,25 @@ It has threshold setting that adjusts how many uncommon things are displayed.
     $ ../../find-common-stuff *html
     imported 49 files
     counted 3324 tags
-    [["&lt;script type=\"text/javascript\"&gt;", 35],
-    ["&lt;![endif]--&gt;", 30],
-    ["&lt;meta http-equiv=\"Content-type\" content=\"text/html; charset=utf-8\" /&gt;",
+    [["<script type=\"text/javascript\">", 35],
+    ["<![endif]-->", 30],
+    ["<meta http-equiv=\"Content-type\" content=\"text/html; charset=utf-8\" />",
     28],
-    ["&lt;style type=\"text/css\"&gt;", 21],
-    ["&lt;!--[if IE 7]&gt;", 21],
-    ["&lt;!--[if IE 6]&gt;", 21],
-    ["&lt;meta name=\"generator\" http-equiv=\"generator\" content=\"SilverStripe - http://www.silverstripe.com\" /&gt;",
+    ["<style type=\"text/css\">", 21],
+    ["<!--[if IE 7]>", 21],
+    ["<!--[if IE 6]>", 21],
+    ["<meta name=\"generator\" http-equiv=\"generator\" content=\"SilverStripe - http://www.silverstripe.com\" />",
     20],
-    ["&lt;div id=\"footer\"&gt;", 16],
-    ["&lt;link rel=\"shortcut icon\" href=\"/favicon.ico\" /&gt;", 16],
-    ["&lt;div class=\"clear\"&gt;", 16],
-    ["&lt;meta http-equiv=\"Content-Language\" content=\"en-US\"/&gt;", 14],
-    ["&lt;!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.1//EN\" \"http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd\"&gt;",
+    ["<div id=\"footer\">", 16],
+    ["<link rel=\"shortcut icon\" href=\"/favicon.ico\" />", 16],
+    ["<div class=\"clear\">", 16],
+    ["<meta http-equiv=\"Content-Language\" content=\"en-US\"/>", 14],
+    ["<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.1//EN\" \"http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd\">",
     14],
-    ["&lt;!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\"&gt;",
+    ["<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">",
     14],
-    ["&lt;div class=\"typography\"&gt;", 14],
-    ["&lt;meta http-equiv=\"Content-type\" content=\"text/html; charset=utf-8\" &gt;",
+    ["<div class=\"typography\">", 14],
+    ["<meta http-equiv=\"Content-type\" content=\"text/html; charset=utf-8\" >",
     13]]
     counted 1874 quoted texts
     [["\"text/javascript\"", 35],
@@ -1401,44 +1394,44 @@ Examples:
 
 Many of the samples have a css file called typography.css. This by itself isn't uncommon enough to make a plugin match. Even if we search for themes/.*/css/typography.css it's still not uncommon enough.
 
-    &lt;link rel="stylesheet" type="text/css" href="http://www.lisamarieelliott.com/themes/lisamarieelliott/css/typography.css?m=1254246770" /&gt;
+    <link rel="stylesheet" type="text/css" href="http://www.lisamarieelliott.com/themes/lisamarieelliott/css/typography.css?m=1254246770" />
 
 The -A parameter to the grep command is used to display lines after the matched line. Using this we can see the lines directly after layout.css.
 
--&gt;-----------------------------------------------------------------------------------------------------------
+->-----------------------------------------------------------------------------------------------------------
 
     $ grep -A 2 layout.css *html
-    customcanvas.fritzandandre.com-.html:&lt;link rel="stylesheet" type="text/css" href="http://customcanvas.fritzandandre.com/themes/blueplanet/css/layout.css?m=1254524509" /&gt;
-    customcanvas.fritzandandre.com-.html-&lt;link rel="stylesheet" type="text/css" href="http://customcanvas.fritzandandre.com/themes/blueplanet/css/typography.css?m=1254524509" /&gt;
-    customcanvas.fritzandandre.com-.html-&lt;link rel="stylesheet" type="text/css" href="http://customcanvas.fritzandandre.com/themes/blueplanet/css/form.css?m=1254524509" /&gt;
+    customcanvas.fritzandandre.com-.html:<link rel="stylesheet" type="text/css" href="http://customcanvas.fritzandandre.com/themes/blueplanet/css/layout.css?m=1254524509" />
+    customcanvas.fritzandandre.com-.html-<link rel="stylesheet" type="text/css" href="http://customcanvas.fritzandandre.com/themes/blueplanet/css/typography.css?m=1254524509" />
+    customcanvas.fritzandandre.com-.html-<link rel="stylesheet" type="text/css" href="http://customcanvas.fritzandandre.com/themes/blueplanet/css/form.css?m=1254524509" />
 
-    hungryhearts.no.html: &lt;link rel="stylesheet" href="themes/hh/css/layout.css" type="text/css"&gt;
-    hungryhearts.no.html- &lt;link rel="stylesheet" href="themes/hh/css/form.css" type="text/css"&gt;
-    hungryhearts.no.html- &lt;link rel="stylesheet" href="themes/hh/javascript/fancybox/jquery.fancybox.css" type="text/css" media="screen"&gt;
+    hungryhearts.no.html: <link rel="stylesheet" href="themes/hh/css/layout.css" type="text/css">
+    hungryhearts.no.html- <link rel="stylesheet" href="themes/hh/css/form.css" type="text/css">
+    hungryhearts.no.html- <link rel="stylesheet" href="themes/hh/javascript/fancybox/jquery.fancybox.css" type="text/css" media="screen">
 
-    maungataniwha.co.nz-.html:&lt;link rel="stylesheet" type="text/css" href="http://maungataniwha.co.nz/themes/maungataniwha/css/layout.css?m=1265149666" /&gt;
-    maungataniwha.co.nz-.html-&lt;link rel="stylesheet" type="text/css" href="http://maungataniwha.co.nz/themes/maungataniwha/css/typography.css?m=1265149666" /&gt;
-    maungataniwha.co.nz-.html-&lt;link rel="stylesheet" type="text/css" href="http://maungataniwha.co.nz/themes/maungataniwha/css/form.css?m=1265149668" /&gt;
+    maungataniwha.co.nz-.html:<link rel="stylesheet" type="text/css" href="http://maungataniwha.co.nz/themes/maungataniwha/css/layout.css?m=1265149666" />
+    maungataniwha.co.nz-.html-<link rel="stylesheet" type="text/css" href="http://maungataniwha.co.nz/themes/maungataniwha/css/typography.css?m=1265149666" />
+    maungataniwha.co.nz-.html-<link rel="stylesheet" type="text/css" href="http://maungataniwha.co.nz/themes/maungataniwha/css/form.css?m=1265149668" />
 
-    weonline.in.html: &lt;link rel="stylesheet" href="themes/weonline/css/layout.css" type="text/css" media="screen" /&gt;
+    weonline.in.html: <link rel="stylesheet" href="themes/weonline/css/layout.css" type="text/css" media="screen" />
     weonline.in.html-
-    weonline.in.html- &lt;!--[if IE 6]&gt;
+    weonline.in.html- <!--[if IE 6]>
 
-    www.benpearce.co.nz-.html: &lt;link href="themes/main/css/layout.css" rel="stylesheet" type="text/css" /&gt;
-    www.benpearce.co.nz-.html- &lt;link href="themes/main/css/typography.css" rel="stylesheet" type="text/css" /&gt;
-    www.benpearce.co.nz-.html- &lt;link href="themes/main/css/form.css" rel="stylesheet" type="text/css" /&gt;
+    www.benpearce.co.nz-.html: <link href="themes/main/css/layout.css" rel="stylesheet" type="text/css" />
+    www.benpearce.co.nz-.html- <link href="themes/main/css/typography.css" rel="stylesheet" type="text/css" />
+    www.benpearce.co.nz-.html- <link href="themes/main/css/form.css" rel="stylesheet" type="text/css" />
 
-    www.bradyinc.com-.html: &lt;link rel="stylesheet" type="text/css" href="http://www.bradyinc.com/themes/bradyassociates/css/layout.css?m=1267052060" /&gt;
-    www.bradyinc.com-.html-&lt;link rel="stylesheet" type="text/css" href="http://www.bradyinc.com/themes/bradyassociates/css/typography.css?m=1266644617" /&gt;
-    www.bradyinc.com-.html-&lt;link rel="stylesheet" type="text/css" href="http://www.bradyinc.com/themes/bradyassociates/css/form.css?m=1266644611" /&gt;
+    www.bradyinc.com-.html: <link rel="stylesheet" type="text/css" href="http://www.bradyinc.com/themes/bradyassociates/css/layout.css?m=1267052060" />
+    www.bradyinc.com-.html-<link rel="stylesheet" type="text/css" href="http://www.bradyinc.com/themes/bradyassociates/css/typography.css?m=1266644617" />
+    www.bradyinc.com-.html-<link rel="stylesheet" type="text/css" href="http://www.bradyinc.com/themes/bradyassociates/css/form.css?m=1266644611" />
 
--&lt;-----------------------------------------------------------------------------------------------------------
+-<-----------------------------------------------------------------------------------------------------------
 
 layout.css itself is not uncommon enough to make a plugin match. However many of the samples have at least 3 css files named layout.css, typography.css and form.css. The use of these names is not exclusive to SilverStripe and is considered best practice for making CSS frameworks but the order of their appearance combined with the folder structure is unique enough for a 'probable' plugin match.
 
-&lt;link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/layout.css?m=1266347738" /&gt;
-&lt;link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/typography.css?m=1266347623" /&gt;
-&lt;link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/form.css?m=1247030621" /&gt;
+<link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/layout.css?m=1266347738" />
+<link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/typography.css?m=1266347623" />
+<link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/form.css?m=1247030621" />
 
 
 Earlier I identified the format /assets/galleries/xxxx/_resampled/xxxx.jpg as worthy of investigation.
@@ -1487,13 +1480,13 @@ Pattern 1 - Meta generator tag
 
 Examples:
 $ grep -hi 'name="generator' *html | sed 's/^[ \t]*//g' | sort -u
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" &gt;
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" /&gt;
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" /&gt;
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" &gt;
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" /&gt;
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" &gt;
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" /&gt;
+    <meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
+    <meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
+    <meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" />
+    <meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
+    <meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
+    <meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
+    <meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
 
 The meta generator tag is most likely to be removed by a web developer. It sometimes has the version number which is useful.
 I will give this pattern a certainty of 100%.
@@ -1521,34 +1514,34 @@ Pattern 3 - 3 CSS files, layouts.css, typography.css and form.css
 -----------------------------------------------------------------
 Many of the samples have at least 3 css files named layout.css, typography.css and form.css. The use of these names is not exclusive to SilverStripe and is considered best practice for making CSS frameworks but the order of their appearance combined with the folder structure is unique enough for a 'probable' plugin match.
 
-    &lt;link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/layout.css?m=1266347738" /&gt;
-    &lt;link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/typography.css?m=1266347623" /&gt;
-    &lt;link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/form.css?m=1247030621" /&gt;
+    <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/layout.css?m=1266347738" />
+    <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/typography.css?m=1266347623" />
+    <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/form.css?m=1247030621" />
 
 Not all samples have the ?m= after the css filename. Here are examples without the ?m=
 $ grep -h -A 2 layout.css plugin-development/tests/silverstripe/*html |fgrep -v "?m="
 
-    &lt;link rel="stylesheet" type="text/css" href="themes/dcsd/css/layout.css" /&gt;
-    &lt;link rel="stylesheet" type="text/css" href="themes/dcsd/css/form.css" /&gt;
+    <link rel="stylesheet" type="text/css" href="themes/dcsd/css/layout.css" />
+    <link rel="stylesheet" type="text/css" href="themes/dcsd/css/form.css" />
 
-    &lt;link rel="stylesheet" type="text/css" href="tutorial/css/layout.css" &gt;
-    &lt;link rel="stylesheet" type="text/css" href="tutorial/css/typography.css" &gt;
-    &lt;link rel="stylesheet" type="text/css" href="tutorial/css/form.css" &gt;
+    <link rel="stylesheet" type="text/css" href="tutorial/css/layout.css" >
+    <link rel="stylesheet" type="text/css" href="tutorial/css/typography.css" >
+    <link rel="stylesheet" type="text/css" href="tutorial/css/form.css" >
 
-    &lt;link rel="stylesheet" href="/themes/firstgalaxies/css/layout.css" type="text/css"&gt;
-    &lt;link rel="stylesheet" href="/themes/firstgalaxies/css/typography.css" type="text/css"&gt;
-    &lt;link rel="stylesheet" href="/themes/firstgalaxies/css/form.css" type="text/css"&gt;
+    <link rel="stylesheet" href="/themes/firstgalaxies/css/layout.css" type="text/css">
+    <link rel="stylesheet" href="/themes/firstgalaxies/css/typography.css" type="text/css">
+    <link rel="stylesheet" href="/themes/firstgalaxies/css/form.css" type="text/css">
 
 I will give this pattern a certainty of 75% because these three CSS filenames are considered best practice.
 
 
 Pattern 4 - image assets url structure
 -----------------------------------------------------------------
-    &lt;img src="/assets/.*/_resampled/.*.jpg"
+    <img src="/assets/.*/_resampled/.*.jpg"
 
 Examples:
-    &lt;img src="/assets/magazine/sr6/toc/_resampled/croppedimage220165-02-Two Vietnam Vets.jpg" alt="" /&gt;
-    &lt;img class="left noborder" src="/assets/Uploads/services/icons/fundraisers-icon.jpg" alt="Fundraisers Icon" /&gt;
+    <img src="/assets/magazine/sr6/toc/_resampled/croppedimage220165-02-Two Vietnam Vets.jpg" alt="" />
+    <img class="left noborder" src="/assets/Uploads/services/icons/fundraisers-icon.jpg" alt="Fundraisers Icon" />
 
 At first it doesn't appear to be a very unique match but a google query for "/assets/ _resampled/" returned almost entirely SilverStripe websites.
 I will give this pattern a certainty of 75% because I found at least 1 non-SilverStripe example with Google.
@@ -1574,13 +1567,13 @@ The template:
     \# There are four types of matches: regexp, text, ghdb
     \# Matches are enclosed in {} brackets and separated by commas
     matches [
-    {:name=&gt;"a brief description of the match, eg. powered by in footer",
-    :probability=&gt;100, # this isn't a real probability. 100 is certain, 75 is probably and 25 is maybe
-    :regexp=&gt;/This page was generated by &lt;a href="http:\/\/www.genericcms.com\/en\/products\/generic-cms\/"&gt;Generic CMS&lt;\/a&gt;/ },
+    {:name=>"a brief description of the match, eg. powered by in footer",
+    :probability=>100, # this isn't a real probability. 100 is certain, 75 is probably and 25 is maybe
+    :regexp=>/This page was generated by <a href="http:\/\/www.genericcms.com\/en\/products\/generic-cms\/">Generic CMS<\/a>/ },
 
-    {:name=&gt;"title",
-    :probability=&gt;75,
-    :text=&gt;"&lt;title&gt;Generic Homepage&lt;/title&gt;" }
+    {:name=>"title",
+    :probability=>75,
+    :text=>"<title>Generic Homepage</title>" }
     ]
     end
 
@@ -1599,13 +1592,13 @@ Fill in the plugin name, author, version, description and examples fields. The e
     \# There are four types of matches: regexp, text, ghdb
     \# Matches are enclosed in {} brackets and separated by commas
     matches [
-    {:name=&gt;"a brief description of the match, eg. powered by in footer",
-    :probability=&gt;100, # this isn't a real probability. 100 is certain, 75 is probably and 25 is maybe
-    :regexp=&gt;/This page was generated by &lt;a href="http:\/\/www.genericcms.com\/en\/products\/generic-cms\/"&gt;Generic CMS&lt;\/a&gt;/ },
+    {:name=>"a brief description of the match, eg. powered by in footer",
+    :probability=>100, # this isn't a real probability. 100 is certain, 75 is probably and 25 is maybe
+    :regexp=>/This page was generated by <a href="http:\/\/www.genericcms.com\/en\/products\/generic-cms\/">Generic CMS<\/a>/ },
 
-    {:name=&gt;"title",
-    :probability=&gt;75,
-    :text=&gt;"&lt;title&gt;Generic Homepage&lt;/title&gt;" }
+    {:name=>"title",
+    :probability=>75,
+    :text=>"<title>Generic Homepage</title>" }
     ]
     end
 
@@ -1615,13 +1608,13 @@ Match Pattern 1 - Meta generator tag
 
 Review the examples you have collected for match 1 and decide on what type of match is best suited to this pattern.
 
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" &gt;
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" /&gt;
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" /&gt;
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" &gt;
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" /&gt;
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" &gt;
-    &lt;meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" /&gt;
+    <meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
+    <meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
+    <meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" />
+    <meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
+    <meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
+    <meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
+    <meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
 
 Match types are:
     regexp - Ruby regular expressions that start and end with / characters
@@ -1631,12 +1624,12 @@ Match types are:
 For this plugin to match we will look for a meta tag with the name 'generator' and a content parameter that starts with "SilverStripe". Later we can extract the version number. A regular expression match is best suited for this.
 
 The following regular expression will match the tag.
-    /&lt;meta name="generator"[^&gt;]*content="SilverStripe/
+    /<meta name="generator"[^>]*content="SilverStripe/
 
 Notice how I haven't tried to match the http-equiv="generator" part of the tag or the website URL in the content field. Those parts of the tag are irrelevant and may change in future versions of SilverStripe.
 
 Note: If you don't understand regular expressions you could make a text match like:
-    :text=&gt;'&lt;meta name="generator" http-equiv="generator" content="SilverStripe'
+    :text=>'<meta name="generator" http-equiv="generator" content="SilverStripe'
 
 The plugin now looks like:
 
@@ -1647,18 +1640,18 @@ The plugin now looks like:
 
     examples %w|http://beatone.co.uk/ http://charcoalinteriors.com.au/ http://customcanvas.fritzandandre.com/ http://hungryhearts.no http://maungataniwha.co.nz/ http://unbounded.org/ http://victoriaoruwari.com/ http://weonline.in http://www.arprostatecancer.org/ http://www.benpearce.co.nz/ http://www.bradyinc.com/ http://www.cavendishimaging.com/ http://www.chapmansurfboards.com/ http://www.choidoco.com/demo/ http://www.clockwork.co.nz/ http://www.enamaine.org/ http://www.executivemediasearch.com/ http://www.fairtradenap.net/ http://www.firstgalaxies.org/ http://www.frussian.com.ar/ http://www.fuel.ie/silverstripe http://www.gsbc.edu/ http://www.holistichealth.com/ http://www.hutmacherin.com/ http://www.infinitestillness.ie/ss http://www.intandemtheatre.org/ http://www.kitesurfnelson.co.nz/ http://www.latenightdisco.com/ http://www.lisamarieelliott.com/ http://www.maklerservice-greiz.de/ http://www.moerakihavenmotel.co.nz/ http://www.monjasantner.de/ http://www.moonlitekustoms.com/ http://www.moto-racepaint.com/ http://www.naciondnb.com/ http://www.nadabakery.co.nz/ http://www.peterpanvakantieclub.nl/ http://www.rcaforum.org.nz/ http://www.robert80.de/ http://www.silverstripe.com/ http://www.silverstripe.org.pl/ http://www.stillrunnin.com/ http://www.textiprints.com/ http://www.thelightboxdesigns.com/ http://www.tobychampion.co.uk/ http://www.upstreamgroup.com/ http://www.verus.com.tr/ http://www.wend.nl/ http://www.whileyouwait.co.nz/ |
 
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" &gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" /&gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" /&gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" &gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" /&gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" &gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" /&gt;
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" />
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
 
     matches [
-    {:name=&gt;"meta generator tag",
-    :probability=&gt;100,
-    :regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/}
+    {:name=>"meta generator tag",
+    :probability=>100,
+    :regexp=>/<meta name="generator"[^>]*content="SilverStripe/}
 
     ]
     end
@@ -1689,17 +1682,17 @@ $ ./whatweb -v -psilverstripe ./plugin-development/tests/silverstripe/*html
     Identifying: ./plugin-development/tests/silverstripe/beatone.co.uk-.html
     HTTP-Status:
     [["SilverStripe",
-    [{:regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/,
-    :name=&gt;"meta generator tag",
-    :probability=&gt;100}]]]
+    [{:regexp=>/<meta name="generator"[^>]*content="SilverStripe/,
+    :name=>"meta generator tag",
+    :probability=>100}]]]
 
     ./plugin-development/tests/silverstripe/hungryhearts.no.html [] SilverStripe
     Identifying: ./plugin-development/tests/silverstripe/hungryhearts.no.html
     HTTP-Status:
     [["SilverStripe",
-    [{:regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/,
-    :name=&gt;"meta generator tag",
-    :probability=&gt;100}]]]
+    [{:regexp=>/<meta name="generator"[^>]*content="SilverStripe/,
+    :name=>"meta generator tag",
+    :probability=>100}]]]
 
     ./plugin-development/tests/silverstripe/maungataniwha.co.nz-.html []
     Identifying: ./plugin-development/tests/silverstripe/maungataniwha.co.nz-.html
@@ -1709,9 +1702,9 @@ $ ./whatweb -v -psilverstripe ./plugin-development/tests/silverstripe/*html
     Identifying: ./plugin-development/tests/silverstripe/customcanvas.fritzandandre.com-.html
     HTTP-Status:
     [["SilverStripe",
-    [{:regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/,
-    :name=&gt;"meta generator tag",
-    :probability=&gt;100}]]]
+    [{:regexp=>/<meta name="generator"[^>]*content="SilverStripe/,
+    :name=>"meta generator tag",
+    :probability=>100}]]]
 
 We notice that charcoalinteriors.com.au and maungataniwha.co.nz aren't matching. After viewing the HTML files we notice they do not include the meta generator tag. Our first match is working correctly.
 
@@ -1741,7 +1734,7 @@ This code creates a empty array called m and returns the value of that array. Th
 
     def passive
         m=[]
-        m &lt;&lt; {:name=&gt;"PastVisitor Cookie", :probability=&gt;100 } if @meta["set-cookie"] =~ /PastVisitor=[0-9]+.*/
+        m << {:name=>"PastVisitor Cookie", :probability=>100 } if @meta["set-cookie"] =~ /PastVisitor=[0-9]+.*/
         m
     end
 
@@ -1758,9 +1751,9 @@ We cannot test this against the saved HTML files in our plugin-development/silve
     Identifying: http://beatone.co.uk/
     HTTP-Status: 200
     [["SilverStripe",
-    [{:regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/,
-        :name=&gt;"meta generator tag",
-        :probability=&gt;100}]]]
+    [{:regexp=>/<meta name="generator"[^>]*content="SilverStripe/,
+        :name=>"meta generator tag",
+        :probability=>100}]]]
 
     http://maungataniwha.co.nz/ [200]
     Identifying: http://maungataniwha.co.nz/
@@ -1770,34 +1763,34 @@ We cannot test this against the saved HTML files in our plugin-development/silve
     Identifying: http://hungryhearts.no
     HTTP-Status: 200
     [["SilverStripe",
-    [{:regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/,
-        :name=&gt;"meta generator tag",
-        :probability=&gt;100}]]]
+    [{:regexp=>/<meta name="generator"[^>]*content="SilverStripe/,
+        :name=>"meta generator tag",
+        :probability=>100}]]]
 
     http://customcanvas.fritzandandre.com/ [200] SilverStripe
     Identifying: http://customcanvas.fritzandandre.com/
     HTTP-Status: 200
     [["SilverStripe",
-    [{:regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/,
-        :name=&gt;"meta generator tag",
-        :probability=&gt;100}]]]
+    [{:regexp=>/<meta name="generator"[^>]*content="SilverStripe/,
+        :name=>"meta generator tag",
+        :probability=>100}]]]
 
     http://unbounded.org/ [200] SilverStripe
     Identifying: http://unbounded.org/
     HTTP-Status: 200
     [["SilverStripe",
-    [{:regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/,
-        :name=&gt;"meta generator tag",
-        :probability=&gt;100},
-    {:name=&gt;"PastVisitor Cookie", :probability=&gt;100}]]]
+    [{:regexp=>/<meta name="generator"[^>]*content="SilverStripe/,
+        :name=>"meta generator tag",
+        :probability=>100},
+    {:name=>"PastVisitor Cookie", :probability=>100}]]]
 
     http://weonline.in [200] SilverStripe
     Identifying: http://weonline.in
     HTTP-Status: 200
     [["SilverStripe",
-    [{:regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/,
-        :name=&gt;"meta generator tag",
-        :probability=&gt;100}]]]
+    [{:regexp=>/<meta name="generator"[^>]*content="SilverStripe/,
+        :name=>"meta generator tag",
+        :probability=>100}]]]
 
     http://www.arprostatecancer.org/ [200]
     Identifying: http://www.arprostatecancer.org/
@@ -1806,7 +1799,7 @@ We cannot test this against the saved HTML files in our plugin-development/silve
     http://victoriaoruwari.com/ [200] SilverStripe
     Identifying: http://victoriaoruwari.com/
     HTTP-Status: 200
-    [["SilverStripe", [{:name=&gt;"PastVisitor Cookie", :probability=&gt;100}]]]
+    [["SilverStripe", [{:name=>"PastVisitor Cookie", :probability=>100}]]]
 
 Our plugin has recognised the PastVistitor cookie for unbounded.org and victoriaoruwari.com so we know that it works.
 
@@ -1818,29 +1811,29 @@ Match Pattern 3 - 3 CSS files, layouts.css, typography.css and form.css
 
 Review the examples you have collected and decide on what type of match is best suited.
 
-    &lt;link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/layout.css?m=1266347738" /&gt;
-    &lt;link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/typography.css?m=1266347623" /&gt;
-    &lt;link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/form.css?m=1247030621" /&gt;
+    <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/layout.css?m=1266347738" />
+    <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/typography.css?m=1266347623" />
+    <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/form.css?m=1247030621" />
 
-    &lt;link rel="stylesheet" href="/themes/firstgalaxies/css/layout.css" type="text/css"&gt;
-    &lt;link rel="stylesheet" href="/themes/firstgalaxies/css/typography.css" type="text/css"&gt;
-    &lt;link rel="stylesheet" href="/themes/firstgalaxies/css/form.css" type="text/css"&gt;
+    <link rel="stylesheet" href="/themes/firstgalaxies/css/layout.css" type="text/css">
+    <link rel="stylesheet" href="/themes/firstgalaxies/css/typography.css" type="text/css">
+    <link rel="stylesheet" href="/themes/firstgalaxies/css/form.css" type="text/css">
 
 I decided earlier to give this pattern a certainty of 75% because using this set of filenames for CSS files is considered best practice. I also discovered an example where the typography.css file wasn't included. I chose to not match that because three names in order is a more likely unique match.
 
 A regular expression is the best choice to match match these three css files in order:
-    /&lt;link[^&gt;]*stylesheet[^&gt;]*layout.css[^&gt;]*&gt;[^&lt;]*&lt;link[^&gt;]*stylesheet[^&gt;]*typography.css[^&gt;]*&gt;[^&lt;]*&lt;link[^&gt;]*stylesheet[^&gt;]*form.css[^&gt;]*&gt;/
+    /<link[^>]*stylesheet[^>]*layout.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*typography.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*form.css[^>]*>/
 
 Including this regular expression gives us the following matches array in our plugin. Notice how a comma is included after the first match.
 
     matches [
-    {:name=&gt;"meta generator tag",
-    :probability=&gt;100,
-    :regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/},
+    {:name=>"meta generator tag",
+    :probability=>100,
+    :regexp=>/<meta name="generator"[^>]*content="SilverStripe/},
 
-    {:name=&gt;"layout, typography, form css files",
-    :probability=&gt;75,
-    :regexp=&gt;/&lt;link[^&gt;]*stylesheet[^&gt;]*layout.css[^&gt;]*&gt;[^&lt;]*&lt;link[^&gt;]*stylesheet[^&gt;]*typography.css[^&gt;]*&gt;[^&lt;]*&lt;link[^&gt;]*stylesheet[^&gt;]*form.css[^&gt;]*&gt;/}
+    {:name=>"layout, typography, form css files",
+    :probability=>75,
+    :regexp=>/<link[^>]*stylesheet[^>]*layout.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*typography.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*form.css[^>]*>/}
     ]
 
 
@@ -1855,38 +1848,38 @@ Test the regular expression to make sure it works.
     Identifying: ./plugin-development/tests/silverstripe/beatone.co.uk-.html
     HTTP-Status:
     [["SilverStripe",
-    [{:regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/,
-        :name=&gt;"meta generator tag",
-        :probability=&gt;100}]]]
+    [{:regexp=>/<meta name="generator"[^>]*content="SilverStripe/,
+        :name=>"meta generator tag",
+        :probability=>100}]]]
 
     ./plugin-development/tests/silverstripe/hungryhearts.no.html [] SilverStripe
     Identifying: ./plugin-development/tests/silverstripe/hungryhearts.no.html
     HTTP-Status:
     [["SilverStripe",
-    [{:regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/,
-        :name=&gt;"meta generator tag",
-        :probability=&gt;100}]]]
+    [{:regexp=>/<meta name="generator"[^>]*content="SilverStripe/,
+        :name=>"meta generator tag",
+        :probability=>100}]]]
 
     ./plugin-development/tests/silverstripe/maungataniwha.co.nz-.html [] probably SilverStripe
     Identifying: ./plugin-development/tests/silverstripe/maungataniwha.co.nz-.html
     HTTP-Status:
     [["SilverStripe",
-    [{:regexp=&gt;
-    /&lt;link[^&gt;]*stylesheet[^&gt;]*layout.css[^&gt;]*&gt;[^&lt;]*&lt;link[^&gt;]*stylesheet[^&gt;]*typography.css[^&gt;]*&gt;[^&lt;]*&lt;link[^&gt;]*stylesheet[^&gt;]*form.css[^&gt;]*&gt;/,
-        :name=&gt;"layout, typography, form css files",
-        :probability=&gt;75}]]]
+    [{:regexp=>
+    /<link[^>]*stylesheet[^>]*layout.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*typography.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*form.css[^>]*>/,
+        :name=>"layout, typography, form css files",
+        :probability=>75}]]]
 
     ./plugin-development/tests/silverstripe/customcanvas.fritzandandre.com-.html [] SilverStripe
     Identifying: ./plugin-development/tests/silverstripe/customcanvas.fritzandandre.com-.html
     HTTP-Status:
     [["SilverStripe",
-    [{:regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/,
-        :name=&gt;"meta generator tag",
-        :probability=&gt;100},
-    {:regexp=&gt;
-    /&lt;link[^&gt;]*stylesheet[^&gt;]*layout.css[^&gt;]*&gt;[^&lt;]*&lt;link[^&gt;]*stylesheet[^&gt;]*typography.css[^&gt;]*&gt;[^&lt;]*&lt;link[^&gt;]*stylesheet[^&gt;]*form.css[^&gt;]*&gt;/,
-        :name=&gt;"layout, typography, form css files",
-        :probability=&gt;75}]]]
+    [{:regexp=>/<meta name="generator"[^>]*content="SilverStripe/,
+        :name=>"meta generator tag",
+        :probability=>100},
+    {:regexp=>
+    /<link[^>]*stylesheet[^>]*layout.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*typography.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*form.css[^>]*>/,
+        :name=>"layout, typography, form css files",
+        :probability=>75}]]]
 
 3 of the first 5 didn't match the CSS files, charcoalinteriors.com.au, beatone.co.uk, and hungryhearts.no.html. I manually inspected the files to see what their CSS files were. None of them include the 3 CSS files in order so our regular expression works.
 
@@ -1896,30 +1889,30 @@ Match Pattern 4 - image assets url structure
 
 Review the examples you have collected and decide on what type of match is best suited.
 
-    &lt;img src="/assets/magazine/sr6/toc/_resampled/croppedimage220165-02-Two Vietnam Vets.jpg" alt="" /&gt;
-    &lt;img class="left noborder" src="/assets/Uploads/services/icons/fundraisers-icon.jpg" alt="Fundraisers Icon" /&gt;
+    <img src="/assets/magazine/sr6/toc/_resampled/croppedimage220165-02-Two Vietnam Vets.jpg" alt="" />
+    <img class="left noborder" src="/assets/Uploads/services/icons/fundraisers-icon.jpg" alt="Fundraisers Icon" />
 
 This match is best found with a regular expression.
 
 Earlier I thought it didn't appear to be a unique match but a google query for "/assets/ _resampled/" returned almost entirely SilverStripe websites. I'm giving this pattern a certainty of 75% because I found at least 1 non-SilverStripe example with Google.
 
-The following regular expression will work, &lt;img src="/assets/[^/]+/_resampled/[^"]+.jpg" . In plain english this is read as
-    &lt;img src="/assets/anything but a slash/_resampled/anything but double quotes.jpg"
+The following regular expression will work, <img src="/assets/[^/]+/_resampled/[^"]+.jpg" . In plain english this is read as
+    <img src="/assets/anything but a slash/_resampled/anything but double quotes.jpg"
 
 Our plugin matches array now looks like:
 
     matches [
-    {:name=&gt;"meta generator tag",
-    :probability=&gt;100,
-    :regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/},
+    {:name=>"meta generator tag",
+    :probability=>100,
+    :regexp=>/<meta name="generator"[^>]*content="SilverStripe/},
 
-    {:name=&gt;"layout, typography, form css files",
-    :probability=&gt;75,
-    :regexp=&gt;/&lt;link[^&gt;]*stylesheet[^&gt;]*layout.css[^&gt;]*&gt;[^&lt;]*&lt;link[^&gt;]*stylesheet[^&gt;]*typography.css[^&gt;]*&gt;[^&lt;]*&lt;link[^&gt;]*stylesheet[^&gt;]*form.css[^&gt;]*&gt;/},
+    {:name=>"layout, typography, form css files",
+    :probability=>75,
+    :regexp=>/<link[^>]*stylesheet[^>]*layout.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*typography.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*form.css[^>]*>/},
 
-    {:name=&gt;"&lt;img src="/assets/something/_resampled/something.jpg"",
-    :probability=&gt;75,
-    :regexp=&gt;/&lt;img src="/assets/[^/]+/_resampled/[^"]+.jpg"/}
+    {:name=>"<img src="/assets/something/_resampled/something.jpg"",
+    :probability=>75,
+    :regexp=>/<img src="/assets/[^/]+/_resampled/[^"]+.jpg"/}
     ]
 
 Next I tested the plugin to confirm that it matches some of the samples.
@@ -1994,26 +1987,26 @@ Extract version numbers
 
 The meta generator tag sometimes contains version numbers which we want to detect.
 
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" &gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" /&gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" /&gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" &gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" /&gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" &gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" /&gt;
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" />
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
 
 To extract the version number I need to write some custom ruby code in the passive function.
 
-    if @body =~ /&lt;meta name="generator"[^&gt;]*content="SilverStripe [0-9\.]+/
-        v=@body.scan(/&lt;meta name="generator"[^&gt;]*content="SilverStripe ([0-9\.]+)/)[0].to_s
-        m &lt;&lt; {:name=&gt;"meta generator version", :probability=&gt;100, :version=&gt;v }
+    if @body =~ /<meta name="generator"[^>]*content="SilverStripe [0-9\.]+/
+        v=@body.scan(/<meta name="generator"[^>]*content="SilverStripe ([0-9\.]+)/)[0].to_s
+        m << {:name=>"meta generator version", :probability=>100, :version=>v }
     end
 
 Make sure that the regex patterns on the first two lines are the same.
 
 Alternatively, as of WhatWeb 0.4.6dev you can use:
 
-	{ :version=>/&lt;meta name="generator"[^&gt;]*content="SilverStripe ([0-9\.]+)/, :version_regexp_offset=>0 },
+	{ :version=>/<meta name="generator"[^>]*content="SilverStripe ([0-9\.]+)/, :version_regexp_offset=>0 },
 
 This code checks that the regular expression that has the SilverStripe version within the meta generator tag is in the HTML body. If so, it copies it into a variable called v then includes it in a hash which is put into the array of matches.
 
@@ -2082,36 +2075,36 @@ The final plugin
 
     examples %w|http://beatone.co.uk/ http://charcoalinteriors.com.au/ http://customcanvas.fritzandandre.com/ http://hungryhearts.no http://maungataniwha.co.nz/ http://unbounded.org/ http://victoriaoruwari.com/ http://weonline.in http://www.arprostatecancer.org/ http://www.benpearce.co.nz/ http://www.bradyinc.com/ http://www.cavendishimaging.com/ http://www.chapmansurfboards.com/ http://www.choidoco.com/demo/ http://www.enamaine.org/ http://www.executivemediasearch.com/ http://www.fairtradenap.net/ http://www.firstgalaxies.org/ http://www.frussian.com.ar/ http://www.fuel.ie/silverstripe http://www.gsbc.edu/ http://www.holistichealth.com/ http://www.hutmacherin.com/ http://www.infinitestillness.ie/ss http://www.intandemtheatre.org/ http://www.kitesurfnelson.co.nz/ http://www.latenightdisco.com/ http://www.lisamarieelliott.com/ http://www.maklerservice-greiz.de/ http://www.moerakihavenmotel.co.nz/ http://www.monjasantner.de/ http://www.moonlitekustoms.com/ http://www.moto-racepaint.com/ http://www.nadabakery.co.nz/ http://www.peterpanvakantieclub.nl/ http://www.rcaforum.org.nz/ http://www.robert80.de/ http://www.silverstripe.com/ http://www.silverstripe.org.pl/ http://www.stillrunnin.com/ http://www.textiprints.com/ http://www.thelightboxdesigns.com/ http://www.tobychampion.co.uk/ http://www.upstreamgroup.com/ http://www.verus.com.tr/ http://www.wend.nl/ http://www.whileyouwait.co.nz/ |
 
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" &gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" /&gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" /&gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" &gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" /&gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" &gt;
-    \#&lt;meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" /&gt;
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" />
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
+    \#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
 
     matches [
-    {:name=&gt;"meta generator tag",
-    :probability=&gt;100,
-    :regexp=&gt;/&lt;meta name="generator"[^&gt;]*content="SilverStripe/}, #" I have included a comment with double quotes for the benefit of syntax hilighting in gedit
+    {:name=>"meta generator tag",
+    :probability=>100,
+    :regexp=>/<meta name="generator"[^>]*content="SilverStripe/}, #" I have included a comment with double quotes for the benefit of syntax hilighting in gedit
 
-    {:name=&gt;"layout, typography, form css files",
-    :probability=&gt;75,
-    :regexp=&gt;/&lt;link[^&gt;]*stylesheet[^&gt;]*layout.css[^&gt;]*&gt;[^&lt;]*&lt;link[^&gt;]*stylesheet[^&gt;]*typography.css[^&gt;]*&gt;[^&lt;]*&lt;link[^&gt;]*stylesheet[^&gt;]*form.css[^&gt;]*&gt;/},
+    {:name=>"layout, typography, form css files",
+    :probability=>75,
+    :regexp=>/<link[^>]*stylesheet[^>]*layout.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*typography.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*form.css[^>]*>/},
 
-    {:name=&gt;'&lt;img src="/assets/something/_resampled/something.jpg"',
-    :probability=&gt;75,
-    :regexp=&gt;/&lt;img src="\/assets\/[^\/]+\/_resampled\/[^"]+.jpg"/} #"
+    {:name=>'<img src="/assets/something/_resampled/something.jpg"',
+    :probability=>75,
+    :regexp=>/<img src="\/assets\/[^\/]+\/_resampled\/[^"]+.jpg"/} #"
     ]
 
     \# Set-Cookie: PastVisitor=1; expires=Wed, 02-Jun-2010 04:05:29 GMT; path=/
     def passive
         m=[]
-        m &lt;&lt; {:name=&gt;"PastVisitor Cookie", :probability=&gt;100 } if @meta["set-cookie"] =~ /PastVisitor=[0-9]+.*/
+        m << {:name=>"PastVisitor Cookie", :probability=>100 } if @meta["set-cookie"] =~ /PastVisitor=[0-9]+.*/
 
-        if @body =~ /&lt;meta name="generator"[^&gt;]*content="SilverStripe [0-9\.]+/
-            v=@body.scan(/&lt;meta name="generator"[^&gt;]*content="SilverStripe ([0-9\.]+)/)[0].to_s
-            m &lt;&lt; {:name=&gt;"meta generator version", :probability=&gt;100, :version=&gt;v }
+        if @body =~ /<meta name="generator"[^>]*content="SilverStripe [0-9\.]+/
+            v=@body.scan(/<meta name="generator"[^>]*content="SilverStripe ([0-9\.]+)/)[0].to_s
+            m << {:name=>"meta generator version", :probability=>100, :version=>v }
         end
         m
     end
