@@ -3,8 +3,15 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 
 **Unallocated**
 
-N/A
+Entrans
 
+BaconMap
+
+AdaptCMS
+
+OrangeHRM
+
+Site2Nite
 
 
 **Allocated [ yehgdotnet/Aung Khant ]**
@@ -24,8 +31,6 @@ obcommerce
 
 
 UCenter Home
-
-AlstraSoft AskMe
 
 2daybiz Businesscard Script
 
@@ -127,8 +132,6 @@ IXXO Cart
 
 i-Gallery
 
-ClickGallery
-
 Inout Ad server
 
 Inout Article Base
@@ -137,19 +140,11 @@ Inout Music
 
 pithcms 
 
-Zylone IT
-
-ArtForms
-
 Simple Document Management System
-
-Sijio Community Software
 
 Auto Dealer
 
 IBM Bladecenter Management
-
-Entrans
 
 CMS MY Site
 
