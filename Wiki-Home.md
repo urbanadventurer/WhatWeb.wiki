@@ -7,8 +7,6 @@ Welcome to the WhatWeb wiki homepage!
 About WhatWeb
 -----------------------
 
-[[Readme|http://github.com/urbanadventurer/WhatWeb/blob/master/README]]
-
 [[Features|Features]]
 
 [[Usage|Usage]]
@@ -18,6 +16,7 @@ About WhatWeb
 [[Installation|http://github.com/urbanadventurer/WhatWeb/blob/master/INSTALL]]
 
 [[Related Projects|Related Projects]]
+
 
 Development
 -----------------------
