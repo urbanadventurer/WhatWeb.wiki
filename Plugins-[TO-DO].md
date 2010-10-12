@@ -3,13 +3,35 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 
 **Unallocated**
 
-* Entrans
+* AdaptCMS
+
+* BS Auction
+
+* BS Auto Classifieds 
+
+* BS Classifieds Ads
+
+* BS Events Directory
+
+* BS Scripts Directory
 
 * BaconMap
 
-* AdaptCMS
+* Entrans
 
 * OrangeHRM
+
+* Pre Dynamic Institution Web
+
+* Pre E-Smart Cart
+
+* Pre Podcast Portal
+
+* Pre SoftClones Marketing Management System
+
+* Pre Web Host System
+
+* Pre Multi-Vendor Shopping Malls
 
 * Site2Nite
 
@@ -46,23 +68,11 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 
 * Auto CMS
 
-* BS Auction
-
-* BS Auto Classifieds 
-
-* BS Classifieds Ads
-
-* BS Events Directory
-
-* BS Scripts Directory
-
 * ClickAndRank Script
 
 * CMS Ignition
 
 * DM Filemanager
-
-* eXtreme Message Board
 
 * EZ-Oscommerce
 
@@ -85,18 +95,6 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 * ORACLE BPM Process Administrator
 
 * Pluck
-
-* Pre Dynamic Institution Web
-
-* Pre E-Smart Cart
-
-* Pre Podcast Portal
-
-* Pre SoftClones Marketing Management System
-
-* Pre Web Host System
-
-* Pre Multi-Vendor Shopping Malls
 
 * RapidLeech Scripts
 
@@ -125,8 +123,6 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 * I-net Enquiry Management Script
 
 * Edgephp Clickbank Affiliate Marketplace
-
-* CMS Contentia 
 
 * HoloCMS 
 
