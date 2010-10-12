@@ -1,6 +1,7 @@
 In an attempt to prevent duplicate plugins, please assign plugins to yourself on this page **before** writing them.
 
 
+
 **Allocated [ yehgdotnet/Aung Khant ]**
 
 * Localization (detect what language the page is written)
@@ -14,25 +15,16 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 * vTigerCRM
 
 
+
 **Allocated [ bcoles ]**
 
-* UCenter Home
+* AdaptCMS
 
-* ClickAndRank Script
+* HoloCMS
 
-* CMS Ignition
+* i-Gallery
 
-* CMS MY Site
-
-* DM Filemanager
-
-* EZ-Oscommerce
-
-* Open-Realty
-
-* ORACLE BPM Process Administrator
-
-* Pluck
+* pithcms
 
 * Simple Forum PHP
 
@@ -42,18 +34,10 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 
 * TheHostingTool
 
-* HoloCMS
-
-* i-Gallery
-
-* pithcms
-
 
 
 
 **Unallocated**
-
-* AdaptCMS
 
 * Allomani - E-Store
 
@@ -78,6 +62,8 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 * BS Scripts Directory
 
 * BaconMap
+
+* [[DM Filemanager|http://filemanager.dutchmonkey.com/]]
 
 * Ecomat CMS
 
