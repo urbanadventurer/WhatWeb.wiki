@@ -86,6 +86,15 @@ whatweb-0.4.4$ cat plugins/*.rb | grep -i Shodan
 * \# About 543 Shodan results for Server:NetEVI @ 2010-07-22
 * \# About 50 SHODAN results for Server:"Observer XT (c) Veo" @ 2010-07-18
 
+Keywords plugin?
+------------------------
+NOT meta keywords.
+
+It might be useful to add a keywords plugin for data scraping.
+
+`Keyword[Password], Keyword[Username:bob...], etc`
+
+
 How should POST data be treated?
 ------------------------
 (2:00:14 PM) Aung Khant: 
@@ -119,12 +128,12 @@ Should :html_comments, css, script be implemented as plugin elements or separate
 Aung Khant: 
 recently I analyzed web app scanners reason of false positives. I let nikto to run TP-link router. It issues a dozen of XSS when it sees its response in html comments:
 
-&lt;!--Web Server Error Report:&lt;HR&gt;
+<!--Web Server Error Report:<HR>
 
-&lt;H1&gt;Server Error: 501 Not Implemented&lt;/H1&gt;
+<H1>Server Error: 501 Not Implemented</H1>
 
-Operating System Error Nr:3997698: &lt;P&gt;&lt;HR&gt;&lt;H2&gt;File not
-found&lt;/H2&gt;&lt;P&gt;&lt;P&gt;&lt;HR&gt;&lt;H1&gt;/%0a%0a%3Cscript%3Ealert(%5C%22Vulnerable%5C%22)%3C/script%3E.&lt;/H1&gt;&lt;P&gt;--&gt;
+Operating System Error Nr:3997698: <P><HR><H2>File not
+found</H2><P><P><HR><H1>/%0a%0a%3Cscript%3Ealert(%5C%22Vulnerable%5C%22)%3C/script%3E.</H1><P>-->
 
 _____________________________________________
 
