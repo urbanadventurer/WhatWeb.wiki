@@ -8,6 +8,7 @@ In an attempt to prevent duplicate plugins development, **before** writing them.
 4. Start writing new plugins
 5. Update this page accordingly by removing what you've written
 6. Test your plugins well against a wide range of targets as many as possible
+7. Submit your new plugins via email or forking the projects or via Issues page.
 
 **Description**
 
