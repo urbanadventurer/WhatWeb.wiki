@@ -3,30 +3,30 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 
 **Unallocated**
 
-Entrans
+* Entrans
 
-BaconMap
+* BaconMap
 
-AdaptCMS
+* AdaptCMS
 
-OrangeHRM
+* OrangeHRM
 
-Site2Nite
+* Site2Nite
+
+* SugarCRM
 
 
 **Allocated [ yehgdotnet/Aung Khant ]**
 
-Localization (detect what language the page is written)
+* Localization (detect what language the page is written)
 
-Outlook Web Access
+* Outlook Web Access
 
-Common PHP Frameworks (Zend, CodeIgniter, Symfony, Swiftlet, zf-cmf, ....etc)
+* Common PHP Frameworks (Zend, CodeIgniter, Symfony, Swiftlet, zf-cmf, ....etc)
 
-obcommerce
+* Obcommerce
 
-SugarCRM
-
-vTigerCRM
+*  vTigerCRM
 
 
 **Allocated [ bcoles ]**
