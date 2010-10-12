@@ -76,15 +76,51 @@ I think ShodanHQ has gained enough publicity that using "shodan=>" would make se
 I've noted a few plugins where this could be useful:
 whatweb-0.4.4$ cat plugins/*.rb | grep -i Shodan
 
-* \# About 13,446 Shodan results for Server:"AV787 Video Web Server" @ 2010-07-20
-* \# About 1,002 Shodan results for Server:BarracudaHTTP @ 2010-07-24
-* \# About 1,661 shodan results for printer Server:debut @ 2010-07-22
-* \# About 21,276 Shodan results for Server:HP-ChaiSOE ONNECTION @ 2010-07-22
-* \# About 189 Shodan results for Server:i-Catcher Console @ 2010-07-20
-* \# About 94 Shodan results for Server:webcamXP @ 2010-07-24
-* \# About 268 shodan results for Server: Snap Appliance, Inc. @ 2010-07-24
-* \# About 543 Shodan results for Server:NetEVI @ 2010-07-22
-* \# About 50 SHODAN results for Server:"Observer XT (c) Veo" @ 2010-07-18
+```ruby
+# About 13,446 Shodan results for Server:"AV787 Video Web Server" @ 2010-07-20
+# About 1,002 Shodan results for Server:BarracudaHTTP @ 2010-07-24
+# About 1,661 shodan results for printer Server:debut @ 2010-07-22
+# About 21,276 Shodan results for Server:HP-ChaiSOE ONNECTION @ 2010-07-22
+# About 189 Shodan results for Server:i-Catcher Console @ 2010-07-20
+# About 94 Shodan results for Server:webcamXP @ 2010-07-24
+# About 268 shodan results for Server: Snap Appliance, Inc. @ 2010-07-24
+# About 543 Shodan results for Server:NetEVI @ 2010-07-22
+# About 50 SHODAN results for Server:"Observer XT (c) Veo" @ 2010-07-18
+```
+
+Disable user specified plugins using command line option(s)?
+------------------------
+
+Aung Khant:
+
+At times, users might want to disable some plugins.
+
+--disable-plugins
+
+This will take lists of plugin separated by commas.
+--disable-plugins joomla,mambo
+
+
+At times, users might want to allow/disable only some plugins of their choice/desired.
+
+--disable-plugins-regexp
+ -run-plugins-regexp
+
+This will take plugin by regexp separated by commas
+
+--disable-plugins-regexp cms,blog
+ -run-plugins-regexp cms,blog
+
+This is particularly useful when:
+
+- I see a site
+- And it looks like blog
+- I see whatweb passive mode doesn't show anything
+- I want to scan it with aggressive mode
+- And I don't want to send huge traffic like Nikto
+
+Then I will run whatweb with  -run-plugins-regexp blog which I expect to scan all blog's aggressive methods
+
 
 Keywords plugin?
 ------------------------
@@ -126,16 +162,16 @@ Should :html_comments, css, script be implemented as plugin elements or separate
 ------------------------
 
 Aung Khant: 
-recently I analyzed web app scanners reason of false positives. I let nikto to run TP-link router. It issues a dozen of XSS when it sees its response in html comments:
+Recently I analyzed web app scanners reason of false positives. I let nikto to run TP-link router. It issues a dozen of XSS when it sees its response in html comments:
 
+```html
 <!--Web Server Error Report:<HR>
 
 <H1>Server Error: 501 Not Implemented</H1>
 
 Operating System Error Nr:3997698: <P><HR><H2>File not
 found</H2><P><P><HR><H1>/%0a%0a%3Cscript%3Ealert(%5C%22Vulnerable%5C%22)%3C/script%3E.</H1><P>-->
-
-_____________________________________________
+```
 
 So, I hope WhatWeb's :text strips out all those HTML comments?
 
