@@ -55,11 +55,17 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 
 * AdaptCMS
 
+* Allomani - E-Store
+
+* Allomani - Super Multimedia
+
 * AJ Article Persistent
 
 * AJ HYIP MERIDIAN
 
 * AJ HYIP PRIME
+
+* Bilder Upload Script
 
 * BS Auction
 
@@ -73,6 +79,8 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 
 * BaconMap
 
+* Ecomat CMS
+
 * Edgephp Clickbank Affiliate Marketplace
 
 * Entrans
@@ -82,6 +90,8 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 * Free PHP photo gallery script
 
 * IBM Bladecenter Management
+
+* iNet Online Community
 
 * IXXO Cart
 
@@ -101,6 +111,8 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 
 * Pre Multi-Vendor Shopping Malls
 
+* PTCPay
+
 * RapidLeech Scripts
 
 * Simple Document Management System
@@ -110,6 +122,10 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 * SugarCRM
 
 * Tycoon CMS
+
+* YPNinc JokeScript
+
+* YPNinc PHP Realty Script
 
 * ZeeAdbox
 
