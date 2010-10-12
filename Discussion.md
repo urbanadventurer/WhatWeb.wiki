@@ -86,3 +86,109 @@ whatweb-0.4.4$ cat plugins/*.rb | grep -i Shodan
 * \# About 543 Shodan results for Server:NetEVI @ 2010-07-22
 * \# About 50 SHODAN results for Server:"Observer XT (c) Veo" @ 2010-07-18
 
+How should POST data be treated?
+------------------------
+(2:00:14 PM) Aung Khant: 
+I also desire POST request. Some frameworks issue unique error response when we do invalid post request
+
+`:url_post=>'/', :post_data=>'null=null'`
+
+(2:01:38 PM) bcoles:
+
+post can be achieved with custom ruby but it might be worth adding :url_post or :post or something. i'll add it to discussion
+
+
+Should we also profile app vendors?
+------------------------
+(1:49:49 PM) Aung Khant: 
+should we also profile app vendor? like "site design by ABC Ltd"
+
+(1:50:24 PM) Aung Khant: 
+site powered by ??
+
+(1:52:08 PM) bcoles: 
+I think so. i've done one of two plugins in the past, but i can't remember what the names were. I've only written plugins for vendors in instances where the vendors use their own custom software
+
+(1:53:12 PM) Aung Khant: 
+yes. I think so. then we should do like vendor-ABC.rb ?
+
+
+Should :html_comments, css, script be implemented as plugin elements or separate plugins?
+------------------------
+
+Aung Khant: 
+recently I analyzed web app scanners reason of false positives. I let nikto to run TP-link router. It issues a dozen of XSS when it sees its response in html comments:
+
+&lt;!--Web Server Error Report:&lt;HR&gt;
+
+&lt;H1&gt;Server Error: 501 Not Implemented&lt;/H1&gt;
+
+Operating System Error Nr:3997698: &lt;P&gt;&lt;HR&gt;&lt;H2&gt;File not
+found&lt;/H2&gt;&lt;P&gt;&lt;P&gt;&lt;HR&gt;&lt;H1&gt;/%0a%0a%3Cscript%3Ealert(%5C%22Vulnerable%5C%22)%3C/script%3E.&lt;/H1&gt;&lt;P&gt;--&gt;
+
+_____________________________________________
+
+So, I hope WhatWeb's :text strips out all those HTML comments?
+
+(1:11:30 PM) bcoles: 
+I don't think so. In fact some matches are made with HTML comments
+
+(1:11:53 PM) Aung Khant: 
+then we need to refine?
+
+(1:12:40 PM) Aung Khant: 
+like :html_comments
+
+(1:13:50 PM) bcoles: 
+Maybe. It's not detecting vulnerabilities though, so I don't see text being reflected in HTML comments as an issue. It may be an issue if someone used to run a web app but commented out the link when they changed to another web app.
+
+html_comments might be the way to go. i'll think about it
+
+(1:21:27 PM) Aung Khant: 
+yeah. there are times we have/need to look for patterns in
+
+* html comments
+* css
+* script
+
+(1:21:41 PM) Aung Khant: 
+:html_comment, :css, :script will do better
+
+(1:21:54 PM) bcoles: 
+they can all be achieved with regex though
+
+(1:22:21 PM) Aung Khant: 
+yes for most times. 
+
+(1:22:38 PM) Aung Khant: 
+I mean for too general words
+
+(1:22:42 PM) Aung Khant: 
+english words
+
+(1:23:01 PM) bcoles: 
+do you have an example?
+
+(1:23:03 PM) Aung Khant: 
+maybe email address or something like this. 
+
+(1:23:27 PM) Aung Khant: 
+such as "script coded by john@thiscms.org"
+
+(1:23:30 PM) bcoles: 
+like utf-8?
+
+(1:23:38 PM) Aung Khant: 
+"scripts taken from www.xxxx.com"
+
+(1:23:55 PM) Aung Khant: 
+such words are too general; sometimes embedded 
+
+(1:24:14 PM) Aung Khant: 
+if we look for such words in regexp/text too many false positives will occur
+
+(1:24:52 PM) Aung Khant: 
+Those are last choice, when we can't fingerprint an app.
+
+(1:25:14 PM) Aung Khant: 
+Some apps might be too hard to fingerprint, hard to tell difference.
