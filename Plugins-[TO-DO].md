@@ -1,3 +1,5 @@
+**Note to New Contributors**
+
 In an attempt to prevent duplicate plugins development, **before** writing them.
 
 1. Check your desired plugins in ./plugins/
@@ -6,6 +8,11 @@ In an attempt to prevent duplicate plugins development, **before** writing them.
 4. Start writing new plugins
 5. Update this page accordingly by removing what you've written
 6. Test your plugins well against a wide range of targets as many as possible
+
+**Description**
+
+* Allocated   - means "those" so called cms/apps will be fingerprinted by associated person to generate plugin
+* Unallocated - means there is no one currently assigned to write plugins for those so call cms/apps. New plugin author can start from that list.
 ____________________________________________________________________________
 
 
