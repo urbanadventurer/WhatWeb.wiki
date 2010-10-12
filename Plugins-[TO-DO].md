@@ -3,7 +3,13 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 
 **Unallocated**
 
+N/A
+
+
+**Allocated [ yehgdotnet ]**
+
 Outlook Web Access
+Common PHP Frameworks (Zend, CodeIgniter, Symfony,..etc)
 
 
 **Allocated [ bcoles ]**
