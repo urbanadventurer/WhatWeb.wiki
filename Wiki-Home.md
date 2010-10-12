@@ -9,6 +9,8 @@ About WhatWeb
 
 [[README|http://github.com/urbanadventurer/WhatWeb/blob/master/README]]
 
+[[Features|Features]]
+
 [[Usage|Usage]]
 
 [[Installation|http://github.com/urbanadventurer/WhatWeb/blob/master/INSTALL]]
@@ -28,7 +30,7 @@ Development
 
 [[Plugins [TO DO]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]]
 
-[[Plugins Development Tools|http://github.com/urbanadventurer/WhatWeb/tree/master/plugin-development/]]
+[[Plugin Development Tools|http://github.com/urbanadventurer/WhatWeb/tree/master/plugin-development/]]
 
 Related Projects
 -----------------------
