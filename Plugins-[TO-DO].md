@@ -1,4 +1,12 @@
-In an attempt to prevent duplicate plugins, please assign plugins to yourself on this page **before** writing them.
+In an attempt to prevent duplicate plugins development, **before** writing them.
+
+1. Check your desired plugins in ./plugins/
+2. Check them on this page 
+3. If you don't find them, write them down on this page so that others can see what you'll be doing
+4. Start writing new plugins
+5. Update this page accordingly by removing what you've written
+6. Test your plugins well against a wide range of targets as many as possible
+____________________________________________________________________________
 
 
 
