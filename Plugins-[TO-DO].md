@@ -20,11 +20,9 @@ Localization (detect what language the page is written)
 
 Outlook Web Access
 
-Common PHP Frameworks (Zend, CodeIgniter, Symfony, Swiftlet, ....etc)
+Common PHP Frameworks (Zend, CodeIgniter, Symfony, Swiftlet, zf-cmf, ....etc)
 
 obcommerce
-
-
 
 
 **Allocated [ bcoles ]**
