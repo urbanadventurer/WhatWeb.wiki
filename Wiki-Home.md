@@ -4,21 +4,31 @@ Wiki Home
 Welcome to the WhatWeb wiki homepage!
 
 
-Help & Support
+About WhatWeb
 -----------------------
 
 [[README|http://github.com/urbanadventurer/WhatWeb/blob/master/README]]
 
-[[INSTALL|http://github.com/urbanadventurer/WhatWeb/blob/master/INSTALL]]
+[[Usage|Usage]]
+
+[[Installation|http://github.com/urbanadventurer/WhatWeb/blob/master/INSTALL]]
 
 Development
 -----------------------
 
 [[Discussion|Discussion]]
 
+[[Known Issues|Known Issues]]
+
+**Plugins**
+
 [[How to develop WhatWeb plugins|How to develop WhatWeb plugins]]
 
+[[Plugins|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
+
 [[Plugins [TO DO]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]]
+
+[[Plugins Development Tools|http://github.com/urbanadventurer/WhatWeb/tree/master/plugin-development/]]
 
 Related Projects
 -----------------------
