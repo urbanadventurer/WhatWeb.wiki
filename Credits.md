@@ -17,19 +17,6 @@ Homepage: http://anemone.rubyforge.org/
 
 License: MIT
 
-
-**Community Plugins**
-
-Thank you to the following people who have contributed plugins to WhatWeb.
-
-* Brendan Coles (Major contributor!)
-* Emilio Casbas
-* Louis Nyffenegger
-* Patrik Wallström
-* Caleb Anderson
-* Tonmoy Saikia
-* Michal Ambroz for writing the Makefile and Man pages, not plugins.
-
 **News**
 
 [[WhatWeb Integrated Into Backtrack|http://www.backtrack-linux.org/forums/tool-requests/2582-whatweb-website-fingerprinting.html]]
@@ -43,3 +30,18 @@ WhatWeb 0.4.4 featured on [[Packetstorm Security|http://packetstormsecurity.org/
 [[http://hackertarget.com/whatweb-scan/|http://hackertarget.com/whatweb-scan/]]
 
 [[http://whatweb.net/|http://whatweb.net/]]
+
+
+**Community Plugins**
+
+Thank you to the following people who have contributed plugins to WhatWeb.
+
+* Brendan Coles (Major contributor!)
+* Emilio Casbas
+* Louis Nyffenegger
+* Patrik Wallström
+* Caleb Anderson
+* Tonmoy Saikia
+* Aung Khant
+* Michal Ambroz for writing the Makefile and Man pages, not plugins.
+
