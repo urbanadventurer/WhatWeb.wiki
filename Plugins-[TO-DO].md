@@ -32,125 +32,125 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 **Allocated [ bcoles ]**
 
 
-UCenter Home
+* UCenter Home
 
-2daybiz Businesscard Script
+* 2daybiz Businesscard Script
 
-AJ Article Persistent
+* AJ Article Persistent
 
-AJ HYIP MERIDIAN
+* AJ HYIP MERIDIAN
 
-AJ HYIP PRIME
+* AJ HYIP PRIME
 
-APT-WEBSHOP-SYSTEM
+* APT-WEBSHOP-SYSTEM
 
-Auto CMS
+* Auto CMS
 
-BS Auction
+* BS Auction
 
-BS Auto Classifieds 
+* BS Auto Classifieds 
 
-BS Classifieds Ads
+* BS Classifieds Ads
 
-BS Events Directory
+* BS Events Directory
 
-BS Scripts Directory
+* BS Scripts Directory
 
-ClickAndRank Script
+* ClickAndRank Script
 
-CMS Ignition
+* CMS Ignition
 
-DM Filemanager
+* DM Filemanager
 
-eXtreme Message Board
+* eXtreme Message Board
 
-EZ-Oscommerce
+* EZ-Oscommerce
 
-Free PHP photo gallery script
+* Free PHP photo gallery script
 
-GetSimple CMS
+* GetSimple CMS
 
-GuestBook Script PHP
+* GuestBook Script PHP
 
-I-net Enquiry Management Script
+* I-net Enquiry Management Script
 
-LINK CMS
+* LINK CMS
 
-My Kazaam Address & Contact Organizer
+* My Kazaam Address & Contact Organizer
 
-Nuked-Klan Module Partenaires NK
+* Nuked-Klan Module Partenaires NK
 
-Open-Realty
+* Open-Realty
 
-ORACLE BPM Process Administrator
+* ORACLE BPM Process Administrator
 
-Pluck
+* Pluck
 
-Pre Dynamic Institution Web
+* Pre Dynamic Institution Web
 
-Pre E-Smart Cart
+* Pre E-Smart Cart
 
-Pre Podcast Portal
+* Pre Podcast Portal
 
-Pre SoftClones Marketing Management System
+* Pre SoftClones Marketing Management System
 
-Pre Web Host System
+* Pre Web Host System
 
-Pre Multi-Vendor Shopping Malls
+* Pre Multi-Vendor Shopping Malls
 
-RapidLeech Scripts
+* RapidLeech Scripts
 
-RedShop
+* RedShop
 
-Simple Forum PHP
+* Simple Forum PHP
 
-sNews
+* sNews
 
-sX-Shop
+* sX-Shop
 
-T-dreams Announcement Script
+* T-dreams Announcement Script
 
-TheHostingTool
+* TheHostingTool
 
-Tycoon CMS Record Script
+* Tycoon CMS Record Script
 
-XAOS CMS
+* XAOS CMS
 
-ZeeAdbox
+* ZeeAdbox
 
-ZeeMatri
+* ZeeMatri
 
-ZeeNetworking
+* ZeeNetworking
 
-I-net Enquiry Management Script
+* I-net Enquiry Management Script
 
-Edgephp Clickbank Affiliate Marketplace
+* Edgephp Clickbank Affiliate Marketplace
 
-CMS Contentia 
+* CMS Contentia 
 
-HoloCMS 
+* HoloCMS 
 
-IXXO Cart
+* IXXO Cart
 
-i-Gallery
+* i-Gallery
 
-Inout Ad server
+* Inout Ad server
 
-Inout Article Base
+* Inout Article Base
 
-Inout Music
+* Inout Music
 
-pithcms 
+* pithcms 
 
-Simple Document Management System
+* Simple Document Management System
 
-Auto Dealer
+* Auto Dealer
 
-IBM Bladecenter Management
+* IBM Bladecenter Management
 
-CMS MY Site
+* CMS MY Site
 
-CMS WebManager-Pro
+* CMS WebManager-Pro
 
-Expression CMS
+* Expression CMS
 
