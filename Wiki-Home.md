@@ -11,9 +11,11 @@ About WhatWeb
 
 [[Usage|Usage]]
 
+[[Installation|Installation]]
+
 [[Plugins|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
 
-[[Installation|http://github.com/urbanadventurer/WhatWeb/blob/master/INSTALL]]
+[[Credits|Credits]]
 
 [[Related Projects|Related Projects]]
 
