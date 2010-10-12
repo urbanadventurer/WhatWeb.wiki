@@ -24,6 +24,10 @@ Common PHP Frameworks (Zend, CodeIgniter, Symfony, Swiftlet, zf-cmf, ....etc)
 
 obcommerce
 
+SugarCRM
+
+vTigerCRM
+
 
 **Allocated [ bcoles ]**
 
