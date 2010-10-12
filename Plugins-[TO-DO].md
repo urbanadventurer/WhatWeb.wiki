@@ -30,9 +30,6 @@ In an attempt to prevent duplicate plugins, please assign plugins to yourself on
 
 * sX-Shop
 
-* TheHostingTool
-
-
 
 
 **Unallocated**
