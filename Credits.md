@@ -19,11 +19,13 @@ License: MIT
 
 **News**
 
-[[WhatWeb Integrated Into Backtrack|http://www.backtrack-linux.org/forums/tool-requests/2582-whatweb-website-fingerprinting.html]]
+Andrew Horton and Patrick Thomas are using two recently developed tools (WhatWeb by Andrew and BlindElephant by Patrick) to update the global vulnerability census for 2010, discovering un-patched and vulnerable devices and applications across a sample of 2 million hosts for their speech [[How Does Your Gut Stack Up|https://kiwicon.org/the-con/talks/#e32]] at [[Kiwicon 2010|https://kiwicon.org/the-con/talks/]].
 
-WhatWeb 0.4.5 featured on [[Packetstorm Security|http://packetstormsecurity.org/]]
+[[WhatWeb has been Integrated Into Backtrack|http://www.backtrack-linux.org/forums/tool-requests/2582-whatweb-website-fingerprinting.html]]
 
-WhatWeb 0.4.4 featured on [[Packetstorm Security|http://packetstormsecurity.org/]]
+WhatWeb 0.4.5 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during August 2010.
+
+WhatWeb 0.4.4 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during July 2010.
 
 **Wrappers**
 
