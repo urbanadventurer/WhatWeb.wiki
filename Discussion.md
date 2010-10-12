@@ -4,17 +4,23 @@ Suggestions and discussion go here.
 
 Should plugins be categorized?
 ------------------------
-Maybe. i.e. javascript libraries for ( mootools, jquery, prototype)
+Maybe. i.e.
+    javascript libraries for (mootools, jquery, prototype)
     server (IIS/ Apache)
     cgi language (PHP, ASP, CFM)
-    CMS (Joomla, Mambo, )   / Blogging Platform (wordpress, typepad) 
-    statistics (google analytics, quantcast)
+    CMS (Joomla, Mambo)   / Blogging Platform (wordpress, typepad) 
+    statistics (google analytics, quantcast, awstats)
 
 Layers :  	Server, Language, Program, Javascript
 Content:	Contact
 
 CMS is a type of Program,
 Stats is a type of Javascript or Program
+
+
+Should :text=> matches be case insensitive?
+------------------------
+Case insensitive matches are currently done with regex. Regex matches are slower than text matches, however making text matches case insensitive would require changing many of the text matches to regex. For this reason text matches should remain case sensitive.
 
 
 Option to not display hashes?
@@ -65,7 +71,7 @@ becomes:
 {:name=>"PastVisitor Cookie", :shodan=>/set-cookie:[\s]*PastVisitor=[0-9]+.*/ },
 ```
 
-I think ShodanHQ has gained enough publicity that using "shodan=>" would make sense.
+I think ShodanHQ has gained enough publicity that using "shodan=>" would make sense. Alternatively you could use "header=>"
 
 I've noted a few plugins where this could be useful:
 whatweb-0.4.4$ cat plugins/*.rb | grep -i Shodan
