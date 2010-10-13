@@ -3,7 +3,7 @@ To get started modify plugin-template.rb.txt in the my-plugins folder. Rename it
 Also read the tutorial on writing WhatWeb plugins at [[How to develop WhatWeb plugins|How to develop WhatWeb plugins]].
 
 
-==Typical Plugin (Example)==
+Typical Plugin (Example)
 --------------------
 
 A typical plugin looks like this:
@@ -45,7 +45,7 @@ A typical plugin looks like this:
 	end
 ```
 
-==Matches==
+Matches
 --------------------
 
 There are 3 levels to a plugin. Simple matches, passive and aggressive tests. You don’t need to know ruby to write plugins with simple matches. Passive and aggressive tests are written in ruby.
