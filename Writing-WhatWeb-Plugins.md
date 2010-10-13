@@ -1,3 +1,19 @@
+**Note to New Contributors**
+
+Please read this **before** writing a plugin.
+
+1. Check your desired plugins in [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
+2. Check them on this page - http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[TO-DO]
+3. If you don't find them, write them down on this page so that others can see what you'll be doing
+4. Start writing new plugins
+5. Update this page accordingly by removing what you've written
+6. Test your plugins well against a wide range of targets as many as possible
+7. Submit your new plugins via [[email| horton.nz[at]gmail.com]] or [[forking|http://help.github.com/forking]] the project or via the [[Issues|http://github.com/urbanadventurer/WhatWeb/issues]] page.
+
+
+Getting Started
+--------------------
+
 To get started modify plugin-template.rb.txt in the my-plugins folder. Rename it to your desired one like my-first-plugin.rb which will be run by WhatWeb without your needing to put it into [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]] folder. 
 
 Also read the tutorial on writing WhatWeb plugins at [[How to develop WhatWeb plugins|How to develop WhatWeb plugins]].
