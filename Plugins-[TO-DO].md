@@ -36,6 +36,13 @@ ____________________________________________________________________________
 
 * get-pattern (generate url signatures on the fly)
 
+* X-XSS-Protection 
+
+* Server Version
+
+* TP-Link Router
+
+* 2Wire Router
 
 
 **Allocated [ bcoles ]**
