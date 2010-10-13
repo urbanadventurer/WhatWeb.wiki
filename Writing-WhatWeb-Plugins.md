@@ -1,9 +1,9 @@
-To get started modify plugin-template.rb.txt in the my-plugins folder.
+To get started modify plugin-template.rb.txt in the my-plugins folder. Rename it to your desired one like my-first-plugin.rb which will be run by WhatWeb without your needing to put it into [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]] folder. 
 
 Also read the tutorial on writing WhatWeb plugins at [[How to develop WhatWeb plugins|How to develop WhatWeb plugins]].
 
 
-Typical Plugin (Example)
+==Typical Plugin (Example)==
 --------------------
 
 A typical plugin looks like this:
@@ -45,7 +45,7 @@ A typical plugin looks like this:
 	end
 ```
 
-Matches
+==Matches==
 --------------------
 
 There are 3 levels to a plugin. Simple matches, passive and aggressive tests. You don’t need to know ruby to write plugins with simple matches. Passive and aggressive tests are written in ruby.
@@ -90,3 +90,8 @@ Passive tests add matches to the m array, each match is a hash containing the na
 The entire hash is returned with Full output, Brief output returns just the match, :version and :string
 
 To discover the regular expressions to match against, wget about 20-30 examples into the tests/ folder. Be aware that some software can have dramatic variations between versions.
+
+
+==How to generate a signature with ease==
+
+//TODO
