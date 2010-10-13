@@ -93,5 +93,6 @@ To discover the regular expressions to match against, wget about 20-30 examples 
 
 
 Generating a signature with ease
+--------------------
 
 //TODO
