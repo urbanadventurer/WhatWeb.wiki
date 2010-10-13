@@ -1,14 +1,14 @@
 **Note to New Contributors**
 
-In an attempt to prevent duplicate plugins development, **before** writing them.
+This page has been created in an attempt to prevent duplicate plugins from being developed. Please read this **before** writing a plugin.
 
-1. Check your desired plugins in ./plugins/
+1. Check your desired plugins in [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
 2. Check them on this page 
 3. If you don't find them, write them down on this page so that others can see what you'll be doing
 4. Start writing new plugins
 5. Update this page accordingly by removing what you've written
 6. Test your plugins well against a wide range of targets as many as possible
-7. Submit your new plugins via email or forking the projects or via Issues page.
+7. Submit your new plugins via email or [[forking|http://help.github.com/forking]] the project or via the [[Issues|http://github.com/urbanadventurer/WhatWeb/issues]] page.
 
 **Description**
 
