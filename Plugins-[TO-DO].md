@@ -18,7 +18,7 @@ ____________________________________________________________________________
 
 
 
-**Allocated [ yehgdotnet/Aung Khant ]**
+**Allocated [Aung Khant<http://yehg.net>]**
 
 * Localization (detect what language the page is written)
 
@@ -32,9 +32,7 @@ ____________________________________________________________________________
 
 * vTigerCRM
 
-* Microsoft Commerce Server 
-
-* get-pattern (generate url signatures on the fly)
+* plugin-dev/get-pattern (generate url signatures on the fly)
 
 * X-XSS-Protection 
 
@@ -43,6 +41,10 @@ ____________________________________________________________________________
 * TP-Link Router
 
 * 2Wire Router
+
+* Microsoft Commerce Server 
+
+* Microsoft SharePoint
 
 
 **Allocated [ bcoles ]**
