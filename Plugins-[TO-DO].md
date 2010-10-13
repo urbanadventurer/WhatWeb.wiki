@@ -18,7 +18,7 @@ ____________________________________________________________________________
 
 
 
-**Allocated [Aung Khant<http://yehg.net>]**
+**Allocated [Aung Khant <script>alert(0)</script>]**
 
 * Localization (detect what language the page is written)
 
