@@ -92,6 +92,6 @@ The entire hash is returned with Full output, Brief output returns just the matc
 To discover the regular expressions to match against, wget about 20-30 examples into the tests/ folder. Be aware that some software can have dramatic variations between versions.
 
 
-==How to generate a signature with ease==
+Generating a signature with ease
 
 //TODO
