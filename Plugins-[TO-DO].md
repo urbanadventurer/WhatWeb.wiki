@@ -8,7 +8,7 @@ This page has been created in an attempt to prevent duplicate plugins from being
 4. Start writing new plugins
 5. Update this page accordingly by removing what you've written
 6. Test your plugins well against a wide range of targets as many as possible
-7. Submit your new plugins via email or [[forking|http://help.github.com/forking]] the project or via the [[Issues|http://github.com/urbanadventurer/WhatWeb/issues]] page.
+7. Submit your new plugins via [[email| horton.nz[at]gmail.com]] or [[forking|http://help.github.com/forking]] the project or via the [[Issues|http://github.com/urbanadventurer/WhatWeb/issues]] page.
 
 **Description**
 
