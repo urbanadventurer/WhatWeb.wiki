@@ -24,7 +24,7 @@ ____________________________________________________________________________
 
 * plugin-dev/nikto-2-whatweb (convert nikto db_tests to whatweb compatible plugin)
 
-* plugin-dev/whatweb-2-nikto (convert whatweb plugins to one line form of nikto db_tests)
+* plugin-dev/metasploit-2-whatweb (convert metasploit web check to whatweb compatible plugin)
 
 * Localization (detect what language the page is written)
 
