@@ -34,6 +34,8 @@ ____________________________________________________________________________
 
 * Microsoft Commerce Server 
 
+* get-pattern (generate url signatures on the fly)
+
 
 
 **Allocated [ bcoles ]**
