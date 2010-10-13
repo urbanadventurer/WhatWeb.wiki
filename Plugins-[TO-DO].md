@@ -20,6 +20,12 @@ ____________________________________________________________________________
 
 **Allocated [Aung Khant]**
 
+* plugin-dev/get-pattern (generate url signatures on the fly)
+
+* plugin-dev/nikto-2-whatweb (convert nikto db_tests to whatweb compatible plugin)
+
+* plugin-dev/whatweb-2-nikto (convert whatweb plugins to one line form of nikto db_tests)
+
 * Localization (detect what language the page is written)
 
 * Common App Frameworks (Zend, CodeIgniter, Symfony, Swiftlet, zf-cmf)
@@ -29,8 +35,6 @@ ____________________________________________________________________________
 * Obcommerce
 
 * vTigerCRM
-
-* plugin-dev/get-pattern (generate url signatures on the fly)
 
 * X-XSS-Protection 
 
