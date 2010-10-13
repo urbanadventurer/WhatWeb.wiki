@@ -43,17 +43,11 @@ ____________________________________________________________________________
 
 **Allocated [ bcoles ]**
 
-* HoloCMS
-
 * i-Gallery
 
 * pithcms
 
-* Simple Forum PHP
-
 * sNews
-
-* sX-Shop
 
 
 
@@ -122,6 +116,8 @@ ____________________________________________________________________________
 * RapidLeech Scripts
 
 * Simple Document Management System
+
+* Simple Forum PHP
 
 * Site2Nite
 
