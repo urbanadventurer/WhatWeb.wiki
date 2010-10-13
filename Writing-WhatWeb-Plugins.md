@@ -3,7 +3,7 @@
 Please read this **before** writing a plugin.
 
 1. Check your desired plugins in [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
-2. Check them on this page - http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[TO-DO]
+2. Check them on this page - [[http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[TO-DO]]]
 3. If you don't find them, write them down on this page so that others can see what you'll be doing
 4. Start writing new plugins
 5. Update this page accordingly by removing what you've written
