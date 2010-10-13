@@ -100,7 +100,7 @@ Supported GHDB codes are:
 	* filetype:
 
 
-Each plugin can access @body, @meta, @status, @base_uri, @md5 and @tagpattern variables. 
+Each plugin can access @body, @meta, @status, @base_uri, @md5, @ip and @tagpattern variables. 
 
 Passive tests add matches to the m array, each match is a hash containing the name of the match, probability and more.
 The entire hash is returned with Full output, Brief output returns just the match, :version and :string
