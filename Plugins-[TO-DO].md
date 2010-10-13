@@ -18,13 +18,11 @@ ____________________________________________________________________________
 
 
 
-**Allocated [Aung Khant <script>alert(0)</script>]**
+**Allocated [Aung Khant]**
 
 * Localization (detect what language the page is written)
 
-* Outlook Web Access
-
-* Common App Frameworks (Zend, CodeIgniter, Symfony, Swiftlet, zf-cmf, ....etc)
+* Common App Frameworks (Zend, CodeIgniter, Symfony, Swiftlet, zf-cmf)
 
 * Helma (http://helma.org/, eg, www.pcapr.com)
 
@@ -38,13 +36,9 @@ ____________________________________________________________________________
 
 * Server Version
 
-* TP-Link Router
+* Routers (TP-Link, 2Wire, LinkSys)
 
-* 2Wire Router
-
-* Microsoft Commerce Server 
-
-* Microsoft SharePoint
+* Microsoft Servers (Outlook Web Access,Commerce Server , SharePoint)
 
 
 **Allocated [ bcoles ]**
