@@ -41,6 +41,10 @@ ____________________________________________________________________________
 * 2Wire
 
 * Third-Party Addons 
+ ( There have been vulnerabilities in third party 
+[[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]]
+[[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]] )
+
               - Analytics (Google Analytics, Yahoo ..)
               - CaptCha (Recaptcha, ..etc)
               - Video Players (Youtube, Vimeo, ...etc)
