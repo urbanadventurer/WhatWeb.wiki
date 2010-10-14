@@ -44,11 +44,11 @@ ____________________________________________________________________________
 
 * WWW-Authenticate
 
-* Microsoft Servers (Outlook Web Access,Commerce Server , SharePoint)
+* **Microsoft Servers** (Outlook Web Access,Commerce Server , SharePoint) <--- we already have a SharePoint plugin
 
 * Server Versions
 
-* ColdFusion
+* **ColdFusion**  <--- we already have a ColdFusion plugin
 
 * Third-Party Addons (into each module for ease of maintainability)
  ( There have been vulnerabilities in third party addons - 
@@ -63,7 +63,10 @@ ____________________________________________________________________________
 
 **Allocated [ bcoles ]**
 
-PluXml
+* Script
+* Favicon  - Path and md5 hash in aggressive mode
+* Meta-LastModified
+* Meta-Author
 
 
 **Unallocated**
@@ -132,7 +135,7 @@ PluXml
 
 * RapidLeech Scripts
 
- Ronny CMS
+* Ronny CMS
 
 * Simple Document Management System
 
@@ -162,6 +165,10 @@ PluXml
 ____________________________________________________
 
 **Favicon Hashes**
+
+These hashes are from [[Favicon-DB.rb|http://github.com/urbanadventurer/WhatWeb/blob/master/plugins/Favicon-DB.rb]].
+
+A separate plugin needs to be written for each one of these. Plugins may already exist for some of these.
 
 ```ruby
 # penguin
