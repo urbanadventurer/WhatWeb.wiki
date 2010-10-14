@@ -90,65 +90,65 @@ Work in progress.
 * Title
 * Mailto (technically anchor `<a>` element)
 
-**CMS**
+**Program**
 
-* 1024-CMS.rb
-* AdaptCMS.rb
-* allinta-CMS.rb
-* amiro-CMS.rb
-* anecms.rb
-* Auto-CMS.rb
-* chillyCMS.rb
-* CMScontrol.rb
-* CMScout.rb
-* cmsimple.rb
-* CMSQLite.rb
-* CMS-WebManager-Pro.rb
-* cruxCMS.rb
-* cushy-cms.rb
-* custom-CMS.rb
-* Diferior-CMS.rb
-* DiY-CMS.rb
-* dotcms.rb
-* eazyCMS.rb
-* Elxis-CMS.rb
-* empireCMS.rb
-* EZCMS.rb
-* Fidion-CMS.rb
-* frog-cms.rb
-* HoloCMS.rb
-* Hycus-CMS.rb
-* iGaming-CMS.rb
-* jamm-cms.rb
-* LINK-CMS.rb
-* Macs-CMS.rb
-* mambo.rb
-* modx-cms.rb
-* movable_type.rb
-* netious-cms.rb
-* opencms.rb
-* Orbis-CMS.rb
-* phpwcms.rb
-* PithCMS.rb
-* pligg-cms.rb
-* plone.rb
-* Quick.Cms.rb
-* rumba-CMS.rb
-* runcms.rb
-* saurus-cms.rb
-* S-CMS.rb
-* smodCMS.rb
-* subdreamer-cms.rb
-* subrion-cms.rb
-* syndeoCMS.rb
-* syntaxCMS.rb
-* TCMS.rb
-* Textpattern-CMS.rb
-* tomatoCMS.rb
-* typepad.rb
-* Whizzy-CMS.rb
-* xhp-cms.rb
-* Zimplit-CMS.rb
+* 1024-CMS
+* AdaptCMS
+* allinta-CMS
+* amiro-CMS
+* anecms
+* Auto-CMS
+* chillyCMS
+* CMScontrol
+* CMScout
+* cmsimple
+* CMSQLite
+* CMS-WebManager-Pro
+* cruxCMS
+* cushy-cms
+* custom-CMS
+* Diferior-CMS
+* DiY-CMS
+* dotcms
+* eazyCMS
+* Elxis-CMS
+* empireCMS
+* EZCMS
+* Fidion-CMS
+* frog-cms
+* HoloCMS
+* Hycus-CMS
+* iGaming-CMS
+* jamm-cms
+* LINK-CMS
+* Macs-CMS
+* mambo
+* modx-cms
+* movable_type
+* netious-cms
+* opencms
+* Orbis-CMS
+* phpwcms
+* PithCMS
+* pligg-cms
+* plone
+* Quick.Cms
+* rumba-CMS
+* runcms
+* saurus-cms
+* S-CMS
+* smodCMS
+* subdreamer-cms
+* subrion-cms
+* syndeoCMS
+* syntaxCMS
+* TCMS
+* Textpattern-CMS
+* tomatoCMS
+* typepad
+* Whizzy-CMS
+* xhp-cms
+* Zimplit-CMS
 * Wordpress
 
 **Vendor**
@@ -161,20 +161,19 @@ Work in progress.
 
 **Development**
 
-* footer-hash.rb
-* header-hash.rb
-* tagpattern-hash.rb
+* footer-hash
+* header-hash
+* tagpattern-hash
 * generic-x-powered-by
 
 **Third Party Libraries**
 
-* google-analytics2.rb
-* google-analytics.rb
-* jquery.rb
-* lightbox.rb
-* prototype.rb
-* quantcast.rb
-* scriptaculous.rb
+* google-analytics
+* jquery
+* lightbox
+* prototype
+* quantcast
+* scriptaculous
 
 **Datamine**
 
