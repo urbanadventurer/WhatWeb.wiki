@@ -40,7 +40,7 @@ ____________________________________________________________________________
 
 * 2Wire
 
-* WebServerX (src: http://sourceforge.net/projects/wserverxkit/, eg: http://uptime.netcraft.com/up/graph?site=lakegeorgestories.com)
+* WebServerX (src: http://sourceforge.net/projects/wserverxkit/, eg: joomla16.terraluna.nu, lakegeorgestories.com)
 
 * Third-Party Addons 
  ( There have been vulnerabilities in third party addons - 
