@@ -44,13 +44,12 @@ ____________________________________________________________________________
 
 * WWW-Authenticate
 
-* **Microsoft Servers** (Outlook Web Access,Commerce Server , SharePoint) <--- we already have a SharePoint plugin
+* **Microsoft Servers** (Outlook Web Access,Commerce Server)
 
 * Server Versions
 
-* **ColdFusion**  <--- we already have a ColdFusion plugin
 
-* Third-Party Addons (into each module for ease of maintainability)
+* Third-Party Addons (separate into each plugin for ease of maintainability)
  ( There have been vulnerabilities in third party addons - 
 [[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]] , 
 [[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]] )
