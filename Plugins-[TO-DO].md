@@ -62,11 +62,11 @@ ____________________________________________________________________________
 
 **Allocated [ bcoles ]**
 
-* Script
-* Favicon  - Path and md5 hash in aggressive mode
-* Meta-LastModified
-* Meta-Author
+* N/A
 
+**Allocated [ urbanadventurer ]**
+
+* N/A
 
 **Unallocated**
 
