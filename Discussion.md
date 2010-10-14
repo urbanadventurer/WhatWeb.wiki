@@ -1,45 +1,247 @@
 Suggestions and discussion go here.
 
-
-
-Should plugins be categorized?
 ------------------------
-Maybe. i.e.
-    javascript libraries for (mootools, jquery, prototype)
-    server (IIS/ Apache)
-    cgi language (PHP, ASP, CFM)
-    CMS (Joomla, Mambo)   / Blogging Platform (wordpress, typepad) 
-    statistics (google analytics, quantcast, awstats)
 
-Layers :  	Server, Language, Program, Javascript
-Content:	Contact
+## Plugins
 
-CMS is a type of Program,
-Stats is a type of Javascript or Program
+### Keywords plugin?
+NOT meta keywords.
+
+It might be useful to add a keywords plugin for data scraping.
+
+`Keyword[Password], Keyword[Username:bob...], etc`
 
 
-Should :text=> matches be case insensitive?
+### Profiling App Vendors
+
+Aung Khant: 
+should we also profile app vendor? like "site design by ABC Ltd" or site powered by ??
+
+bcoles:
+I've done one or two plugins for app vendors in the past. I've only written plugins for vendors in instances where they use their own custom software.
+
+The [[BlogSmithMedia plugin|http://github.com/urbanadventurer/WhatWeb/blob/master/plugins/blogsmithmedia.rb]] by Andrew Horton serves as an example.
+
 ------------------------
-Case insensitive matches are currently done with regex. Regex matches are slower than text matches, however making text matches case insensitive would require changing many of the text matches to regex. For this reason text matches should remain case sensitive.
 
+## Changes to WhatWeb core
 
-Option to not display hashes?
+### Direction
+
+Things have been going well. WhatWeb 0.4.5 is a good, stable tool and has earned community recognition.
+
+We've been tearing webpages apart and fingerprinting them piece by piece. We've built plugins for many web applications, client side libraries and HTML elements, but now we have a few important issues to consider regarding WhatWeb's direction.
+
+**Multi-App plugins**
+
+We're at a fork in the road on this one. On one side, we can fingerprint each application individually and write a plugin for each one. On the other we can incorporate many different applications of the same type into one plugin, for example all third party javascript libraries.
+
+This isn't really a design issue so much.
+
+bcoles: I'm in favor of categorizing plugins rather than combining multiple applications into a single plugin. I'd rather see output `Google-Analytics[713526426]` than `Third-Party-Library[Google-Analytics[713526426]]`
+
+An exception would be fingerprinting generic wep apps: admin panels or web backdoors for example. Applications where you're only able to fingerprint generically using subtle clues, such as "/admin/", "/login/" or "?cmd=" in the URL. It doesn't necessarily mean that an admin panel or backdoor are present, but it's a good indication.
+
+**HTML Elements**
+
+We now have numerous plugins which return a file path from the source of an HTML element. For example,
+
+* Meta-Refresh
+* Meta-Generator
+* Redirect-Location
+* (I)Frame
+* RSS-Feed
+* Mailto
+* Title
+
+I can also see the need for a few more:
+
+* Script  - Grab javascript file path
+* HTML-Comment  - Sometimes reveals interesting information
+* Favicon  - Path and md5 hash in aggressive mode. Useful for plugin development
+* Meta-LastModified
+* Meta-Author  - data mining
+* Anchor-Tags  - data mining - would include mailto links
+
+These types of plugins are great for plugin development, data mining or noticing patterns across networks.
+
+The problem is the WhatWeb output becomes a massive wall of text, even in `--log-brief` mode.
+
+One way around this is by putting these types of plugins in a "plugin development" category and allowing the user to enable/disable certain categories.
+
+Alternatively you could suppress these plugins from the `--log-brief` mode but still write to the log file.
+
 ------------------------
-Hashes are most useful with a large dataset to find similar systems or when manually pentesting. Maybe leave it in
 
-Option to supress 404s?
+### Categories
+
+Should plugins be categorized? If so, should they be layered?:
+
+* Server
+* Language
+* Program
+* Third Party Library
+
+Work in progress.
+
+**HTML Elements**
+
+* (I)Frame
+* RSS-Feed
+* Meta-Refresh
+* Meta-Generator
+* Redirect-Location
+* Title
+* Mailto (technically anchor `<a>` element)
+
+**CMS**
+
+* 1024-CMS.rb
+* AdaptCMS.rb
+* allinta-CMS.rb
+* amiro-CMS.rb
+* anecms.rb
+* Auto-CMS.rb
+* chillyCMS.rb
+* CMScontrol.rb
+* CMScout.rb
+* cmsimple.rb
+* CMSQLite.rb
+* CMS-WebManager-Pro.rb
+* cruxCMS.rb
+* cushy-cms.rb
+* custom-CMS.rb
+* Diferior-CMS.rb
+* DiY-CMS.rb
+* dotcms.rb
+* eazyCMS.rb
+* Elxis-CMS.rb
+* empireCMS.rb
+* EZCMS.rb
+* Fidion-CMS.rb
+* frog-cms.rb
+* HoloCMS.rb
+* Hycus-CMS.rb
+* iGaming-CMS.rb
+* jamm-cms.rb
+* LINK-CMS.rb
+* Macs-CMS.rb
+* mambo.rb
+* modx-cms.rb
+* movable_type.rb
+* netious-cms.rb
+* opencms.rb
+* Orbis-CMS.rb
+* phpwcms.rb
+* PithCMS.rb
+* pligg-cms.rb
+* plone.rb
+* Quick.Cms.rb
+* rumba-CMS.rb
+* runcms.rb
+* saurus-cms.rb
+* S-CMS.rb
+* smodCMS.rb
+* subdreamer-cms.rb
+* subrion-cms.rb
+* syndeoCMS.rb
+* syntaxCMS.rb
+* TCMS.rb
+* Textpattern-CMS.rb
+* tomatoCMS.rb
+* typepad.rb
+* Whizzy-CMS.rb
+* xhp-cms.rb
+* Zimplit-CMS.rb
+* Wordpress
+
+**Vendor**
+
+* blogsmithmedia
+
+**Server**
+
+* generic-server
+
+**Development**
+
+* footer-hash.rb
+* header-hash.rb
+* tagpattern-hash.rb
+* generic-x-powered-by
+
+**Third Party Libraries**
+
+* google-analytics2.rb
+* google-analytics.rb
+* jquery.rb
+* lightbox.rb
+* prototype.rb
+* quantcast.rb
+* scriptaculous.rb
+
+**Datamine**
+
+* Aruba-Mobility-Controller-Config-File
+* Warcraft-3-Frozen-Throne-Config-File
+
+
 ------------------------
+
+### Command Line Options
+
+
+**Suppress 404s**
+
 Maybe users should just just grep for 200 or -v 404
 
-Perhaps escape brackets in output?
-------------------------
-For example, `<title>SMC[231] Console</title>` currently becomes `title[SMC[231] Console]`
+**Follow frames**
 
-Fingerprinting using HTTP headers
-------------------------
-Fingerprinting using HTTP headers would be much cleaner if shodan style searches could be performed in a similar way to GHDB.
+Many websites still use frames on intro pages. A --follow-frames option would allow WhatWeb to grab these URLs instead of being stuck trying to fingerprint a HTML frameset.
 
-For example, instead of using:
+**Don't display hashes**
+
+Hashes are most useful with a large dataset to find similar systems or when manually pentesting. Maybe leave it in. This works in with categorizing the plugins in that the user could just disable the plugin development/verbose/misc categories.
+
+------------------------
+
+### False positives
+
+False positives are prevalent in GHDB matches which is why they usually match with a certainty of 75.
+
+bcoles: I intend to fix the GHDB matches in the older plugins soon.
+
+Also, Aung Khant has suggested implementing the following match methods to reduce false positives:
+
+* html comments
+* css
+* script
+
+:html_comment, :css, :script would allow plugin writers to query only these elements which reduces false positives for common phrases such as:
+
+`"script coded by john@thiscms.org"`
+`"scripts taken from www.xxxx.com"`
+
+------------------------
+
+### Perhaps escape `[ ]` brackets in output?
+
+For example, `<title>SMC[231] Console</title>` would currently return `Title[SMC[231] Console]` but perhaps the `[ ]` should be escaped with backslashes or URL encoded `Title[SMC%5B231%5D Console]`
+
+------------------------
+
+### Should :text=> matches be case insensitive?
+
+Case insensitive matches are currently done with regex. Regex matches are slower than text matches, however making text matches case insensitive would require changing many of the text matches to regex. For this reason text matches should remain case sensitive.
+
+------------------------
+
+###  Fingerprinting using HTTP headers
+
+Fingerprinting using HTTP headers would be much cleaner if they could be searched in a similar way to GHDB. For example:
+
+**HTTP Servers**
+
 ```ruby
 server=@meta["server"] if @meta.keys.include?("server")
 server=@meta["Server"] if @meta.keys.include?("Server")
@@ -48,17 +250,13 @@ server=@meta["Server"] if @meta.keys.include?("Server")
                 end
 ```
 
-You could use:
+becomes:
 
 ```ruby
-# regex style
-{:name=>"server string", :shodan=>/[server|Server]+:[\s]*GoAhead-Webs/ },
-
-# or perhaps plain-text style, case insensitive
-{:name=>"server string", :shodan=>"Server: GoAhead-Webs/ },
+{:name=>"server string", :header=>/^Server:[\s]*GoAhead-Webs/i },
 ```
 
-The same applies to cookies:
+**Cookies**
 
 ```ruby
 m=[]
@@ -68,13 +266,10 @@ m << {:name=>"PastVisitor Cookie" } if @meta["set-cookie"] =~ /PastVisitor=[0-9]
 becomes:
 
 ```ruby
-{:name=>"PastVisitor Cookie", :shodan=>/set-cookie:[\s]*PastVisitor=[0-9]+.*/ },
+{:name=>"PastVisitor Cookie", :header=>/^set-cookie:[\s]*PastVisitor=[0-9]+.*/ },
 ```
 
-I think ShodanHQ has gained enough publicity that using "shodan=>" would make sense. Alternatively you could use "header=>"
-
-I've noted a few plugins where this could be useful:
-whatweb-0.4.4$ cat plugins/*.rb | grep -i Shodan
+**Test Cases**
 
 ```ruby
 # About 13,446 Shodan results for Server:"AV787 Video Web Server" @ 2010-07-20
@@ -88,152 +283,16 @@ whatweb-0.4.4$ cat plugins/*.rb | grep -i Shodan
 # About 50 SHODAN results for Server:"Observer XT (c) Veo" @ 2010-07-18
 ```
 
-Disable user specified plugins using command line option(s)?
+
 ------------------------
 
-Aung Khant:
-
-At times, users might want to disable some plugins.
-
---disable-plugins
-
-This will take lists of plugin separated by commas.
---disable-plugins joomla,mambo
-
-
-At times, users might want to allow/disable only some plugins of their choice/desired.
-
---disable-plugins-regexp
- -run-plugins-regexp
-
-This will take plugin by regexp separated by commas
-
---disable-plugins-regexp cms,blog
- -run-plugins-regexp cms,blog
-
-This is particularly useful when:
-
-- I see a site
-- And it looks like blog
-- I see whatweb passive mode doesn't show anything
-- I want to scan it with aggressive mode
-- And I don't want to send huge traffic like Nikto
-
-Then I will run whatweb with  -run-plugins-regexp blog which I expect to scan all blog's aggressive methods
-
-
-Keywords plugin?
-------------------------
-NOT meta keywords.
-
-It might be useful to add a keywords plugin for data scraping.
-
-`Keyword[Password], Keyword[Username:bob...], etc`
-
+### POST data
 
 How should POST data be treated?
-------------------------
-(2:00:14 PM) Aung Khant: 
-I also desire POST request. Some frameworks issue unique error response when we do invalid post request
+
+Aung Khant: Some frameworks issue unique error response when we do invalid post request
 
 `:url_post=>'/', :post_data=>'null=null'`
 
-(2:01:38 PM) bcoles:
+bcoles: post can be achieved with custom ruby but it might be worth adding :url_post or :post or something. I'll add it to discussion
 
-post can be achieved with custom ruby but it might be worth adding :url_post or :post or something. i'll add it to discussion
-
-
-Should we also profile app vendors?
-------------------------
-(1:49:49 PM) Aung Khant: 
-should we also profile app vendor? like "site design by ABC Ltd"
-
-(1:50:24 PM) Aung Khant: 
-site powered by ??
-
-(1:52:08 PM) bcoles: 
-I think so. i've done one of two plugins in the past, but i can't remember what the names were. I've only written plugins for vendors in instances where the vendors use their own custom software
-
-(1:53:12 PM) Aung Khant: 
-yes. I think so. then we should do like vendor-ABC.rb ?
-
-
-Should :html_comments, css, script be implemented as plugin elements or separate plugins?
-------------------------
-
-Aung Khant: 
-Recently I analyzed web app scanners reason of false positives. I let nikto to run TP-link router. It issues a dozen of XSS when it sees its response in html comments:
-
-```html
-<!--Web Server Error Report:<HR>
-
-<H1>Server Error: 501 Not Implemented</H1>
-
-Operating System Error Nr:3997698: <P><HR><H2>File not
-found</H2><P><P><HR><H1>/%0a%0a%3Cscript%3Ealert(%5C%22Vulnerable%5C%22)%3C/script%3E.</H1><P>-->
-```
-
-So, I hope WhatWeb's :text strips out all those HTML comments?
-
-(1:11:30 PM) bcoles: 
-I don't think so. In fact some matches are made with HTML comments
-
-(1:11:53 PM) Aung Khant: 
-then we need to refine?
-
-(1:12:40 PM) Aung Khant: 
-like :html_comments
-
-(1:13:50 PM) bcoles: 
-Maybe. It's not detecting vulnerabilities though, so I don't see text being reflected in HTML comments as an issue. It may be an issue if someone used to run a web app but commented out the link when they changed to another web app.
-
-html_comments might be the way to go. i'll think about it
-
-(1:21:27 PM) Aung Khant: 
-yeah. there are times we have/need to look for patterns in
-
-* html comments
-* css
-* script
-
-(1:21:41 PM) Aung Khant: 
-:html_comment, :css, :script will do better
-
-(1:21:54 PM) bcoles: 
-they can all be achieved with regex though
-
-(1:22:21 PM) Aung Khant: 
-yes for most times. 
-
-(1:22:38 PM) Aung Khant: 
-I mean for too general words
-
-(1:22:42 PM) Aung Khant: 
-english words
-
-(1:23:01 PM) bcoles: 
-do you have an example?
-
-(1:23:03 PM) Aung Khant: 
-maybe email address or something like this. 
-
-(1:23:27 PM) Aung Khant: 
-such as "script coded by john@thiscms.org"
-
-(1:23:30 PM) bcoles: 
-like utf-8?
-
-(1:23:38 PM) Aung Khant: 
-"scripts taken from www.xxxx.com"
-
-(1:23:55 PM) Aung Khant: 
-such words are too general; sometimes embedded 
-
-(1:24:14 PM) Aung Khant: 
-if we look for such words in regexp/text too many false positives will occur
-
-(1:24:52 PM) Aung Khant: 
-Those are last choice, when we can't fingerprint an app.
-
-(1:25:14 PM) Aung Khant: 
-Some apps might be too hard to fingerprint, hard to tell difference.
