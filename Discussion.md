@@ -43,20 +43,20 @@ An exception would be fingerprinting generic wep apps: admin panels or web backd
 We now have numerous plugins which return a file path from the source of an HTML element. For example,
 
 * Meta-Refresh
+* Meta-Author
 * Meta-Generator
 * Redirect-Location
 * (I)Frame
 * RSS-Feed
 * Mailto
 * Title
+* Script
+* Shortcut Icon
 
 I can also see the need for a few more:
 
-* Script  - Grab javascript file path
 * HTML-Comment  - Sometimes reveals interesting information
-* Favicon  - Path and md5 hash in aggressive mode. Useful for plugin development
-* Meta-LastModified
-* Meta-Author  - data mining
+* Meta-Contact - data mining
 * Anchor-Tags  - data mining - would include mailto links
 
 These types of plugins are great for plugin development, data mining or noticing patterns across networks.
@@ -85,9 +85,12 @@ Work in progress.
 * (I)Frame
 * RSS-Feed
 * Meta-Refresh
+* Meta-Author
 * Meta-Generator
 * Redirect-Location
 * Title
+* Script
+* Shortcut-Icon
 * Mailto (technically anchor `<a>` element)
 
 **Program**
