@@ -233,9 +233,6 @@ A separate plugin needs to be written for each one of these. Plugins may already
 # 3-byte invalid favicon: domain sellers"
 { :url=>"/favicon.ico", :md5=>"ecaa88f7fa0bf610a5a26cf545dcd3aa" },
 
-# Plone cms
-{ :url=>"/favicon.ico", :md5=>"4eb846f1286ab4e7a399c851d7d84cca" },
-
 # vBulletin forum
 { :url=>"/favicon.ico", :md5=>"c1201c47c81081c7f0930503cae7f71a" },
 
