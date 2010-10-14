@@ -41,8 +41,8 @@ ____________________________________________________________________________
 * 2Wire
 
 * Third-Party Addons
-              =  Analytics (Google Analytics, Yahoo ..)
-              = CaptCha (Recaptcha, ..etc)
+              - Analytics (Google Analytics, Yahoo ..)
+              -  CaptCha (Recaptcha, ..etc)
 
 * WWW-Authenticate
 
