@@ -1,7 +1,5 @@
 Suggestions and discussion go here.
 
-------------------------
-
 ## Plugins
 
 ### Keywords plugin?
@@ -21,8 +19,6 @@ bcoles:
 I've done one or two plugins for app vendors in the past. I've only written plugins for vendors in instances where they use their own custom software.
 
 The [[BlogSmithMedia plugin|http://github.com/urbanadventurer/WhatWeb/blob/master/plugins/blogsmithmedia.rb]] by Andrew Horton serves as an example.
-
-------------------------
 
 ## Changes to WhatWeb core
 
