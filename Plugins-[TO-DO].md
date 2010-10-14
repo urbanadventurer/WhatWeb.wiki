@@ -38,9 +38,11 @@ ____________________________________________________________________________
 
 * X-XSS-Protection 
 
-* Server Version
+* 2Wire
 
-* Routers (2Wire)
+* Analytics (Google Analytics, Yahoo ..)
+
+* CaptCha (Recaptcha, ..etc)
 
 * WWW-Authenticate
 
