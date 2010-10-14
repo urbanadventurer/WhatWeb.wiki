@@ -40,7 +40,7 @@ ____________________________________________________________________________
 
 * Server Version
 
-* Routers (TP-Link, 2Wire, LinkSys)
+* Routers (2Wire)
 
 * WWW-Authenticate
 
