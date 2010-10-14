@@ -42,21 +42,23 @@ ____________________________________________________________________________
 
 * WebServerX (src: http://sourceforge.net/projects/wserverxkit/, eg: joomla16.terraluna.nu, lakegeorgestories.com)
 
-* Third-Party Addons 
- ( There have been vulnerabilities in third party addons - 
-[[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]] , 
-[[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]] )
-
-              - Analytics (Google Analytics, Yahoo ..)
-              - CaptCha (Recaptcha, ..etc)
-              - Video Players (Youtube, Vimeo, ...etc)
-              - Widgets (addthis,..etc)
-
 * WWW-Authenticate
 
 * Microsoft Servers (Outlook Web Access,Commerce Server , SharePoint)
 
 * Server Versions
+
+* ColdFusion
+
+* Third-Party Addons (into each module for ease of maintainability)
+ ( There have been vulnerabilities in third party addons - 
+[[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]] , 
+[[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]] )
+
+              - Analytics ( Yahoo ..)
+              - CaptCha (Recaptcha, ..etc)
+              - Video Players (Youtube, Vimeo, ...etc)
+              - Widgets (addthis,..etc)
 
 
 **Allocated [ bcoles ]**
