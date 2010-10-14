@@ -40,9 +40,11 @@ ____________________________________________________________________________
 
 * 2Wire
 
-* Third-Party Addons
+* Third-Party Addons 
               - Analytics (Google Analytics, Yahoo ..)
-              -  CaptCha (Recaptcha, ..etc)
+              - CaptCha (Recaptcha, ..etc)
+              - Video Players (Youtube, Vimeo, ...etc)
+              - Widgets (addthis,..etc)
 
 * WWW-Authenticate
 
