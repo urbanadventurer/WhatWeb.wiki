@@ -2,7 +2,7 @@ The following plugins are pending because they need to pass through peer review 
 Check them before you write new plugins.
 
 
-Aung Khant
+Aung Khant (yehgdotnet)
 ---------------
 
 * plugins-development/get-pattern (Generate URL Patterns on the fly)
@@ -11,7 +11,7 @@ Aung Khant
 * CodeIgniter
 
 
-Brendan Coles
+Brendan Coles (bcoles)
 -------------
 
 * 1
