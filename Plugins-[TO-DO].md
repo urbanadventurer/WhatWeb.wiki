@@ -3,7 +3,7 @@
 This page has been created in an attempt to prevent duplicate plugins from being developed. Please read this **before** writing a plugin.
 
 1. Check your desired plugins in [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
-2. Check them on this page 
+2. Check them on this page and [[pending|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[Pending]/]] page.
 3. If you don't find them, write them down on this page so that others can see what you'll be doing
 4. Start writing new plugins
 5. Update this page accordingly by removing what you've written
