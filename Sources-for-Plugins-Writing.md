@@ -1,4 +1,4 @@
-Use the following resources to write a plugin for it. 
+Use the following resources to write a new plugin.
 
 * [[http://php.opensourcecms.com]]
 * [[https://secure.wikimedia.org/wikipedia/en/wiki/List_of_content_management_systems]]
