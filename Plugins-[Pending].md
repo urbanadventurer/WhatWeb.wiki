@@ -6,7 +6,7 @@ Aung Khant
 ---------------
 
 * plugins-development/get-pattern (Generate URL Patterns on the fly)
-* Localization
+* Localization (detects language, charset, country)
 * Zend (Zend Framework and Zend Server)
 * CodeIgniter
 
