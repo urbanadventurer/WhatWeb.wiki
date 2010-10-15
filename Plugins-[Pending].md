@@ -5,11 +5,14 @@ Check them before you write new plugins.
 Aung Khant
 ---------------
 
+* plugins-development/get-pattern (Generate URL Patterns on the fly)
 * Localization
 * Zend (Zend Framework and Zend Server)
 * CodeIgniter
-* plugins-development/get-pattern (Generate URL Patterns on the fly)
 
 
-Brend Coles
+Brendan Coles
 -------------
+
+* 1
+* 2
