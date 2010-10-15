@@ -20,15 +20,11 @@ ____________________________________________________________________________
 
 **Allocated [Aung Khant]**
 
-* plugin-dev/get-pattern (generate url signatures on the fly)
-
 * plugin-dev/nikto-2-whatweb (convert nikto db_tests to whatweb compatible plugin)
 
 * plugin-dev/metasploit-2-whatweb (convert metasploit web check to whatweb compatible plugin)
 
-* Localization (detect what language the page is written)
-
-* Common App Frameworks (Zend, CodeIgniter, Symfony, Swiftlet, zf-cmf)
+* Common App Frameworks (Symfony, Swiftlet, zf-cmf)
 
 * Helma (http://helma.org/, eg, www.pcapr.com)
 
