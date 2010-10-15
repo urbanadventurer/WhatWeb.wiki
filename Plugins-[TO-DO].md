@@ -44,6 +44,7 @@ ____________________________________________________________________________
 
 * Server Versions
 
+* LASAWEB
 
 * Third-Party Addons (separate into each plugin for ease of maintainability)
  ( There have been vulnerabilities in third party addons - 
