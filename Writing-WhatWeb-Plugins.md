@@ -3,7 +3,7 @@
 Please read this **before** writing a plugin.
 
 1. Check your desired plugins in [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
-2. Check them on the Plugin-ToDo Page [[http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]]
+2. Check them on the Plugin-ToDo Page [[http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]] and  and [[pending|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[Plugins Pending]/]] page.
 3. If you don't find them, write them down on that page so that others can see what you'll be doing
 4. Start writing new plugins
 5. Update that page accordingly by removing what you've written
