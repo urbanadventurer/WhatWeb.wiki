@@ -5,7 +5,7 @@
 
 **Credits**
 
-Written by [[http://github.com/urbanadventurer|urbanadventurer]] aka Andrew Horton from [[Security-Assessment.com|http://Security-Assessment.com]]
+Written by [[urbanadventurer|http://github.com/urbanadventurer]] aka Andrew Horton from [[Security-Assessment.com|http://Security-Assessment.com]]
 
 Homepage: http://www.morningstarsecurity.com/research/whatweb
 
