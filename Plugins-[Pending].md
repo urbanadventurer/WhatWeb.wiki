@@ -41,3 +41,5 @@ Brendan Coles (bcoles)
 * Java Password Log
 * PuTTy Log
 * RFI Scanner Bot
+* What-Web Plugin
+
