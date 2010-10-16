@@ -25,6 +25,8 @@ Development
 
 [[Discussion|Discussion]]
 
+[[Issues|http://github.com/urbanadventurer/WhatWeb/issues]]
+
 [[Known Issues|Known Issues]]
 
 **Plugins**
@@ -33,7 +35,10 @@ Development
 
 [[How to develop WhatWeb plugins|How to develop WhatWeb plugins]]
 
+[[Plugins [Pending]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BPending%5D]]
+
 [[Plugins [TO DO]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]]
 
 [[Plugin Development Tools|http://github.com/urbanadventurer/WhatWeb/tree/master/plugin-development/]]
 
+[[Sources for Plugin Writing|http://github.com/urbanadventurer/WhatWeb/wiki/Sources-for-Plugins-Writing]]
