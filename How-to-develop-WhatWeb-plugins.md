@@ -1,7 +1,7 @@
 How to develop WhatWeb plugins
 =================================================
 by Andrew Horton aka urbanadventurer. MorningStar Security http://www.morningstarsecurity.com/
-Revision 1.2, 12th October 2010.
+This is a live document and is often updated.
 
 
 Contents
