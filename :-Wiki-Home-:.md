@@ -41,4 +41,4 @@ Development
 
 [[Plugin Development Tools|http://github.com/urbanadventurer/WhatWeb/tree/master/plugin-development/]]
 
-[[Sources for Plugin Writing|http://github.com/urbanadventurer/WhatWeb/wiki/Sources-for-Plugins-Writing]]
+[[Sources for Plugin Writing|Sources-for-Plugin-Writing]]
