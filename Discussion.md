@@ -3,22 +3,15 @@ Suggestions and discussion go here.
 ## Plugins
 
 ### Keywords plugin?
-NOT meta keywords.
 
 It might be useful to add a keywords plugin for data scraping.
 
 `Keyword[Password], Keyword[Username:bob...], etc`
 
+### Meta plugin?
 
-### Profiling App Vendors
+Perhaps there should be a plugin which grabs all meta tags and their content? Is this a good idea? The output will be a wall of text.
 
-Aung Khant: 
-should we also profile app vendor? like "site design by ABC Ltd" or site powered by ??
-
-bcoles:
-I've done one or two plugins for app vendors in the past. I've only written plugins for vendors in instances where they use their own custom software.
-
-The [[BlogSmithMedia plugin|http://github.com/urbanadventurer/WhatWeb/blob/master/plugins/blogsmithmedia.rb]] by Andrew Horton serves as an example.
 
 ## Changes to WhatWeb core
 
