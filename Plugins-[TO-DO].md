@@ -59,7 +59,7 @@ ____________________________________________________________________________
 
 **Allocated [ bcoles ]**
 
-* N/A
+* Django
 
 **Allocated [ urbanadventurer ]**
 
