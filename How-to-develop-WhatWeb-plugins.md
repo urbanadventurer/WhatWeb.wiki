@@ -233,6 +233,9 @@ The slash needs to be escaped with a backslash. That is why "text/javascript" is
 
 
 Lines 38 through 43 defined the passive function. This function is called every time the plugin is matched against a web page.
+
+## Accessible Variables
+
 Functions are able to access the following variables:
 
 * @body - The HTML body
@@ -243,6 +246,79 @@ Functions are able to access the following variables:
 * @md5_sum - The MD5 hash of the page
 * @tagpattern - The pattern of HTML tags opening and closing
 * @ip - The IP address of the webpage as a string
+
+* @body.
+This is the HTML page, it includes the <html> and </html> tags. It isn't to be confused with the <body> tag.
+
+* @meta
+This contains the HTTP headers as a hash. Remember, all hash keys are converted to lower case.
+
+To view the HTTP headers sent by digg.com, use the curl command with the -I parameter.
+```
+$ curl -I digg.com/
+HTTP/1.1 302 Found
+Date: Sat, 16 Oct 2010 22:45:35 GMT
+Server: Apache
+X-Powered-By: PHP/5.2.9-digg8
+Location: /news
+Cache-Control: no-cache,no-store,must-revalidate
+Pragma: no-cache
+Set-Cookie: traffic_control=1152940230047891456%3A99; expires=Mon, 15-Nov-2010 22:45:35 GMT; path=/; domain=digg.com
+Set-Cookie: d=ece93573ab6a5336e5e60c3063fdf4289db1118ebdce277255514a2977786cd3; expires=Fri, 16-Oct-2020 08:53:15 GMT; path=/; domain=.digg.com
+X-Digg-Time: D=12827 10.2.130.111
+Vary: Accept-Encoding
+Content-Type: text/html;charset=UTF-8
+```
+Notice that above there are two lines to set cookies and below these are combined. All the hash keys are converted to lower case, the hash values remain the same. Hashes are also not ordered. The @meta behaviour is not a WhatWeb convention but is defined by ruby substrate code.
+
+```
+{"x-powered-by"=>"PHP/5.2.9-digg8",
+ "connection"=>"Keep-Alive",
+ "content-type"=>"text/html;charset=UTF-8",
+ "x-digg-time"=>"D=116165 10.2.130.111",
+ "date"=>"Sat, 16 Oct 2010 22:44:41 GMT",
+ "server"=>"Apache",
+ "set-cookie"=>
+  "traffic_control=1152940230047891456%3A99; expires=Mon, 15-Nov-2010 22:44:41 GMT; path=/; domain=digg.com, d=3e304961a45164e0558290357e9ff861631e86ce46406743917419bce369d0ea; expires=Fri, 16-Oct-2020 08:52:21 GMT; path=/; domain=.digg.com",
+ "cache-control"=>"no-cache,no-store,must-revalidate",
+ "vary"=>"Accept-Encoding",
+ "keep-alive"=>"timeout=5, max=9997",
+ "pragma"=>"no-cache",
+ "transfer-encoding"=>"chunked"}
+```
+
+* @cookies
+Don't use this.
+
+* @status
+This is a number representing the HTTP status code.
+Some codes are: 200 = OK, 404 = Not Found
+
+* @base_uri
+This contains a URI object of the current page. 
+If the URI is http://www.reddit.com/r/netsec, the @base_uri.path returns "/r/netsec", @base_uri.host returns "www.reddit.com", @base_uri.port returns 80, and you can convert it to a string with @base_uri.to_s.
+
+* @md5_sum
+This contains a hash of the webpage's HTML stored as a string. This is used to compare the a page has exactly the same content as another page. When scanning you may find many webpages that return the same page, using the md5 hash you can easily group these.
+
+You can verify the md5sum of page using curl:
+```
+ curl http://about.digg.com/faq | md5sum
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100 49893    0 49893    0     0  38547      0 --:--:--  0:00:01 --:--:-- 45152
+cf164b74696ad2b7d5266369deb934c7  -
+```
+
+WhatWeb also returns a hash of the md5 page in the md5 plugin.
+
+* @tagpattern
+This is the pattern HTML tags opening and closing stored as a string.
+
+* @ip
+The IP address of the current page stored as a string.
+
+
 
 The passive plugin on line 39 creates an empty array called m. On line 42 it returns that array. The m array will either be empty or will have the same fields as the patterns in the match array.
 
