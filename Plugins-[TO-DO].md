@@ -59,7 +59,7 @@ ____________________________________________________________________________
 
 **Allocated [ bcoles ]**
 
-* Django
+* Meta Tags (see [[Discussion|http://github.com/urbanadventurer/WhatWeb/wiki/Discussion]])
 
 **Allocated [ urbanadventurer ]**
 
@@ -90,6 +90,8 @@ ____________________________________________________________________________
 * BS Scripts Directory
 
 * BaconMap
+
+* [[Django|http://www.djangoproject.com/]]
 
 * [[DM Filemanager|http://filemanager.dutchmonkey.com/]]
 
