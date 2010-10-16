@@ -247,13 +247,15 @@ Functions are able to access the following variables:
 * @tagpattern - The pattern of HTML tags opening and closing
 * @ip - The IP address of the webpage as a string
 
-* @body.
+
+### @body.
 This is the HTML page, it includes the <html> and </html> tags. It isn't to be confused with the <body> tag.
 
-* @meta
+### @meta
 This contains the HTTP headers as a hash. Remember, all hash keys are converted to lower case.
 
 To view the HTTP headers sent by digg.com, use the curl command with the -I parameter.
+
 ```
 $ curl -I digg.com/
 HTTP/1.1 302 Found
@@ -287,18 +289,18 @@ Notice that above there are two lines to set cookies and below these are combine
  "transfer-encoding"=>"chunked"}
 ```
 
-* @cookies
+### @cookies
 Don't use this.
 
-* @status
+### @status
 This is a number representing the HTTP status code.
 Some codes are: 200 = OK, 404 = Not Found
 
-* @base_uri
+### @base_uri
 This contains a URI object of the current page. 
 If the URI is http://www.reddit.com/r/netsec, the @base_uri.path returns "/r/netsec", @base_uri.host returns "www.reddit.com", @base_uri.port returns 80, and you can convert it to a string with @base_uri.to_s.
 
-* @md5_sum
+### @md5_sum
 This contains a hash of the webpage's HTML stored as a string. This is used to compare the a page has exactly the same content as another page. When scanning you may find many webpages that return the same page, using the md5 hash you can easily group these.
 
 You can verify the md5sum of page using curl:
@@ -312,10 +314,10 @@ cf164b74696ad2b7d5266369deb934c7  -
 
 WhatWeb also returns a hash of the md5 page in the md5 plugin.
 
-* @tagpattern
+### @tagpattern
 This is the pattern HTML tags opening and closing stored as a string.
 
-* @ip
+### @ip
 The IP address of the current page stored as a string.
 
 
