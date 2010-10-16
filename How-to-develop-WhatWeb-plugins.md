@@ -249,7 +249,7 @@ Functions are able to access the following variables:
 
 
 ### @body.
-This is the HTML page, it includes the <html> and </html> tags. It isn't to be confused with the <body> tag.
+This is the HTML page, it includes the `<html>` and `</html>` tags. It isn't to be confused with the `<body>` tag.
 
 ### @meta
 This contains the HTTP headers as a hash. Remember, all hash keys are converted to lower case.
