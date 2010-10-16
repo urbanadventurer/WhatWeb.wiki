@@ -5,15 +5,15 @@
 
 **Credits**
 
-Written by [[urbanadventurer|http://github.com/urbanadventurer]] aka Andrew Horton from [[Security-Assessment.com|http://Security-Assessment.com]]
+Written by [[urbanadventurer|http://github.com/urbanadventurer]] aka Andrew Horton from [[Security-Assessment.com|http://www.Security-Assessment.com]]
 
-Homepage: http://www.morningstarsecurity.com/research/whatweb
+Homepage: [[http://www.morningstarsecurity.com/research/whatweb/|http://www.morningstarsecurity.com/research/whatweb/]]
 
 License: GPLv2
 
 Anemone library (used for spidering) is written by Chris Kite
 
-Homepage: http://anemone.rubyforge.org/
+Homepage: [[anemone.rubyforge.org|http://anemone.rubyforge.org/]]
 
 License: MIT
 
