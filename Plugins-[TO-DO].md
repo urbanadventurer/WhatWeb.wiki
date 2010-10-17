@@ -38,8 +38,6 @@ ____________________________________________________________________________
 
 * WebServerX (src: http://sourceforge.net/projects/wserverxkit/, eg: joomla16.terraluna.nu, lakegeorgestories.com)
 
-* WWW-Authenticate
-
 * *Microsoft Servers* (Outlook Web Access,Commerce Server)
 
 * Server Versions
