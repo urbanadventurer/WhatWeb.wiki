@@ -1,3 +1,7 @@
+Check out the latest build for new plugins: [[http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
+
+
+
 Plugin Information
 ------------------------------
 
