@@ -9,6 +9,7 @@ Aung Khant (yehgdotnet)
 * Localization (detects language, charset, country)
 * Zend (Zend Framework and Zend Server)
 * CodeIgniter (php framework)
+* lifetype
 
 
 Brendan Coles (bcoles)
