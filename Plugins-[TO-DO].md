@@ -32,7 +32,6 @@ ____________________________________________________________________________
 
 * vTigerCRM
 
-* X-XSS-Protection 
 
 * 2Wire
 
@@ -40,11 +39,14 @@ ____________________________________________________________________________
 
 * *Microsoft Servers* (Outlook Web Access,Commerce Server)
 
-* Server Versions
-
 * LASAWEB
 
-
+* Server Versions (separate each software in server: header)
+    - Apache
+    - PHP
+    - DAV
+    - mod_ssl
+    - OpenSSL
 
 **Allocated [ bcoles ]**
 
@@ -55,7 +57,6 @@ ____________________________________________________________________________
 * N/A
 
 **Unallocated**
-
 
 * Third-Party Addons (separate into each plugin for ease of maintainability)
  ( There have been vulnerabilities in third party addons - 
