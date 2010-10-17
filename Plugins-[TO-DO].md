@@ -43,13 +43,6 @@ ____________________________________________________________________________
    -  2Wire
    -  CCProxy
 
-* Server Versions (separate each software in server: header)
-    - Apache
-    - PHP
-    - DAV
-    - mod_ssl
-    - OpenSSL
-
 **Allocated [ bcoles ]**
 
 * Meta Tags (see [[Discussion|http://github.com/urbanadventurer/WhatWeb/wiki/Discussion]])
@@ -59,6 +52,16 @@ ____________________________________________________________________________
 * N/A
 
 **Unallocated**
+
+* Server Versions (separate each software in server: header)
+    - Apache
+    - PHP
+    - Perl
+    - DAV
+    - mod_ssl
+    - OpenSSL
+    - mod_apreq (also handles mod_apreq2-20090110 
+    - mod_perl
 
 * Third-Party Addons (separate into each plugin for ease of maintainability)
  ( There have been vulnerabilities in third party addons - 
