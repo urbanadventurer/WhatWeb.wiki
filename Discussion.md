@@ -66,6 +66,8 @@ Alternatively you could suppress these plugins from the `--log-brief` mode but s
 
 Should plugins be categorized? If so, should they be layered?:
 
+Aung Khant: Great if whatweb supports scanning by categories in the future.
+
 * Server
 * Language
 * Program
