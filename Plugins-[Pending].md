@@ -11,7 +11,7 @@ Aung Khant (yehgdotnet)
 * CodeIgniter (php framework)
 * lifetype
 * X-AspNetMvc-Version
-
+* WWW-Authenticate
 
 Brendan Coles (bcoles)
 -------------
