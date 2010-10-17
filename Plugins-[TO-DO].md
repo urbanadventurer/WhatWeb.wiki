@@ -32,14 +32,15 @@ ____________________________________________________________________________
 
 * vTigerCRM
 
-
-* 2Wire
-
 * WebServerX (src: http://sourceforge.net/projects/wserverxkit/, eg: joomla16.terraluna.nu, lakegeorgestories.com)
 
 * *Microsoft Servers* (Outlook Web Access,Commerce Server)
 
 * LASAWEB
+
+* Server
+   -  2Wire
+   -  CCProxy
 
 * Server Versions (separate each software in server: header)
     - Apache
