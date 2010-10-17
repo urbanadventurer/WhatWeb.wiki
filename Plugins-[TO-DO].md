@@ -40,13 +40,11 @@ ____________________________________________________________________________
 
 * WWW-Authenticate
 
-* **Microsoft Servers** (Outlook Web Access,Commerce Server)
+* *Microsoft Servers* (Outlook Web Access,Commerce Server)
 
 * Server Versions
 
 * LASAWEB
-
-* X-AspNetMvc-Version
 
 
 
