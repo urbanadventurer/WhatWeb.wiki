@@ -112,3 +112,7 @@ Generating a signature with ease
 --------------------
 
 //TODO
+
+lrn2regexp
+--------------------
+Learn it, Live it, Love it http://www.rubular.com/
