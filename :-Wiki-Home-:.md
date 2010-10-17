@@ -9,11 +9,13 @@ About WhatWeb
 
 [[Features|Features]]
 
-[[Usage|Usage]]
-
 [[Installation|Installation]]
 
-[[Plugins|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
+[[Plugins|Plugins]]
+
+[[Usage|Usage]]
+
+[[Advanced Usage|Advanced Usage]]
 
 [[Credits|Credits]]
 
