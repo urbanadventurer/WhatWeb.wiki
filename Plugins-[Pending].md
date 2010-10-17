@@ -10,6 +10,7 @@ Aung Khant (yehgdotnet)
 * lifetype
 * WWW-Authenticate
 * X-XSS-Protection 
+* OS (detect OS in server header)
 
 Brendan Coles (bcoles)
 -------------
