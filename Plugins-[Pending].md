@@ -40,7 +40,5 @@ Brendan Coles (bcoles)
 * Java Management Extension
 * iLO
 * Java Password Log
-* PuTTy Log
-* RFI Scanner Bot
-* What-Web Plugin
+
 
