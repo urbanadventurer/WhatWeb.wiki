@@ -46,15 +46,7 @@ ____________________________________________________________________________
 
 * LASAWEB
 
-* Third-Party Addons (separate into each plugin for ease of maintainability)
- ( There have been vulnerabilities in third party addons - 
-[[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]] , 
-[[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]] )
 
-              - Analytics ( Yahoo ..)
-              - CaptCha (Recaptcha, ..etc)
-              - Video Players (Youtube, Vimeo, ...etc)
-              - Widgets (addthis,..etc)
 
 
 **Allocated [ bcoles ]**
@@ -66,6 +58,17 @@ ____________________________________________________________________________
 * N/A
 
 **Unallocated**
+
+
+* Third-Party Addons (separate into each plugin for ease of maintainability)
+ ( There have been vulnerabilities in third party addons - 
+[[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]] , 
+[[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]] )
+
+              - Analytics ( Yahoo ..)
+              - CaptCha (Recaptcha, ..etc)
+              - Video Players (Youtube, Vimeo, ...etc)
+              - Widgets (addthis,..etc)
 
 * Allomani - E-Store
 
