@@ -12,6 +12,7 @@ Aung Khant (yehgdotnet)
 * lifetype
 * X-AspNetMvc-Version
 * WWW-Authenticate
+* X-XSS-Protection 
 
 Brendan Coles (bcoles)
 -------------
