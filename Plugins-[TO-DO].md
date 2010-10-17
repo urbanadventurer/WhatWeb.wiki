@@ -24,7 +24,7 @@ ____________________________________________________________________________
 
 * plugin-dev/metasploit-2-whatweb (convert metasploit web check to whatweb compatible plugin)
 
-* Common App Frameworks (Symfony, Swiftlet, zf-cmf)
+* Common App Frameworks (Symfony, Swiftlet)
 
 * Helma (http://helma.org/, eg, www.pcapr.com)
 
@@ -70,6 +70,8 @@ ____________________________________________________________________________
               - Widgets (addthis,..etc)
 
 * Allomani - E-Store
+
+* zf-cms 
 
 * Allomani - Super Multimedia
 
