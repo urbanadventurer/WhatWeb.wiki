@@ -1,4 +1,4 @@
-While WhatWeb is primarily a website fingerprinter it can also be used for spidering, vulnerability scanning and data mining.
+While WhatWeb is primarily a website fingerprinter it can also be used for spidering, banner grabbing, vulnerability scanning and data mining.
 
 
 **Banner Grabbing**
@@ -37,6 +37,18 @@ WhatWeb automatically extracts the following types of data:
 * and more . . .
 
 
+**Information Disclosure Scanning**
+
+WhatWeb passively grabs the local file path from PHP errors. You can scan for incorrectly configured PHP scripts at known locations and retrieve the local file path. For example, in Wordpress the `/wp-content/themes/default/index.php` file usually errors and spits out the local file path.
+
+```bash
+$ ./whatweb -a 1 example.com/wp-content/themes/default/index.php example.com/wp-content/plugins/hello.php
+```
+OR
+```bash
+$ echo "/wp-content/themes/default/index.php,/wp-content/plugins/hello.php" | tr ',' '\n' | ./whatweb -a 1 --url-pattern example.com/%insert% --input-file /dev/stdin
+```
+
 **IDS Evasion**
 
 WhatWeb features `--wait` and `--max-threads` commands.
@@ -70,6 +82,24 @@ Maximum number of links to follow on one page (default: 250)
 
 Redefine extensions to skip. (default: zip,gz,tar,jpg,exe,png,pdf)
 
+**Subdomain Enumeration**
+
+WhatWeb automatically extracts subdomains however you can load the Subdomains plugin specifically for grabbing subdomains.
+
+```bash
+$ ./whatweb -a 1 -p Subdomains google.com
+http://google.com [301] Subdomains[www]
+http://www.google.com/ [200] Subdomains[www,video,maps,news,mail]
+```
+OR
+```bash
+.$ /whatweb -a 1 -p Subdomains --color never google.com | cut -d"[" -f3- | cut -d"]" -f1 | tr ',' '\n' | sort -u
+mail
+maps
+news
+video
+www
+```
 
 **XSS Scanner**
 
