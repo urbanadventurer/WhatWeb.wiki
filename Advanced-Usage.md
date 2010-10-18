@@ -1,5 +1,37 @@
 While WhatWeb is primarily a website fingerprinter it can also be used for spidering, vulnerability scanning and data mining.
 
+
+**Banner Grabbing**
+
+Banner grabbing is as easy as appending the port to the URL.
+
+```bash
+$ ./whatweb -a 1 whatweb.net:21 whatweb.net:22
+http://whatweb.net:21 ERROR: Connection refused - connect(2)
+http://whatweb.net:22 ERROR: wrong status line: "SSH-2.0-OpenSSH_5.1p1 Debian-5"
+```
+OR
+```bash
+$ echo "21,22" | tr ',' '\n' | ./whatweb -a 1 --url-pattern whatweb.net:%insert% --input-file /dev/stdin
+http://whatweb.net:21 ERROR: Connection refused - connect(2)
+http://whatweb.net:22 ERROR: wrong status line: "SSH-2.0-OpenSSH_5.1p1 Debian-5"`
+```
+
+
+**Data Mining**
+
+If you're going to send a GET request, you may as well grab whatever juicy info you can while you're there, right?
+
+WhatWeb has many plugins designed to automatically extract useful information from config files, administration panels, meta data and more.
+
+
+**IDS Evasion**
+
+WhatWeb features `--wait` and `--max-threads` commands.
+
+Furthermore, change the useragent using the -U or --user-agent command line option to avoid the [[Snort IDS rule for WhatWeb|http://article.gmane.org/gmane.comp.security.ids.snort.emerging-sigs/4262/match=whatweb]]
+
+
 **Spidering**
 
 Default settings:
@@ -27,29 +59,6 @@ Maximum number of links to follow on one page (default: 250)
 Redefine extensions to skip. (default: zip,gz,tar,jpg,exe,png,pdf)
 
 
-**Data Mining**
-
-If you're going to send a GET request, you may as well grab whatever juicy info you can while you're there, right?
-
-WhatWeb has many plugins designed to automatically extract useful information from config files, administration panels, meta data and more.
-
-
-**Backdoors**
-
-WhatWeb has many plugins designed to detect backdoors. Some plugins will automatically extract the command and control server details.
-
-
-**Banner Grabber**
-
-Banner grabbing is as easy as appending the port to the URL.
-
-`./whatweb --aggression 1 whatweb.net:21 whatweb.net:22`
-
-`http://whatweb.net:21 ERROR: Connection refused - connect(2)`
-
-`http://whatweb.net:22 ERROR: wrong status line: "SSH-2.0-OpenSSH_5.1p1 Debian-5"`
-
-
 **XSS Scanner**
 
 It is possible to use WhatWeb as a very basic XSS scanner. Unfortunately WhatWeb only supports GET requests at this point. 
@@ -60,9 +69,3 @@ Run WhatWeb against the target URL and inject `<script>alert(1)</script>` in the
 
 If the Vulnerable-To-XSS plugin is returned then the system is vulnerable to XSS.
 
-
-**IDS Evasion**
-
-WhatWeb features `--wait` and `--max-threads` commands.
-
-Furthermore, change the useragent using the -U or --user-agent command line option to avoid the [[Snort IDS rule for WhatWeb|http://article.gmane.org/gmane.comp.security.ids.snort.emerging-sigs/4262/match=whatweb]]
