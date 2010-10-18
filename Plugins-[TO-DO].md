@@ -60,8 +60,9 @@ ____________________________________________________________________________
     - DAV
     - mod_ssl
     - OpenSSL
-    - mod_apreq (also handles mod_apreq2-20090110 
+    - mod_apreq (also handles mod_apreq2-20090110)
     - mod_perl
+    - TOADD ..etc
 
 * Third-Party Addons (separate into each plugin for ease of maintainability)
  ( There have been vulnerabilities in third party addons - 
