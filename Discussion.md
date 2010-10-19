@@ -50,7 +50,7 @@ I can also see the need for a few more:
 
 * HTML-Comment  - Sometimes reveals interesting information
 * Meta-Contact - data mining
-* Anchor-Tags  - data mining - would include mailto links
+* Anchor-Tags  - data mining - spidering - would include mailto links
 
 These types of plugins are great for plugin development, data mining or noticing patterns across networks.
 
@@ -191,29 +191,6 @@ Maybe users should just just grep for 200 or -v 404
 **Follow frames**
 
 Many websites still use frames on intro pages. A --follow-frames option would allow WhatWeb to grab these URLs instead of being stuck trying to fingerprint a HTML frameset.
-
-**Don't display hashes**
-
-Hashes are most useful with a large dataset to find similar systems or when manually pentesting. Maybe leave it in. This works in with categorizing the plugins in that the user could just disable the plugin development/verbose/misc categories.
-
-------------------------
-
-### False positives
-
-False positives are prevalent in GHDB matches which is why they usually match with a certainty of 75.
-
-bcoles: I intend to fix the GHDB matches in the older plugins soon.
-
-Also, Aung Khant has suggested implementing the following match methods to reduce false positives:
-
-* html comments
-* css
-* script
-
-:html_comment, :css, :script would allow plugin writers to query only these elements which reduces false positives for common phrases such as:
-
-`"script coded by john@thiscms.org"`
-`"scripts taken from www.xxxx.com"`
 
 ------------------------
 
