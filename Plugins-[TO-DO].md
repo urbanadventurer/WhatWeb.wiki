@@ -45,7 +45,7 @@ ____________________________________________________________________________
 
 **Allocated [ bcoles ]**
 
-* Meta Tags (see [[Discussion|http://github.com/urbanadventurer/WhatWeb/wiki/Discussion]])
+* N/A
 
 **Allocated [ urbanadventurer ]**
 
@@ -98,17 +98,17 @@ ____________________________________________________________________________
 
 * BS Scripts Directory
 
-* BaconMap
+* [[BaconMap|http://http://baconmap.nmsu.edu/]]
 
 * [[Django|http://www.djangoproject.com/]]
 
 * [[DM Filemanager|http://filemanager.dutchmonkey.com/]]
 
-* Ecomat CMS
+* [[Ecomat CMS|http://www.ecomat.ch/]]
 
 * Edgephp Clickbank Affiliate Marketplace
 
-* Entrans
+* [[Entrans|http://entrans.sourceforge.net/]]
 
 * Expression CMS
 
@@ -118,13 +118,13 @@ ____________________________________________________________________________
 
 * iNet Online Community
 
-* IXXO Cart
+* [[IXXO Cart for Joomla|http://www.php-shop-system.com/]]
 
 * Lara
 
-* OrangeHRM
+* [[OrangeHRM|http://www.orangehrm.com/]]
 
-* PageDirector CMS
+* [[PageDirector CMS|http://www.customerparadigm.com/index/17/pageDirector.php]]
 
 * Pre Dynamic Institution Web
 
@@ -146,9 +146,9 @@ ____________________________________________________________________________
 
 * Simple Document Management System
 
-* Simple Forum PHP
+* [[Simple Forum PHP|http://www.simpleforumphp.com/]] [[demo|http://www.simpleforumphp.com/demo_forum.php]]
 
-* Site2Nite
+* [[Site2Nite|http://www.site2nite.com/]]
 
 * SugarCRM
 
