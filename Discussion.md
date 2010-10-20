@@ -39,18 +39,12 @@ We now have numerous plugins which return a file path from the source of an HTML
 * Meta-Author
 * Meta-Generator
 * Redirect-Location
-* (I)Frame
+* Frame
 * RSS-Feed
 * Mailto
 * Title
 * Script
 * Shortcut Icon
-
-I can also see the need for a few more:
-
-* HTML-Comment  - Sometimes reveals interesting information
-* Meta-Contact - data mining
-* Anchor-Tags  - data mining - spidering - would include mailto links
 
 These types of plugins are great for plugin development, data mining or noticing patterns across networks.
 
@@ -66,7 +60,7 @@ Alternatively you could suppress these plugins from the `--log-brief` mode but s
 
 Should plugins be categorized? If so, should they be layered?:
 
-Aung Khant: Great if whatweb supports scanning by categories in the future.
+Aung Khant: It would be great if WhatWeb supported scanning by categories in the future.
 
 * Server
 * Language
@@ -186,7 +180,7 @@ Work in progress.
 
 **Suppress 404s**
 
-Maybe users should just just grep for 200 or -v 404
+Users can just grep for 200 or -v 404
 
 **Follow frames**
 
@@ -202,7 +196,7 @@ For example, `<title>SMC[231] Console</title>` would currently return `Title[SMC
 
 ### Should :text=> matches be case insensitive?
 
-Case insensitive matches are currently done with regex. Regex matches are slower than text matches, however making text matches case insensitive would require changing many of the text matches to regex. For this reason text matches should remain case sensitive.
+bcoles: Case insensitive matches are currently done with regex. Regex matches are slower than text matches, however making text matches case insensitive would require changing many of the text matches to regex. For this reason text matches should remain case sensitive.
 
 ------------------------
 
@@ -239,20 +233,6 @@ becomes:
 {:name=>"PastVisitor Cookie", :header=>/^set-cookie:[\s]*PastVisitor=[0-9]+.*/ },
 ```
 
-**Test Cases**
-
-```ruby
-# About 13,446 Shodan results for Server:"AV787 Video Web Server" @ 2010-07-20
-# About 1,002 Shodan results for Server:BarracudaHTTP @ 2010-07-24
-# About 1,661 shodan results for printer Server:debut @ 2010-07-22
-# About 21,276 Shodan results for Server:HP-ChaiSOE ONNECTION @ 2010-07-22
-# About 189 Shodan results for Server:i-Catcher Console @ 2010-07-20
-# About 94 Shodan results for Server:webcamXP @ 2010-07-24
-# About 268 shodan results for Server: Snap Appliance, Inc. @ 2010-07-24
-# About 543 Shodan results for Server:NetEVI @ 2010-07-22
-# About 50 SHODAN results for Server:"Observer XT (c) Veo" @ 2010-07-18
-```
-
 
 ------------------------
 
@@ -264,5 +244,4 @@ Aung Khant: Some frameworks issue unique error response when we do invalid post 
 
 `:url_post=>'/', :post_data=>'null=null'`
 
-bcoles: post can be achieved with custom ruby but it might be worth adding :url_post or :post or something. I'll add it to discussion
-
+bcoles: post can be achieved with custom ruby but POST support would be worth adding.
