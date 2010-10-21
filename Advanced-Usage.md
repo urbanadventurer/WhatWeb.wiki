@@ -90,12 +90,14 @@ It is possible to use WhatWeb as a very basic Remote Command Execution scanner. 
 
 Run WhatWeb against the target URL and inject `phpinfo();` in the URL where required. For example:
 
+**Note:** The `phpinfo();` must be escaped. Unfortunately the escaped commands cannot be shown below due to the wiki formatting.
+
 ```bash
-$ ./whatweb -a 1 example.com/vuln.php?param1=phpinfo\(\)\; example.com/vuln.php?param2=phpinfo\(\)\;
+$ ./whatweb -a 1 example.com/vuln.php?param1=phpinfo(); example.com/vuln.php?param2=phpinfo();
 ```
 OR
 ```bash
-$ echo "example.com/vuln.php?param1=phpinfo\(\)\;,example.com/vuln.php?param2=phpinfo\(\)\;" | tr ',' '\n' | ./whatweb -a 1 --url-pattern example.com/%insert% --input-file /dev/stdin
+$ echo "example.com/vuln.php?param1=phpinfo();,example.com/vuln.php?param2=phpinfo();" | tr ',' '\n' | ./whatweb -a 1 --url-pattern example.com/%insert% --input-file /dev/stdin
 ```
 
 If the phpinfo() plugin is returned then the system is vulnerable to Remote Command Execution with PHP.
