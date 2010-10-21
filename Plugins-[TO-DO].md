@@ -74,6 +74,8 @@ ____________________________________________________________________________
               - Video Players (Youtube, Vimeo, ...etc)
               - Widgets (addthis,..etc)
 
+* 4site
+
 * Allomani - E-Store
 
 * zf-cms 
@@ -101,6 +103,8 @@ ____________________________________________________________________________
 * [[BaconMap|http://http://baconmap.nmsu.edu/]]
 
 * [[Django|http://www.djangoproject.com/]]
+
+* [[DeluxeBB|http://www.deluxebb.com/]]
 
 * [[DM Filemanager|http://filemanager.dutchmonkey.com/]]
 
