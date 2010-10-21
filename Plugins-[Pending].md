@@ -12,6 +12,8 @@ Aung Khant (yehgdotnet)
 * X-XSS-Protection 
 * OS (detect OS in server header)
 
+[[Feel try his test plugins and submit suggestions/fixes|http://github.com/yehgdotnet/whatweb-plugins]].
+
 Brendan Coles (bcoles)
 -------------
 
