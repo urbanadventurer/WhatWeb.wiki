@@ -43,6 +43,8 @@ WhatWeb passively grabs the local file path from PHP errors. You can scan for in
 
 Check [[Wordpress Local Path Disclosure|http://itsecuritysolutions.org/2010-05-02_wordpress_local_path_disclosure/]] for a list of Wordpress files which disclose the local file path.
 
+**Note:** Any special characters (spaces, brackets and semi-colons, etc) must be escaped or URL encoded.
+
 ```bash
 $ ./whatweb -a 1 example.com/wp-content/themes/default/index.php example.com/wp-content/plugins/hello.php
 ```
@@ -90,7 +92,7 @@ It is possible to use WhatWeb as a very basic Remote Command Execution scanner. 
 
 Run WhatWeb against the target URL and inject `phpinfo();` in the URL where required. For example:
 
-**Note:** The `phpinfo();` must be escaped. Unfortunately the escaped commands cannot be shown below due to the wiki formatting.
+**Note:** The brackets and semi-colon in `phpinfo();` must be escaped. Unfortunately the escaped commands cannot be shown on this page due to the wiki formatting.
 
 ```bash
 $ ./whatweb -a 1 example.com/vuln.php?param1=phpinfo(); example.com/vuln.php?param2=phpinfo();
@@ -102,6 +104,23 @@ $ echo "example.com/vuln.php?param1=phpinfo();,example.com/vuln.php?param2=phpin
 
 If the phpinfo() plugin is returned then the system is vulnerable to Remote Command Execution with PHP.
 
+**SQLi Scanning**
+
+It is possible to use WhatWeb as a very basic SQL Injection scanner. Unfortunately WhatWeb only supports GET requests at this point.
+
+Run WhatWeb against the target URL and inject your required SQL query in the URL where required. For example:
+
+**Note:** Any special characters (spaces, brackets and semi-colons, etc) must be escaped or URL encoded.
+
+```bash
+$ ./whatweb -a 1 "example.com/vuln.php?param1=1'order%20by%2010--" "example.com/vuln.php?param1=1'order%20by%209--" "example.com/vuln.php?param1=1'order%20by%208--" "example.com/vuln.php?param1=1'order%20by%207--" "example.com/vuln.php?param1=1'order%20by%206--" "example.com/vuln.php?param1=1'order%20by%205--"
+```
+OR
+```bash
+$ echo "example.com/vuln.php?param1=1'order%20by%2010--,example.com/vuln.php?param1=1'order%20by%209--,example.com/vuln.php?param1=1'order%20by%208--,example.com/vuln.php?param1=1'order%20by%207--,example.com/vuln.php?param1=1'order%20by%206--,example.com/vuln.php?param1=1'order%20by%205--" | tr ',' '\n' | ./whatweb -a 1 --url-pattern example.com/%insert% --input-file /dev/stdin
+```
+
+If the mySQL-Error plugin is returned then the system is vulnerable to SQL Injection with mySQL.
 
 **Subdomain Enumeration**
 
@@ -127,6 +146,8 @@ www
 It is possible to use WhatWeb as a very basic XSS scanner. Unfortunately WhatWeb only supports GET requests at this point. 
 
 Run WhatWeb against the target URL and inject `<script>alert(1)</script>` in the URL where required. For example:
+
+**Note:** Any special characters (spaces, brackets and semi-colons, etc) must be escaped or URL encoded.
 
 ```bash
 $ ./whatweb -a 1 -p Vulnerable-To-XSS example.com/vuln.php?param1=<script>alert(1)</script> example.com/vuln.php?param2=<script>alert(1)</script>
