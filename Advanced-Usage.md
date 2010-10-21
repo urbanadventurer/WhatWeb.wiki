@@ -82,6 +82,23 @@ Maximum number of links to follow on one page (default: 250)
 
 Redefine extensions to skip. (default: zip,gz,tar,jpg,exe,png,pdf)
 
+**RCE Scanning**
+
+It is possible to use WhatWeb as a very basic Remote Command Execution scanner. Unfortunately WhatWeb only supports GET requests at this point.
+
+Run WhatWeb against the target URL and inject `phpinfo();` in the URL where required. For example:
+
+```bash
+$ ./whatweb -a 1 example.com/vuln.php?param1=phpinfo(); example.com/vuln.php?param2=phpinfo();
+```
+OR
+```bash
+$ echo "example.com/vuln.php?param1=phpinfo();,example.com/vuln.php?param2=phpinfo();" | tr ',' '\n' | ./whatweb -a 1 --url-pattern example.com/%insert% --input-file /dev/stdin
+```
+
+If the phpinfo() plugin is returned then the system is vulnerable to Remote Command Execution with PHP.
+
+
 **Subdomain Enumeration**
 
 WhatWeb automatically extracts subdomains however you can load the Subdomains plugin specifically for grabbing subdomains.
