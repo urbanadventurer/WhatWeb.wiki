@@ -45,7 +45,7 @@ ____________________________________________________________________________
 
 **Allocated [ bcoles ]**
 
-* N/A
+Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search metasploit for the CVE and parse the URL for exploitation.
 
 **Allocated [ urbanadventurer ]**
 
