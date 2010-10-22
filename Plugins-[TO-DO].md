@@ -12,8 +12,8 @@ This page has been created in an attempt to prevent duplicate plugins from being
 
 **Description**
 
-* Allocated   - means "those" so called cms/apps will be fingerprinted by associated person to generate plugin
-* Unallocated - means there is no one currently assigned to write plugins for those so call cms/apps. New plugin author can start from that list.
+* Allocated   - means apps will be fingerprinted by the associated person to generate a plugin.
+* Unallocated - means there is no one currently assigned to write plugins for these apps. Developers new to WhatWeb can start from this list.
 ____________________________________________________________________________
 
 
@@ -126,7 +126,11 @@ ____________________________________________________________________________
 
 * Lara
 
+* Micro CMS
+
 * [[OrangeHRM|http://www.orangehrm.com/]]
+
+* Pecio CMS
 
 * [[PageDirector CMS|http://www.customerparadigm.com/index/17/pageDirector.php]]
 
@@ -157,6 +161,8 @@ ____________________________________________________________________________
 * SugarCRM
 
 * Tycoon CMS
+
+* Wiccle Web Builder CMS / iWiccle CMS Community Builder
 
 * YPNinc JokeScript
 
