@@ -37,7 +37,7 @@ ____________________________________________________________________________
 * LASAWEB
 
 * Servlet-Engine  (http://www.shodanhq.com/?q=IBM+Corporation)
-  and update OS.rb to get OS string from Servlet-Engine  (Very cool revelation)
+
 
 **Allocated [ bcoles ]**
 
@@ -49,7 +49,7 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 
 **Unallocated**
 
-* Server Versions (separate each software in server: header)
+* Server Versions (separate each software in server: header) 
     - Apache
     - PHP
     - Perl
