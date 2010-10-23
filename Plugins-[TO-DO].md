@@ -38,7 +38,8 @@ ____________________________________________________________________________
 
 * LASAWEB
 
-
+* Servlet-Engine  (http://www.shodanhq.com/?q=IBM+Corporation)
+  and update OS.rb to get OS string from Servlet-Engine  (Very cool revelation)
 
 **Allocated [ bcoles ]**
 
