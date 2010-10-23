@@ -32,9 +32,7 @@ ____________________________________________________________________________
 
 * vTigerCRM
 
-* WebServerX (src: http://sourceforge.net/projects/wserverxkit/, eg: joomla16.terraluna.nu, lakegeorgestories.com)
-
-* *Microsoft Servers* (Outlook Web Access,Commerce Server)
+*Microsoft Servers* (Outlook Web Access,Commerce Server)
 
 * LASAWEB
 
