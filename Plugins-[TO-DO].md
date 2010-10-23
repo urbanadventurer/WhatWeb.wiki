@@ -57,12 +57,14 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
     - Apache
     - PHP
     - Perl
+    - Python
     - DAV
     - mod_ssl
     - OpenSSL
     - mod_apreq (also handles mod_apreq2-20090110)
     - mod_perl
-    - TOADD ..etc
+    - mod_python
+    - more at http://www.shodanhq.com/?q=server%3A
 
 * Third-Party Addons (separate into each plugin for ease of maintainability)
  ( There have been vulnerabilities in third party addons - 
