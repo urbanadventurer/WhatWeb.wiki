@@ -32,7 +32,7 @@ ____________________________________________________________________________
 
 * vTigerCRM
 
-*Microsoft Servers* (Outlook Web Access,Commerce Server)
+* Microsoft Servers (Outlook Web Access,Commerce Server)
 
 * LASAWEB
 
