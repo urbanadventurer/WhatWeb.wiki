@@ -11,7 +11,8 @@ Aung Khant (yehgdotnet)
 * WWW-Authenticate
 * X-XSS-Protection 
 * OS (detect OS in server header)
-
+* TP-Link router
+* 2Wire router
 [[Feel try his test plugins and submit suggestions/fixes|http://github.com/yehgdotnet/whatweb-plugins]].
 
 Brendan Coles (bcoles)
