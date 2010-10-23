@@ -36,7 +36,7 @@ ____________________________________________________________________________
 
 * LASAWEB
 
-* Servlet-Engine  (http://www.shodanhq.com/?q=IBM+Corporation)
+* Servlet-Engine  
 
 
 **Allocated [ bcoles ]**
