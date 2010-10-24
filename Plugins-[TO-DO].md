@@ -38,6 +38,7 @@ ____________________________________________________________________________
 
 * Servlet-Engine  
 
+* Proxy-Authenticate
 
 **Allocated [ bcoles ]**
 
