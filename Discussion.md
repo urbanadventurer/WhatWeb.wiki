@@ -227,10 +227,9 @@ becomes:
 
 ### POST data
 
-How should POST data be treated?
-
 Aung Khant: Some frameworks issue unique error response when we do invalid post request
 
 `:url_post=>'/', :post_data=>'null=null'`
 
-bcoles: post can be achieved with custom ruby but POST support would be worth adding.
+bcoles: post can be achieved with custom ruby but POST request support would be worth adding. Also support for OPTIONS requests may be useful, for example WebDav.
+
