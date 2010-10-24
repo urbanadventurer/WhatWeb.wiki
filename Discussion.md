@@ -1,19 +1,6 @@
 Suggestions and discussion go here.
 
-## Plugins
-
-### Keywords plugin?
-
-It might be useful to add a keywords plugin for data scraping.
-
-`Keyword[Password], Keyword[Username:bob...], etc`
-
-### Meta plugin?
-
-Perhaps there should be a plugin which grabs all meta tags and their content? Is this a good idea? The output will be a wall of text.
-
-
-## Changes to WhatWeb core
+------------------------
 
 ### Direction
 
@@ -53,6 +40,8 @@ The problem is the WhatWeb output becomes a massive wall of text, even in `--log
 One way around this is by putting these types of plugins in a "plugin development" category and allowing the user to enable/disable certain categories.
 
 Alternatively you could suppress these plugins from the `--log-brief` mode but still write to the log file.
+
+For now most of these plugins are in the "disabled-plugins" directory.
 
 ------------------------
 
@@ -167,7 +156,7 @@ Work in progress.
 * quantcast
 * scriptaculous
 
-**Datamine**
+**Config/Log files**
 
 * Aruba-Mobility-Controller-Config-File
 * Warcraft-3-Frozen-Throne-Config-File
@@ -196,7 +185,7 @@ For example, `<title>SMC[231] Console</title>` would currently return `Title[SMC
 
 ### Should :text=> matches be case insensitive?
 
-bcoles: Case insensitive matches are currently done with regex. Regex matches are slower than text matches, however making text matches case insensitive would require changing many of the text matches to regex. For this reason text matches should remain case sensitive.
+bcoles: Case insensitive matches are currently done with regex. Regex matches are slower than text matches, however making text matches case insensitive would require changing many of the text matches to regex. Text matches are case sensitive for this reason.
 
 ------------------------
 
