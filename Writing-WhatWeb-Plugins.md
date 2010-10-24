@@ -3,9 +3,9 @@
 Please read this **before** writing a plugin.
 
 1. Check your desired plugins in [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
-2. Check them on the Plugin-ToDo Page [[http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]] and  and [[pending|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[Plugins Pending]/]] page.
+2. Check them on the [[Plugin-ToDo|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]] page and [[pending|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[Plugins Pending]/]] page.
 3. If you don't find them, write them down on that page so that others can see what you'll be doing
-4. Start writing new plugins
+4. Start writing your plugins
 5. Update that page accordingly by removing what you've written
 6. Test your plugins well against a wide range of targets as many as possible
 7. Submit your new plugins via [[email| horton.nz[at]gmail.com]] or [[forking|http://help.github.com/forking]] the project or via the [[Issues|http://github.com/urbanadventurer/WhatWeb/issues]] page.
@@ -113,6 +113,55 @@ Generating a signature with ease
 
 //TODO
 
-lrn2regexp
+
+Resources
 --------------------
+
+* Search ShodanHQ for example software with customer HTTP headers.
+
+* Search Google for unique phrases, titles or URL structures.
+
+* Check for demonstration or showcase websites hosted by the vendor.
+
+Tips
+--------------------
+
+**More than one copy of WhatWeb**
+
+If you're editing a plugin and you have more than one copy of WhatWeb you'll need to change the name of the plugin in `Plugin.define` or else the plugin's output will be overwritten by the other plugin.
+
+**Regex matches**
+
+When you're matching HTML make sure you make the entire HTML element. For example:
+
+For the `href` parameter:
+
+`/<a[\s]+href=['"]?http:\/\/this\/is\/a\/unique\/path\/to\/fingerprint\/['"]?[^>]*>/i`
+
+For the `title` parameter:
+
+`/<a[\s]+title=['"]?http:\/\/this\/is\/a\/unique\/title\/to\/fingerprint\/['"]?[^>]*>/i`
+
+
+**Passive Matches**
+
+Passive matches in the `def passive` section require the same regex in both the @body regular expression and the @body.scan regular expression. For example:
+
+```ruby
+	# Version Detection # Powered by text
+	def passive
+		m=[]
+		@body =~ /powered by ABC software version ([\d\.]+)/
+			m << { :version=>@body.scan(/powered by ABC software version ([\d\.]+)/) }
+		end
+		m
+	end
+	end
+```
+
+If the two regular expressions differ then the plugin will fail.
+
+
+**lrn2regexp**
+
 Learn it, Live it, Love it http://www.rubular.com/
