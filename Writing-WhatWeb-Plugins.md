@@ -111,8 +111,21 @@ To discover the regular expressions to match against, wget about 20-30 examples 
 Generating a signature with ease
 --------------------
 
-//TODO
+**Cookies**
 
+If the software uses unique cookies (such as `Set-Cookie: PastVisitor=1; expires=Wed, 02-Jun-2010 04:05:29 GMT; path=/`) then you can search for more instances of the software on [[ShodanHQ|http://www.shodanhq.com/]].
+
+**HTTP Headers**
+
+If the software uses unique HTTP headers (such as `Server:BarracudaHTTP`) then you can search for more instances of the software on [[ShodanHQ|http://www.shodanhq.com/]].
+
+**URL Pattern**
+
+If the software uses a unique URL pattern (such as `inurl:web.config ext:config "ConnectionString"`) then you can search for more instances of the software on [[Google|http://www.google.com/]] using `inurl:`
+
+**Unique Phrases**
+
+If the software uses a unique phrase (such as `intitle:"Powered by ABC Software"`) then you can search for more instances of the software on [[Google|http://www.google.com/]] using `intext:` or `intitle:`
 
 Resources
 --------------------
