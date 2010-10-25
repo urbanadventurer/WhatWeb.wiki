@@ -14,7 +14,7 @@ Aung Khant (yehgdotnet)
 * TP-Link router
 * 2Wire router
 
-[[Feel free to try his test plugins and submit suggestions/fixes|http://github.com/yehgdotnet/whatweb-plugins]].
+[[Feel free to try these plugins and submit suggestions/fixes|http://github.com/yehgdotnet/whatweb-plugins]].
 
 Brendan Coles (bcoles)
 -------------
@@ -39,6 +39,8 @@ Brendan Coles (bcoles)
 * oracle-iplanet
 * sun java system server
 * disabled-plugins/http-headers
+
+[[Feel free to try these plugins and submit suggestions/fixes|http://github.com/bcoles/whatweb-plugins]].
 
 
 Andrew Horton (urbanadventurer)
