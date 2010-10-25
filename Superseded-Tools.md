@@ -10,4 +10,6 @@ WhatWeb has made the following tools redundant:
 
 [[1st SEO Meta Extractor|http://www.brothersoft.com/1st-seo-meta-extractor-41192.html]]
 
+[[multi-threaded scanner for webdav-enabled servers|http://www.pentestit.com/2009/05/20/source-code-perl-multithreaded-scanner-webdavenabled-servers/]]
+
 [[inspathx|http://code.google.com/p/inspathx/]]
