@@ -19,7 +19,26 @@ Aung Khant (yehgdotnet)
 Brendan Coles (bcoles)
 -------------
 
-* N/A
+**Updates**
+
+* open_graph_protocol
+* cpanel
+* linksys usb hdd
+* linksys network camera
+* IQEye Netcam
+
+**New**
+
+* robots.txt
+* Web-Publishing-Wizard
+* Web DAV
+* credentials
+* Microsoft office web server
+* IWSS
+* CSCSSM
+* oracle-iplanet
+* sun java system server
+* disabled-plugins/http-headers
 
 
 Andrew Horton (urbanadventurer)
