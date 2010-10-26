@@ -13,6 +13,7 @@ Aung Khant (yehgdotnet)
 * OS (detect OS in server header)
 * TP-Link router
 * 2Wire router
+* Fortigate firewall
 
 [[Feel free to try these plugins and submit suggestions/fixes|http://github.com/yehgdotnet/whatweb-plugins]].
 
