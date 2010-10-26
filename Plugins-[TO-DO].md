@@ -42,7 +42,6 @@ ____________________________________________________________________________
 
 * evercookie - http://samy.pl/evercookie/
 
-* SSL
 
 **Allocated [ bcoles ]**
 
