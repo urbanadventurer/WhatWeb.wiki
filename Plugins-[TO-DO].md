@@ -191,9 +191,9 @@ ____________________________________________________
 
 **Favicon Hashes**
 
-These hashes are from [[Favicon-DB.rb|http://github.com/urbanadventurer/WhatWeb/blob/master/plugins/Favicon-DB.rb]].
+These hashes are from the OWASP favicon project.
 
-A separate plugin needs to be written for each one of these. Plugins may already exist for some of these.
+A plugin needs to be written for each one of these apps.
 
 ```ruby
 # penguin
