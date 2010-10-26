@@ -14,7 +14,7 @@ The following is a non-biased comparison about WhatWeb vs other tools concerning
 
 * [[inspathx|http://code.google.com/p/inspathx/]]   
    WhatWeb Coverage: Partial. 
-   WhatWeb searches for error patterns in a page or pages (in recursive mode) that link from the index page whereby inpathx uses the knowledge of particular web application to look for error patterns in every of its source pages - [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]] . 
+   WhatWeb searches for error patterns in a page or pages (in recursive mode) that link from the target url whereby inpathx uses the knowledge of particular web application to look for error patterns in every of its source pages - [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]] . 
 
 * [[Blind Elephant|http://blindelephant.sourceforge.net/]]
 
@@ -35,5 +35,9 @@ The following is a non-biased comparison about WhatWeb vs other tools concerning
 
   The purpose of WhatWeb is the same as that of  grep and discovery scripts section of w3af. However, w3af focuses more on application auditing.  
 Currently, there are a few overlapping features such as errorPages, error500, metaTags, favicon_identification, serverHeader, serverStatus...etc.
+
+* NMap NSE Plugins
+  NMap plugin developers have also been trying for a full-fledge web app fingerprinters  -   http://pastebin.com/jBrMGa7A
+  Currently these plugins are in development state.
 
 
