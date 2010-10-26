@@ -26,7 +26,7 @@ ____________________________________________________________________________
 
 * Common App Frameworks (Symfony, Swiftlet)
 
-* Helma (http://helma.org/, eg, www.pcapr.com)
+* [[Helma|http://helma.org/]] (eg, www.pcapr.com)
 
 * Obcommerce
 
@@ -42,11 +42,14 @@ ____________________________________________________________________________
 
 * evercookie - http://samy.pl/evercookie/
 
-* SSL 
+* SSL
 
 **Allocated [ bcoles ]**
 
 Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search metasploit for the CVE and parse the URL for exploitation.
+
+* PHP
+
 
 **Allocated [ urbanadventurer ]**
 
@@ -55,10 +58,9 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 **Unallocated**
 
 * Server Versions (separate each software in server: header) 
-    - PHP
     - Perl
     - Python
-    - mod_ssl
+    - mod_security
     - mod_apreq (also handles mod_apreq2-20090110)
     - mod_perl
     - mod_python
@@ -164,7 +166,7 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 
 * [[Site2Nite|http://www.site2nite.com/]]
 
-* SugarCRM
+* [[SugarCRM|http://www.sugarcrm.com/]]
 
 * [[Tycoon CMS|http://sourceforge.net/projects/tycooncms/]]
 
@@ -185,15 +187,13 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 
 
 
-
-
 ____________________________________________________
 
 **Favicon Hashes**
 
 These hashes are from the OWASP favicon project.
 
-A plugin needs to be written for each one of these apps.
+A plugin needs to be written for each one of these apps. In some cases a plugin already exists and just needs to be updated.
 
 ```ruby
 # penguin
