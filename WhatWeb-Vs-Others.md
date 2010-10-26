@@ -1,4 +1,4 @@
-WhatWeb has made the following tools redundant:
+The following is a non-biased comparison about WhatWeb vs other Tools concerning with similar functionality. 
 
 * [[fingerprint-http-cpanel|http://itsecuritysolutions.org/2010-02-06_fingerprint-http-cpanel/]]  [WhatWeb Coverage: 100%]
 
@@ -14,4 +14,4 @@ WhatWeb has made the following tools redundant:
 
 * [[inspathx|http://code.google.com/p/inspathx/]]   
    WhatWeb Coverage: ~ 30% or less. 
-   WhatWeb searches for error patterns in pages that link from the index page whereby inpathx uses the knowledge of particular web application to look for error patterns in every of its source pages - http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log
+   WhatWeb searches for error patterns in a page or pages (in recursive mode) that link from the index page whereby inpathx uses the knowledge of particular web application to look for error patterns in every of its source pages - [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]]
