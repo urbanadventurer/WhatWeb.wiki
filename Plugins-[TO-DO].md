@@ -121,6 +121,8 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 
 * iNet Online Community
 
+* [[infinix|http://sourceforge.net/projects/infinix/]]
+
 * [[IXXO Cart for Joomla|http://www.php-shop-system.com/]]
 
 * Lara
@@ -160,6 +162,8 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 * SugarCRM
 
 * Tycoon CMS
+
+* [[W-Agora|http://www.w-agora.com/en/demos.php]]
 
 * Wiccle Web Builder CMS / iWiccle CMS Community Builder
 
