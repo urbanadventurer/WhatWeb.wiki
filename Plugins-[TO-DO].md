@@ -55,9 +55,7 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
     - PHP
     - Perl
     - Python
-    - DAV
     - mod_ssl
-    - OpenSSL
     - mod_apreq (also handles mod_apreq2-20090110)
     - mod_perl
     - mod_python
@@ -103,7 +101,7 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 
 * [[Django|http://www.djangoproject.com/]]
 
-* DBHcms
+* [[DBHcms|http://www.drbenhur.com/]]
 
 * [[DeluxeBB|http://www.deluxebb.com/]]
 
@@ -129,11 +127,11 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 
 * Lara
 
-* Micro CMS
+* [[Micro CMS|http://www.micro-cms.com/]]
 
 * [[OrangeHRM|http://www.orangehrm.com/]]
 
-* Pecio CMS
+* [[Pecio CMS|http://www.pecio-cms.com/]]
 
 * [[PageDirector CMS|http://www.customerparadigm.com/index/17/pageDirector.php]]
 
@@ -155,7 +153,7 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 
 * RapidLeech Scripts
 
-* Ronny CMS
+* [[Ronny CMS|http://www.ronny-cms.ru/]]
 
 * Simple Document Management System
 
@@ -165,7 +163,7 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 
 * SugarCRM
 
-* Tycoon CMS
+* [[Tycoon CMS|http://sourceforge.net/projects/tycooncms/]]
 
 * [[W-Agora|http://www.w-agora.com/en/demos.php]]
 
