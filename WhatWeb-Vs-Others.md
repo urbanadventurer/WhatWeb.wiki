@@ -18,22 +18,22 @@ The following is a non-biased comparison about WhatWeb vs other tools concerning
 
 * [[Blind Elephant|http://blindelephant.sourceforge.net/]]
 
- The BlindElephant Web Application Fingerprinter attempts to discover the version of a (known) web application by comparing static files at known  locations against precomputed hashes for versions of those files in all all available releases. The technique is fast, low-bandwidth, non-invasive, generic,  and highly automatable. WhatWeb doesn't currently possess much of known application version fingerprints. Although Blind Elephant is similar to WhatWeb's aggressive mode, the main purpose of WhatWeb is to identify as many as applications as possible regardless of versioning information.
+  The BlindElephant Web Application Fingerprinter attempts to discover the version of a (known) web application by comparing static files at known  locations against precomputed hashes for versions of those files in all all available releases. The technique is fast, low-bandwidth, non-invasive, generic,  and highly automatable. WhatWeb doesn't currently possess much of known application version fingerprints. Although Blind Elephant is similar to WhatWeb's aggressive mode, the main purpose of WhatWeb is to identify as many as applications as possible regardless of versioning information.
 
 
-[[WAFP - Web Application Finger Printing|http://www.mytty.org/wafp]]
+* [[WAFP - Web Application Finger Printing|http://www.mytty.org/wafp]]
 
- WAFP identifies systems by requesting a large quantity of URLs and comparing md5 sums of the results against a database. This method is reliable for known systems in the database and it is simple to add new ones.  WhatWeb doesn't currently possess much of known application version fingerprints. Although WAFP is similar to WhatWeb's aggressive mode, the main purpose of WhatWeb is to identify as many as applications as possible regardless of versioning information.
-
-
-[[Wappalyzer|https://addons.mozilla.org/en-US/firefox/addon/10229]]
-
- Firefox plugin identifies sites using 1 regexp each. Only looks for obvious identifiers like meta generator tags. Sends all recognized URLs to a DB. Has nice icons. Although WhatWeb covers more depth than its database, Wappalyzer has more client side plugins that WhatWeb is planned to cover. 
+  WAFP identifies systems by requesting a large quantity of URLs and comparing md5 sums of the results against a database. This method is reliable for known systems in the database and it is simple to add new ones.  WhatWeb doesn't currently possess much of known application version fingerprints. Although WAFP is similar to WhatWeb's aggressive mode, the main purpose of WhatWeb is to identify as many as applications as possible regardless of versioning information.
 
 
-[[w3af|http://w3af.sourceforge.net]]
+* [[Wappalyzer|https://addons.mozilla.org/en-US/firefox/addon/10229]]
 
- The purpose of WhatWeb is the same as that of  grep and discovery scripts section of w3af.
-Currently, there are a few overlapping features such as errorPages, error500, metaTags, favicon_identification,...etc.
+  Wappalyzer, a firefox plugin, identifies sites using 1 regexp each. Only looks for obvious identifiers like meta generator tags. Sends all recognized URLs to a DB. Has nice icons. Although WhatWeb covers more depth than its database, Wappalyzer has more client side plugins that WhatWeb is planned to cover. 
+
+
+* [[w3af|http://w3af.sourceforge.net]]
+
+  The purpose of WhatWeb is the same as that of  grep and discovery scripts section of w3af. However, w3af focuses more on application auditing.  
+Currently, there are a few overlapping features such as errorPages, error500, metaTags, favicon_identification, serverHeader, serverStatus...etc.
 
 
