@@ -53,7 +53,6 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 **Unallocated**
 
 * Server Versions (separate each software in server: header) 
-    - Apache
     - PHP
     - Perl
     - Python
@@ -73,7 +72,7 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
               - Video Players (Youtube, Vimeo, ...etc)
               - Widgets (addthis,..etc)
 
-* 4site
+* [[4site|http://www.4site.com/]]
 
 * Allomani - E-Store
 
@@ -228,14 +227,8 @@ A separate plugin needs to be written for each one of these. Plugins may already
 # SunOne 6.1
 { :url=>"/favicon.ico", :md5=>"a28ebcac852795fe30d8e99a23d377c1" },
 
-# Apache on Redhat
-{ :url=>"/favicon.ico", :md5=>"71e30c507ca3fa005e2d1322a5aa8fb2" },
-
 # Zero byte favicon
 { :url=>"/favicon.ico", :md5=>"d41d8cd98f00b204e9800998ecf8427e" },
-
-# Apache (seen on CentOS/Debian/Fedora)
-{ :url=>"/favicon.ico", :md5=>"dcea02a5797ce9e36f19b7590752563e" },
 
 # Yahoo!
 { :url=>"/favicon.ico", :md5=>"6f767458b952d4755a795af0e4e0aa17" },
@@ -263,12 +256,6 @@ A separate plugin needs to be written for each one of these. Plugins may already
 
 # Powered by Reynolds Web Solutions (Car sales CMS)
 { :url=>"/favicon.ico", :md5=>"edaaef7bbd3072a3a0c3fb3b29900bcb" },
-
-# Apache on Red Hat/Fedora
-{ :url=>"/favicon.ico", :md5=>"d99217782f41e71bcaa8e663e6302473" },
-
-# Apache Tomcat
-{ :url=>"/favicon.ico", :md5=>"4644f2d45601037b8423d45e13194c93" },
 
 # Arris Touchstone Device
 { :url=>"/favicon.ico", :md5=>"a8fe5b8ae2c445a33ac41b33ccc9a120" },
