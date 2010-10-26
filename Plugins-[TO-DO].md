@@ -103,6 +103,8 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 
 * [[Django|http://www.djangoproject.com/]]
 
+* DBHcms
+
 * [[DeluxeBB|http://www.deluxebb.com/]]
 
 * [[DM Filemanager|http://filemanager.dutchmonkey.com/]]
@@ -148,6 +150,8 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 * Pre Multi-Vendor Shopping Malls
 
 * PTCPay
+
+* Pulse Pro
 
 * RapidLeech Scripts
 
