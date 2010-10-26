@@ -5,26 +5,6 @@ WhatWeb is unique however there are some web projects with the same goal of iden
 Brendan Coles has set up a web frontend to WhatWeb.
 
 
-[[Blind Elephant|http://blindelephant.sourceforge.net/]]
-
-The BlindElephant Web Application Fingerprinter attempts to discover the version of a (known) web application by comparing static files at known locations against precomputed hashes for versions of those files in all all available releases. The technique is fast, low-bandwidth, non-invasive, generic, and highly automatable.
-
-
-[[WAFP - Web Application Finger Printing|http://www.mytty.org/wafp]]
-
-WAFP identifies systems by requesting a large quantity of URLs and comparing md5 sums of the results against a database. This method is reliable for known systems in the database and it is simple to add new ones. Unlike whatweb, this method is intrusive and will create a lot of webserver log entries.
-
-
-[[Wappalyzer|https://addons.mozilla.org/en-US/firefox/addon/10229]]
-
-This is the most similar project to WhatWeb.
-Firefox plugin identifies sites using 1 regexp each. Only looks for obvious identifiers like meta generator tags. Sends all recognized URLs to a DB. Has nice icons
-
-
-[[w3af|http://w3af.sourceforge.net]]
-
-Very slight overlap of features in the grep and discovery scripts section.
-
 
 [[HTTPRecon|http://w3dt.net/tools/httprecon/]]
 
