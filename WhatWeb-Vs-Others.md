@@ -13,5 +13,5 @@ WhatWeb has made the following tools redundant:
 * [[multi-threaded scanner for webdav-enabled servers|http://www.pentestit.com/2009/05/20/source-code-perl-multithreaded-scanner-webdavenabled-servers/]]    [WhatWeb Coverage: 100%]
 
 * [[inspathx|http://code.google.com/p/inspathx/]]   
-   WhatWeb Coverage: ~ 30% or less
+   WhatWeb Coverage: ~ 30% or less. 
    WhatWeb searches for error patterns in pages that link from the index page whereby inpathx uses the knowledge of particular web application to look for error patterns in every of its source pages - http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log
