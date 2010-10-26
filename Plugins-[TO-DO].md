@@ -42,6 +42,8 @@ ____________________________________________________________________________
 
 * evercookie - http://samy.pl/evercookie/
 
+* SSL 
+
 **Allocated [ bcoles ]**
 
 Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search metasploit for the CVE and parse the URL for exploitation.
