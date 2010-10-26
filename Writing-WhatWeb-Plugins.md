@@ -127,6 +127,13 @@ If the software uses a unique URL pattern (such as `inurl:web.config ext:config 
 
 If the software uses a unique phrase (such as `intitle:"Powered by ABC Software"`) then you can search for more instances of the software on [[Google|http://www.google.com/]] using `intext:` or `intitle:`
 
+**HTML Tag Pattern**
+
+Although it's not foolproof, we can use this approach as a final pattern. You can generate a page url pattern easily by using get-pattern script:
+
+     #./plugin-development/get-pattern http://www.google.com/
+
+
 Resources
 --------------------
 
