@@ -33,8 +33,7 @@ The following is a non-biased comparison about WhatWeb vs other tools concerning
 
 * [[w3af|http://w3af.sourceforge.net]]
 
-  The purpose of WhatWeb is the same as that of  grep and discovery scripts section of w3af. However, w3af focuses more on application auditing.  
-Currently, there are a few overlapping features such as errorPages, error500, metaTags, favicon_identification, serverHeader, serverStatus...etc.
+  The purpose of WhatWeb is the same as that of  grep and discovery scripts section of w3af. However, w3af focuses more on application auditing. Currently, there are a few overlapping features such as errorPages, error500, metaTags, favicon_identification, serverHeader, serverStatus...etc.
 
 * NMap NSE Plugins
 
