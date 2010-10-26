@@ -46,6 +46,8 @@ ____________________________________________________________________________
 
 **Allocated [ bcoles ]**
 
+Metaploit:
+
 Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search metasploit for the CVE and parse the URL for exploitation.
 
 
@@ -55,19 +57,30 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 
 **Unallocated**
 
-* Server Versions (separate each software in server: header) 
-    - Perl
-    - Python
-    - mod_security
-    - mod_apreq (also handles mod_apreq2-20090110)
-    - mod_perl
-    - mod_python
-    - more at http://www.shodanhq.com/?q=server%3A
+* Config files for hardware (switches/routers) config files.
 
-* Third-Party Addons (separate into each plugin for ease of maintainability)
- ( There have been vulnerabilities in third party addons - 
-[[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]] , 
-[[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]] )
+Aruba and Nortel plugins have been written already.
+
+    - [[http://www.opus1.com/nac/lv06configs/|http://www.opus1.com/nac/lv06configs/]]
+
+    - [[http://www.opus1.com/nac/lv07configs/|http://www.opus1.com/nac/lv07configs/]]
+
+    - [[http://www.opus1.com/nac/lv08configs/|http://www.opus1.com/nac/lv08configs/]]
+
+    - [[http://www.opus1.com/nac/ny06configs/|http://www.opus1.com/nac/ny06configs/]]
+
+* Server Versions (`server:` HTTP header) (separate plugins for ease of maintainability)
+              - More at http://www.shodanhq.com/?q=server%3A
+              - Perl
+              - Python
+              - mod_security
+              - mod_apreq (also handles mod_apreq2-20090110)
+              - mod_perl
+              - mod_python
+
+* Third-Party Addons (separate plugins for ease of maintainability)
+
+There have been vulnerabilities in third party addons - [[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]] , [[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]]
 
               - Analytics ( Yahoo ..)
               - CaptCha (Recaptcha, ..etc)
