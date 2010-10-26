@@ -42,6 +42,7 @@ ____________________________________________________________________________
 
 * evercookie - http://samy.pl/evercookie/
 
+* SSL
 
 **Allocated [ bcoles ]**
 
@@ -54,21 +55,27 @@ Once CVE Arrays are implemented for reporting I will attempt to write a bash scr
 
 * N/A
 
-**Unallocated**
 
-* Config files for hardware (switches/routers) config files.
+____________________________________________________
 
-Aruba and Nortel plugins have been written already.
 
-    - [[http://www.opus1.com/nac/lv06configs/|http://www.opus1.com/nac/lv06configs/]]
+### Unallocated
 
-    - [[http://www.opus1.com/nac/lv07configs/|http://www.opus1.com/nac/lv07configs/]]
+**Hardware Config Files**
 
-    - [[http://www.opus1.com/nac/lv08configs/|http://www.opus1.com/nac/lv08configs/]]
+Config files for hardware (switches/routers) config files. Aruba and Nortel plugins have been written already.
 
-    - [[http://www.opus1.com/nac/ny06configs/|http://www.opus1.com/nac/ny06configs/]]
+              - [[http://www.opus1.com/nac/lv06configs/|http://www.opus1.com/nac/lv06configs/]]
+              - [[http://www.opus1.com/nac/lv07configs/|http://www.opus1.com/nac/lv07configs/]]
+              - [[http://www.opus1.com/nac/lv08configs/|http://www.opus1.com/nac/lv08configs/]]
+              - [[http://www.opus1.com/nac/ny06configs/|http://www.opus1.com/nac/ny06configs/]]
 
-* Server Versions (`server:` HTTP header) (separate plugins for ease of maintainability)
+**Server Versions**
+
+Separate plugins for ease of maintainability and cleaner output.
+
+From `server:` and `Server:` HTTP header.
+
               - More at http://www.shodanhq.com/?q=server%3A
               - Perl
               - Python
@@ -77,7 +84,9 @@ Aruba and Nortel plugins have been written already.
               - mod_perl
               - mod_python
 
-* Third-Party Addons (separate plugins for ease of maintainability)
+**Third-Party Addons**
+
+Separate plugins for ease of maintainability and cleaner output.
 
 There have been vulnerabilities in third party addons - [[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]] , [[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]]
 
@@ -86,124 +95,71 @@ There have been vulnerabilities in third party addons - [[http://jeremiahgrossma
               - Video Players (Youtube, Vimeo, ...etc)
               - Widgets (addthis,..etc)
 
-* [[4site|http://www.4site.com/]]
+**Web Applications**
 
-* Allomani - E-Store
+Mostly from seclists and exploit-db. go go go
 
-* zf-cms 
+              - [[4site|http://www.4site.com/]]
+              - Allomani - E-Store
+              - zf-cms 
+              - Allomani - Super Multimedia
+              - AJ Article Persistent
+              - AJ HYIP MERIDIAN
+              - AJ HYIP PRIME
+              - Bilder Upload Script
+              - BS Auction
+              - BS Auto Classifieds 
+              - BS Classifieds Ads
+              - BS Events Directory
+              - BS Scripts Directory
+              - [[BaconMap|http://http://baconmap.nmsu.edu/]]
+              - [[Django|http://www.djangoproject.com/]]
+              - [[DBHcms|http://www.drbenhur.com/]]
+              - [[DeluxeBB|http://www.deluxebb.com/]]
+              - [[DM Filemanager|http://filemanager.dutchmonkey.com/]]
+              - [[Ecomat CMS|http://www.ecomat.ch/]]
+              - Edgephp Clickbank Affiliate Marketplace
+              - [[Entrans|http://entrans.sourceforge.net/]]
+              - Expression CMS
+              - Free PHP photo gallery script
+              - IBM Bladecenter Management
+              - iNet Online Community
+              - [[infinix|http://sourceforge.net/projects/infinix/]]
+              - [[IXXO Cart for Joomla|http://www.php-shop-system.com/]]
+              - Lara
+              - [[Micro CMS|http://www.micro-cms.com/]]
+              - [[OrangeHRM|http://www.orangehrm.com/]]
+              - [[Pecio CMS|http://www.pecio-cms.com/]]
+              - [[PageDirector CMS|http://www.customerparadigm.com/index/17/pageDirector.php]]
+              - Pre Dynamic Institution Web
+              - Pre E-Smart Cart
+              - Pre Podcast Portal
+              - Pre SoftClones Marketing Management System
+              - Pre Web Host System
+              - Pre Multi-Vendor Shopping Malls
+              - PTCPay
+              - Pulse Pro
+              - RapidLeech Scripts
+              - [[Ronny CMS|http://www.ronny-cms.ru/]]
+              - Simple Document Management System
+              - [[Simple Forum PHP|http://www.simpleforumphp.com/]] [[demo|http://www.simpleforumphp.com/demo_forum.php]]
+              - [[Site2Nite|http://www.site2nite.com/]]
+              - [[SugarCRM|http://www.sugarcrm.com/]]
+              - [[Tycoon CMS|http://sourceforge.net/projects/tycooncms/]]
+              - [[W-Agora|http://www.w-agora.com/en/demos.php]]
+              - Wiccle Web Builder CMS / iWiccle CMS Community Builder
+              - YPNinc JokeScript
+              - YPNinc PHP Realty Script
+              - ZeeAdbox
+              - ZeeMatri
+              - ZeeNetworking
 
-* Allomani - Super Multimedia
-
-* AJ Article Persistent
-
-* AJ HYIP MERIDIAN
-
-* AJ HYIP PRIME
-
-* Bilder Upload Script
-
-* BS Auction
-
-* BS Auto Classifieds 
-
-* BS Classifieds Ads
-
-* BS Events Directory
-
-* BS Scripts Directory
-
-* [[BaconMap|http://http://baconmap.nmsu.edu/]]
-
-* [[Django|http://www.djangoproject.com/]]
-
-* [[DBHcms|http://www.drbenhur.com/]]
-
-* [[DeluxeBB|http://www.deluxebb.com/]]
-
-* [[DM Filemanager|http://filemanager.dutchmonkey.com/]]
-
-* [[Ecomat CMS|http://www.ecomat.ch/]]
-
-* Edgephp Clickbank Affiliate Marketplace
-
-* [[Entrans|http://entrans.sourceforge.net/]]
-
-* Expression CMS
-
-* Free PHP photo gallery script
-
-* IBM Bladecenter Management
-
-* iNet Online Community
-
-* [[infinix|http://sourceforge.net/projects/infinix/]]
-
-* [[IXXO Cart for Joomla|http://www.php-shop-system.com/]]
-
-* Lara
-
-* [[Micro CMS|http://www.micro-cms.com/]]
-
-* [[OrangeHRM|http://www.orangehrm.com/]]
-
-* [[Pecio CMS|http://www.pecio-cms.com/]]
-
-* [[PageDirector CMS|http://www.customerparadigm.com/index/17/pageDirector.php]]
-
-* Pre Dynamic Institution Web
-
-* Pre E-Smart Cart
-
-* Pre Podcast Portal
-
-* Pre SoftClones Marketing Management System
-
-* Pre Web Host System
-
-* Pre Multi-Vendor Shopping Malls
-
-* PTCPay
-
-* Pulse Pro
-
-* RapidLeech Scripts
-
-* [[Ronny CMS|http://www.ronny-cms.ru/]]
-
-* Simple Document Management System
-
-* [[Simple Forum PHP|http://www.simpleforumphp.com/]] [[demo|http://www.simpleforumphp.com/demo_forum.php]]
-
-* [[Site2Nite|http://www.site2nite.com/]]
-
-* [[SugarCRM|http://www.sugarcrm.com/]]
-
-* [[Tycoon CMS|http://sourceforge.net/projects/tycooncms/]]
-
-* [[W-Agora|http://www.w-agora.com/en/demos.php]]
-
-* Wiccle Web Builder CMS / iWiccle CMS Community Builder
-
-* YPNinc JokeScript
-
-* YPNinc PHP Realty Script
-
-* ZeeAdbox
-
-* ZeeMatri
-
-* ZeeNetworking
-
-
-
-
-____________________________________________________
 
 **Favicon Hashes**
 
-These hashes are from the OWASP favicon project.
+These hashes are from the [[OWASP Favicon Database Project|http://www.owasp.org/index.php/Category:OWASP_Favicon_Database_Project]]
 
-A plugin needs to be written for each one of these apps. In some cases a plugin already exists and just needs to be updated.
+A plugin needs to be written for each one of these apps. In some cases a plugin already exists and just needs to be updated with the md5 hash.
 
 ```ruby
 # penguin
