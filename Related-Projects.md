@@ -18,6 +18,8 @@ No feature overlap, fingerprints the HTTP Server.
 [[Nmap version scan|http://nmap.org/]]
 
 Nmap shows some info about HTTP servers when using version scan, eg. nmap -sV -p80 treshna.com
+NMap plugin developers have also been trying for a full-fledge web app fingerprinters - http://pastebin.com/jBrMGa7A Currently these plugins are in development state.
+
 
 
 [[THC's Amap|http://thc.org/thc-amap/]]
