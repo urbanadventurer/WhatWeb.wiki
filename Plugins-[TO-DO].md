@@ -76,9 +76,7 @@ Separate plugins for ease of maintainability and cleaner output.
 
 From `server:` and `Server:` HTTP header.
 
-              - More at http://www.shodanhq.com/?q=server%3A
-              - Perl
-              - Python
+              - More at [[ShodanHQ|http://www.shodanhq.com/?q=server%3A]] and [[http-stats.com|http://www.http-stats.com/]]
               - mod_security
               - mod_apreq (also handles mod_apreq2-20090110)
               - mod_perl
