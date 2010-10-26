@@ -28,7 +28,7 @@ The following is a non-biased comparison about WhatWeb vs other tools concerning
 
 * [[Wappalyzer|https://addons.mozilla.org/en-US/firefox/addon/10229]]
 
-  Wappalyzer, a firefox plugin, identifies sites using 1 regexp each. Only looks for obvious identifiers like meta generator tags. Sends all recognized URLs to a DB. Has nice icons. Although WhatWeb covers more depth than its database, Wappalyzer has more client side plugins that WhatWeb is planned to cover. 
+  Wappalyzer, a firefox plugin, identifies sites using 1 regexp each. Only looks for obvious identifiers like meta generator tags. Sends all recognized URLs to a DB. Has nice icons. Although WhatWeb covers more depth of checks than Wappalyzer's database, Wappalyzer has more client side plugins that WhatWeb is planned to cover. 
 
 
 * [[w3af|http://w3af.sourceforge.net]]
