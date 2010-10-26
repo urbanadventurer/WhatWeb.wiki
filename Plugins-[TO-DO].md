@@ -10,15 +10,13 @@ This page has been created in an attempt to prevent duplicate plugins from being
 6. Test your plugins well against a wide range of targets as many as possible
 7. Submit your new plugins via [[email| horton.nz[at]gmail.com]] or [[forking|http://help.github.com/forking]] the project or via the [[Issues|http://github.com/urbanadventurer/WhatWeb/issues]] page.
 
-**Description**
-
-* Allocated   - means apps will be fingerprinted by the associated person to generate a plugin.
-* Unallocated - means there is no one currently assigned to write plugins for these apps. Developers new to WhatWeb can start from this list.
 ____________________________________________________________________________
 
+### Allocated
 
+These applications are currently allocated for fingerprinting and plugin development.
 
-**Allocated [Aung Khant]**
+** Aung Khant **
 
 * plugin-dev/nikto-2-whatweb (convert nikto db_tests to whatweb compatible plugin)
 
@@ -44,22 +42,17 @@ ____________________________________________________________________________
 
 * SSL
 
-**Allocated [ bcoles ]**
+** bcoles **
 
-Metaploit:
-
-Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search metasploit for the CVE and parse the URL for exploitation.
-
-
-**Allocated [ urbanadventurer ]**
-
-* N/A
+* Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search metasploit for the CVE and parse the URL for exploitation.
 
 
 ____________________________________________________
 
 
 ### Unallocated
+
+No one is currently assigned to write plugins for these apps. Developers new to WhatWeb can start from this list.
 
 **Hardware Config Files**
 
@@ -70,7 +63,16 @@ Config files for hardware (switches/routers) config files. Aruba and Nortel plug
               - [[http://www.opus1.com/nac/lv08configs/|http://www.opus1.com/nac/lv08configs/]]
               - [[http://www.opus1.com/nac/ny06configs/|http://www.opus1.com/nac/ny06configs/]]
 
-**Server Versions**
+The Danish Interpretation Systems (DIS) CU 6005 Central Unit is a powerful microprocessor based control unit designed for the DIS DCS 6000 system. Only one DIS CU 6005 is needed for control of all types of conference units. 
+
+              - # 3 results for "dis cu" ext:cfg password @ 2010-09-04
+              - 67.217.38.2/attachments/svc/documents/1257915636218.Hub.cfg
+              - 67.217.38.2/attachments/svc/documents/1257915666218.spoke1.cfg
+              - 67.217.38.2/attachments/svc/documents/1257915687093.spoke2.cfg
+              - 67.217.38.2/attachments/svc/documents/1257915718296.spoke2.cfg
+
+
+**Web Servers**
 
 Separate plugins for ease of maintainability and cleaner output.
 
