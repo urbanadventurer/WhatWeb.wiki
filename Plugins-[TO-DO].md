@@ -22,9 +22,10 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 * plugin-dev/metasploit-2-whatweb (convert metasploit web check to whatweb compatible plugin)
 
-* Common App Frameworks (Symfony, Swiftlet)
+* Symfony
 
-* [[Helma|http://helma.org/]] (eg, www.pcapr.com)
+* Swiftlet
+ * [[Helma|http://helma.org/]] (eg, www.pcapr.com)
 
 * Obcommerce
 
@@ -36,12 +37,11 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 * Servlet-Engine  
 
-* Proxy-Authenticate
+* Proxy-Authenticate  (+Proxy-Support)
 
 * evercookie - http://samy.pl/evercookie/
 
-* SSL
-
+              
 ** bcoles **
 
 * Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search metasploit for the CVE and parse the URL for exploitation.
