@@ -27,7 +27,7 @@ These applications are currently allocated for fingerprinting and plugin develop
               - LASAWEB
               - Servlet-Engine  
               - evercookie - http://samy.pl/evercookie/
-
+              - Proxy-Authenticate 
               
 ** bcoles **
 
