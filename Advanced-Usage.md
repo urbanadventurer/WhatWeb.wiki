@@ -95,6 +95,10 @@ www
 ```
 
 
+Vulnerability Scanning
+------------------------------
+
+
 **Information Disclosure Scanning**
 
 WhatWeb passively grabs the local file path from PHP errors. You can scan for incorrectly configured PHP scripts at known locations and retrieve the local file path. For example, in Wordpress the `/wp-content/themes/default/index.php` file usually errors and spits out the local file path.
@@ -110,9 +114,6 @@ OR
 ```bash
 $ echo "/wp-content/themes/default/index.php,/wp-content/plugins/hello.php" | tr ',' '\n' | ./whatweb -a 1 --url-pattern example.com/%insert% --input-file /dev/stdin
 ```
-
-Vulnerability Scanning
-------------------------------
 
 **RCE Scanning**
 
