@@ -18,24 +18,16 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** Aung Khant **
 
-* Symfony
-
-* Swiftlet
- * [[Helma|http://helma.org/]] (eg, www.pcapr.com)
-
-* Obcommerce
-
-* vTigerCRM
-
-* Microsoft Servers (Outlook Web Access,Commerce Server)
-
-* LASAWEB
-
-* Servlet-Engine  
-
-* Proxy-Authenticate  (+Proxy-Support)
-
-* evercookie - http://samy.pl/evercookie/
+             - Symfony
+              - Swiftlet
+              - [[Helma|http://helma.org/]] (eg, www.pcapr.com)
+              - Obcommerce
+              - vTigerCRM
+              - Microsoft Servers (Outlook Web Access,Commerce Server)
+              - LASAWEB
+              - Servlet-Engine  
+              - Proxy-Authenticate  (+Proxy-Support)
+              - evercookie - http://samy.pl/evercookie/
 
               
 ** bcoles **
@@ -95,7 +87,7 @@ There have been vulnerabilities in third party addons - [[http://jeremiahgrossma
 
 Mostly from seclists and exploit-db. go go go
 
-              - [[4site|http://www.4site.com/]]
+               - [[4site|http://www.4site.com/]]
               - Allomani - E-Store
               - zf-cms 
               - Allomani - Super Multimedia
