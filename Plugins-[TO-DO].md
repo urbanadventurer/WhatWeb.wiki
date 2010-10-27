@@ -26,7 +26,6 @@ These applications are currently allocated for fingerprinting and plugin develop
               - Microsoft Servers (Outlook Web Access,Commerce Server)
               - LASAWEB
               - Servlet-Engine  
-              - Proxy-Authenticate  (+Proxy-Support)
               - evercookie - http://samy.pl/evercookie/
 
               
