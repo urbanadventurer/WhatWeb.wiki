@@ -1,7 +1,7 @@
 The following plugins are proposed.
 
 
-Unallocated
+**Unallocated**
 
 * nikto-2-whatweb (convert nikto db_tests to whatweb compatible plugin)
 
