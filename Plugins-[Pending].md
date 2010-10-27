@@ -8,7 +8,7 @@ Aung Khant (yehgdotnet)
 
 * Localization (detects language, charset, country)
 * lifetype
-* WWW-Authenticate
+* WWW-Authenticate [ to be upgraded - http://www.shodanhq.com/?q=upgrade%3A ]
 * X-XSS-Protection 
 * OS (detect OS in server header)
 * TP-Link router
