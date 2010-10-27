@@ -1,5 +1,43 @@
 While WhatWeb is primarily a website fingerprinter it can also be used for spidering, banner grabbing, vulnerability scanning and data mining.
 
+Advanced Options
+------------------------
+
+**IDS Evasion**
+
+WhatWeb features `--wait` and `--max-threads` commands.
+
+Furthermore, change the useragent using the -U or --user-agent command line option to avoid the [[Snort IDS rule for WhatWeb|http://article.gmane.org/gmane.comp.security.ids.snort.emerging-sigs/4262/match=whatweb]]
+
+
+**Spidering**
+
+Default settings:
+
+`./whatweb target.com --aggression 1 --recursion --spider-skip-extensions zip,gz,tar,jpg,exe,png,pdf --max-links 250 --depth 10`
+
+--aggression, -a
+
+1 passive - on-page, 2 polite - unimplemented, 3 impolite - guess URLs when plugin matches (smart, guess a few urls), 4 aggressive - guess URLs for every plugin (guess a lot of urls like nikto)
+
+--recursion, -r
+
+Follow links recursively. Only follows links under the path (default: off)
+
+--depth, -d
+
+Maximum recursion depth (default: 10)
+
+--max-links, -m
+
+Maximum number of links to follow on one page (default: 250)
+
+--spider-skip-extensions
+
+Redefine extensions to skip. (default: zip,gz,tar,jpg,exe,png,pdf)
+
+Reconnaissance 
+------------------------
 
 **Banner Grabbing**
 
@@ -37,6 +75,26 @@ WhatWeb automatically extracts the following types of data:
 * and more . . .
 
 
+**Subdomain Enumeration**
+
+WhatWeb automatically extracts subdomains however you can load the Subdomains plugin specifically for grabbing subdomains.
+
+```bash
+$ ./whatweb -a 1 -p Subdomains google.com
+http://google.com [301] Subdomains[www]
+http://www.google.com/ [200] Subdomains[www,video,maps,news,mail]
+```
+OR
+```bash
+.$ /whatweb -a 1 -p Subdomains --color never google.com | cut -d"[" -f3- | cut -d"]" -f1 | tr ',' '\n' | sort -u
+mail
+maps
+news
+video
+www
+```
+
+
 **Information Disclosure Scanning**
 
 WhatWeb passively grabs the local file path from PHP errors. You can scan for incorrectly configured PHP scripts at known locations and retrieve the local file path. For example, in Wordpress the `/wp-content/themes/default/index.php` file usually errors and spits out the local file path.
@@ -53,38 +111,8 @@ OR
 $ echo "/wp-content/themes/default/index.php,/wp-content/plugins/hello.php" | tr ',' '\n' | ./whatweb -a 1 --url-pattern example.com/%insert% --input-file /dev/stdin
 ```
 
-**IDS Evasion**
-
-WhatWeb features `--wait` and `--max-threads` commands.
-
-Furthermore, change the useragent using the -U or --user-agent command line option to avoid the [[Snort IDS rule for WhatWeb|http://article.gmane.org/gmane.comp.security.ids.snort.emerging-sigs/4262/match=whatweb]]
-
-
-**Spidering**
-
-Default settings:
-
-`./whatweb target.com --aggression 1 --recursion --spider-skip-extensions zip,gz,tar,jpg,exe,png,pdf --max-links 250 --depth 10`
-
---aggression, -a
-
-1 passive - on-page, 2 polite - unimplemented, 3 impolite - guess URLs when plugin matches (smart, guess a few urls), 4 aggressive - guess URLs for every plugin (guess a lot of urls like nikto)
-
---recursion, -r
-
-Follow links recursively. Only follows links under the path (default: off)
-
---depth, -d
-
-Maximum recursion depth (default: 10)
-
---max-links, -m
-
-Maximum number of links to follow on one page (default: 250)
-
---spider-skip-extensions
-
-Redefine extensions to skip. (default: zip,gz,tar,jpg,exe,png,pdf)
+Vulnerability Scanning
+------------------------------
 
 **RCE Scanning**
 
@@ -122,24 +150,6 @@ $ echo "vuln.php?param1=1'order%20by%2010--,vuln.php?param1=1'order%20by%209--,v
 
 If the mySQL-Error plugin is returned then the system is vulnerable to SQL Injection with mySQL.
 
-**Subdomain Enumeration**
-
-WhatWeb automatically extracts subdomains however you can load the Subdomains plugin specifically for grabbing subdomains.
-
-```bash
-$ ./whatweb -a 1 -p Subdomains google.com
-http://google.com [301] Subdomains[www]
-http://www.google.com/ [200] Subdomains[www,video,maps,news,mail]
-```
-OR
-```bash
-.$ /whatweb -a 1 -p Subdomains --color never google.com | cut -d"[" -f3- | cut -d"]" -f1 | tr ',' '\n' | sort -u
-mail
-maps
-news
-video
-www
-```
 
 **XSS Scanner**
 
