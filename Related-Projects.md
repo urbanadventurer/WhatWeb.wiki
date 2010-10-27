@@ -2,7 +2,7 @@ WhatWeb is unique however there are some web projects with the same goal of iden
 
 [[WhatWeb.net|http://www.whatweb.net/]]
 
-Brendan Coles has set up a web frontend to WhatWeb.
+Brendan Coles has set up a web frontend to WhatWeb. No registration required.
 
 
 
@@ -22,7 +22,7 @@ Httprint
 [[Nmap|http://nmap.org/]]
 
 Nmap shows some info about HTTP servers when using version scan, eg. nmap -sV -p80 treshna.com
-NMap plugin developers have also been trying for full-fledge web app fingerprinters - [[http://pastebin.com/jBrMGa7A ]]Currently these plugins are in development state.
+NMap plugin developers have also been trying for full-fledge web app fingerprinters - [[http://pastebin.com/jBrMGa7A]] Currently these plugins are in development state.
 
 
 
@@ -48,3 +48,8 @@ Lots of info about HTTP server names
 
 Stats of popularity of web stuff.
 
+
+
+[[Shodan Computer Search Engine|http://www.shodanhq.com/]]
+
+ShodanHQ returns the HTTP header, country and fingerprints some hardware devices. Full results requires registration.
