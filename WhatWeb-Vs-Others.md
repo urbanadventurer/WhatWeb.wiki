@@ -13,8 +13,7 @@ The following is a non-biased comparison about WhatWeb vs other tools concerning
 * [[multi-threaded scanner for webdav-enabled servers|http://www.pentestit.com/2009/05/20/source-code-perl-multithreaded-scanner-webdavenabled-servers/]]    [WhatWeb Coverage: 100%]
 
 * [[inspathx|http://code.google.com/p/inspathx/]]   
-   WhatWeb Coverage: Partial. 
-   WhatWeb searches for error patterns in a page or pages (in recursive mode) that link from the target url whereby inpathx uses the knowledge of particular web application to look for error patterns in every of its source pages - [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]] . 
+   WhatWeb searches for error patterns in a page or pages (in recursive mode) that link from the target url whereby inpathx uses the knowledge of particular web application to look for error patterns in every of its source pages - [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]] .  We can fill this gap by writing bash script that feeds each URL to WhatWeb amd asks it to search for possilble error flaws.
 
 * [[Blind Elephant|http://blindelephant.sourceforge.net/]]
 
@@ -37,7 +36,7 @@ The following is a non-biased comparison about WhatWeb vs other tools concerning
 
 * NMap NSE Plugins
 
-  NMap plugin developers have also been trying for full-fledge web app fingerprinters  -   [[http://pastebin.com/jBrMGa7A]]
+  NMap plugin developers have also been trying for full-fledged web app fingerprinters  -   [[http://pastebin.com/jBrMGa7A]]
   Currently these plugins are in development state.
 
 
