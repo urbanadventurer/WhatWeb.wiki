@@ -27,7 +27,20 @@ These applications are currently allocated for fingerprinting and plugin develop
               - LASAWEB
               - Servlet-Engine  
               - evercookie - http://samy.pl/evercookie/
-              - Proxy-Authenticate 
+              - Proxy-Authenticate
+              - Hacker Safe Scans
+                            - Identify and differentiate 3rd party hacker safe scan traces and logos
+                                          - Beyond Security
+                                          - IIScan
+                                          - Mcfee
+                                          - WebSafe Shield
+                                          - Hacker Safe
+                                          - BBB
+                                          - TRUSTe
+                                          - TRUST Guard     
+                                          - SafeTested
+                                          - [TOADD]
+
               
 ** bcoles **
 
