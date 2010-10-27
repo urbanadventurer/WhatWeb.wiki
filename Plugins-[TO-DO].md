@@ -18,10 +18,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** Aung Khant **
 
-* plugin-dev/nikto-2-whatweb (convert nikto db_tests to whatweb compatible plugin)
-
-* plugin-dev/metasploit-2-whatweb (convert metasploit web check to whatweb compatible plugin)
-
 * Symfony
 
 * Swiftlet
