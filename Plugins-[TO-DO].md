@@ -18,7 +18,7 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** Aung Khant **
 
-             - Symfony
+              - Symfony
               - Swiftlet
               - [[Helma|http://helma.org/]] (eg, www.pcapr.com)
               - Obcommerce
