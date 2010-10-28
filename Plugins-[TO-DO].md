@@ -28,18 +28,22 @@ These applications are currently allocated for fingerprinting and plugin develop
               - Servlet-Engine  
               - evercookie - http://samy.pl/evercookie/
               - Proxy-Authenticate
+              - Anti-virus URL Filters
+                         - AVG
+                         - Kaspersky
+                         - TO_ADD
               - Hacker Safe Scans
                             - Identify and differentiate 3rd party hacker safe scan traces and logos
-                                          - Beyond Security
-                                          - IIScan
-                                          - Mcfee
-                                          - WebSafe Shield
-                                          - Hacker Safe
-                                          - BBB
-                                          - TRUSTe
-                                          - TRUST Guard     
-                                          - SafeTested
-                                          - [TOADD]
+                                     - Beyond Security
+                                      - IIScan
+                                      - Mcfee
+                                      - WebSafe Shield
+                                      - Hacker Safe
+                                      - BBB
+                                      - TRUSTe
+                                      - TRUST Guard     
+                                      - SafeTested
+                                      - TO_ADD
 
               
 ** bcoles **
