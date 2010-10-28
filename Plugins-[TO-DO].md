@@ -101,12 +101,14 @@ Mostly from seclists and exploit-db. go go go
 
                - [[4site|http://www.4site.com/]]
               - Allomani - E-Store
-              - zf-cms 
+              - AlstraSoft E-Friends
               - Allomani - Super Multimedia
               - AJ Article Persistent
               - AJ HYIP MERIDIAN
               - AJ HYIP PRIME
               - Bilder Upload Script
+              - [[BlogBird|http://www.blogbird.nl/]]
+              - [[BloofoxCMS|http://bloofox.com/]]
               - BS Auction
               - BS Auto Classifieds 
               - BS Classifieds Ads
@@ -117,8 +119,10 @@ Mostly from seclists and exploit-db. go go go
               - [[DBHcms|http://www.drbenhur.com/]]
               - [[DeluxeBB|http://www.deluxebb.com/]]
               - [[DM Filemanager|http://filemanager.dutchmonkey.com/]]
+              - [[DZCP|http://www.dzcp.de/]]
               - [[Ecomat CMS|http://www.ecomat.ch/]]
               - Edgephp Clickbank Affiliate Marketplace
+              - [[Energine|http://energine.org/]]
               - [[Entrans|http://entrans.sourceforge.net/]]
               - Expression CMS
               - Free PHP photo gallery script
@@ -128,6 +132,10 @@ Mostly from seclists and exploit-db. go go go
               - [[IXXO Cart for Joomla|http://www.php-shop-system.com/]]
               - Lara
               - [[Micro CMS|http://www.micro-cms.com/]]
+              - MyCart
+              - [[MyBB|http://www.mybb.com/]]
+              - [[Novaboard|http://www.novaboard.net/]]
+              - [[NinkoBB|http://ninkobb.com/]]
               - [[OrangeHRM|http://www.orangehrm.com/]]
               - [[Pecio CMS|http://www.pecio-cms.com/]]
               - [[PageDirector CMS|http://www.customerparadigm.com/index/17/pageDirector.php]]
@@ -137,6 +145,7 @@ Mostly from seclists and exploit-db. go go go
               - Pre SoftClones Marketing Management System
               - Pre Web Host System
               - Pre Multi-Vendor Shopping Malls
+              - [[phpLiterAdmin|http://code.google.com/p/phpliteradmin/]]
               - PTCPay
               - Pulse Pro
               - RapidLeech Scripts
@@ -153,6 +162,7 @@ Mostly from seclists and exploit-db. go go go
               - ZeeAdbox
               - ZeeMatri
               - ZeeNetworking
+              - zf-cms 
 
 
 **Favicon Hashes**
