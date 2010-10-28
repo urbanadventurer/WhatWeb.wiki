@@ -5,3 +5,4 @@ Use the following resources to write a new plugin.
 * [[http://webxadmin.free.fr/article/jsp-cms-list-1032.php]]
 * [[http://www.builtwith.com]]
 * [[http://poweredsites.org/]]
+* [[http://www.microsoft.com/web/gallery/]]
