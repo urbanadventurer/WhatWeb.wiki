@@ -60,110 +60,14 @@ Aung Khant: It would be great if WhatWeb supported scanning by categories in the
 * Program
 * Third Party Library
 
-Work in progress.
+or
 
-**HTML Elements**
-
-* (I)Frame
-* RSS-Feed
-* Meta-Refresh
-* Meta-Author
-* Meta-Generator
-* Redirect-Location
-* Title
-* Script
-* Shortcut-Icon
-* Mailto (technically anchor `<a>` element)
-
-**Program**
-
-* 1024-CMS
-* AdaptCMS
-* allinta-CMS
-* amiro-CMS
-* anecms
-* Auto-CMS
-* chillyCMS
-* CMScontrol
-* CMScout
-* cmsimple
-* CMSQLite
-* CMS-WebManager-Pro
-* cruxCMS
-* cushy-cms
-* custom-CMS
-* Diferior-CMS
-* DiY-CMS
-* dotcms
-* eazyCMS
-* Elxis-CMS
-* empireCMS
-* EZCMS
-* Fidion-CMS
-* frog-cms
-* HoloCMS
-* Hycus-CMS
-* iGaming-CMS
-* jamm-cms
-* LINK-CMS
-* Macs-CMS
-* mambo
-* modx-cms
-* movable_type
-* netious-cms
-* opencms
-* Orbis-CMS
-* phpwcms
-* PithCMS
-* pligg-cms
-* plone
-* Quick.Cms
-* rumba-CMS
-* runcms
-* saurus-cms
-* S-CMS
-* smodCMS
-* subdreamer-cms
-* subrion-cms
-* syndeoCMS
-* syntaxCMS
-* TCMS
-* Textpattern-CMS
-* tomatoCMS
-* typepad
-* Whizzy-CMS
-* xhp-cms
-* Zimplit-CMS
-* Wordpress
-
-**Vendor**
-
-* blogsmithmedia
-
-**Server**
-
-* generic-server
-
-**Development**
-
-* footer-hash
-* header-hash
-* tagpattern-hash
-* generic-x-powered-by
-
-**Third Party Libraries**
-
-* google-analytics
-* jquery
-* lightbox
-* prototype
-* quantcast
-* scriptaculous
-
-**Config/Log files**
-
-* Aruba-Mobility-Controller-Config-File
-* Warcraft-3-Frozen-Throne-Config-File
+* HTML Elements
+* Program
+* Vendor
+* Server
+* Development
+* Config/Log files
 
 
 ------------------------
