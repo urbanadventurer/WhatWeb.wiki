@@ -16,7 +16,11 @@ This isn't really a design issue so much.
 
 bcoles: I'm in favor of categorizing plugins rather than combining multiple applications into a single plugin. I'd rather see output `Google-Analytics[713526426]` than `Third-Party-Library[Google-Analytics[713526426]]`
 
+Exceptions:
+
 An exception would be fingerprinting generic wep apps: admin panels or web backdoors for example. Applications where you're only able to fingerprint generically using subtle clues, such as "/admin/", "/login/" or "?cmd=" in the URL. It doesn't necessarily mean that an admin panel or backdoor are present, but it's a good indication.
+
+It also acceptable to write plugins which return different models for hardware. It is not feasible to write a different plugin for every model.
 
 **HTML Elements**
 
@@ -41,7 +45,7 @@ One way around this is by putting these types of plugins in a "plugin developmen
 
 Alternatively you could suppress these plugins from the `--log-brief` mode but still write to the log file.
 
-For now most of these plugins are in the "disabled-plugins" directory.
+For now most of these plugins are in the "plugins-disabled" directory.
 
 ------------------------
 
@@ -186,42 +190,6 @@ For example, `<title>SMC[231] Console</title>` would currently return `Title[SMC
 ### Should :text=> matches be case insensitive?
 
 bcoles: Case insensitive matches are currently done with regex. Regex matches are slower than text matches, however making text matches case insensitive would require changing many of the text matches to regex. Text matches are case sensitive for this reason.
-
-------------------------
-
-###  Fingerprinting using HTTP headers
-
-Fingerprinting using HTTP headers would be much cleaner if they could be searched in a similar way to GHDB. For example:
-
-**HTTP Servers**
-
-```ruby
-server=@meta["server"] if @meta.keys.include?("server")
-server=@meta["Server"] if @meta.keys.include?("Server")
-                if server =~ /GoAhead-Webs/i
-                        m << {:name=>"server string",:string=>server}
-                end
-```
-
-becomes:
-
-```ruby
-{:name=>"server string", :header=>/^Server:[\s]*GoAhead-Webs/i },
-```
-
-**Cookies**
-
-```ruby
-m=[]
-m << {:name=>"PastVisitor Cookie" } if @meta["set-cookie"] =~ /PastVisitor=[0-9]+.*/
-```
-
-becomes:
-
-```ruby
-{:name=>"PastVisitor Cookie", :header=>/^set-cookie:[\s]*PastVisitor=[0-9]+.*/ },
-```
-
 
 ------------------------
 
