@@ -17,31 +17,11 @@ Aung Khant (yehgdotnet)
 
 [[Feel free to try these plugins and submit suggestions/fixes|http://github.com/yehgdotnet/whatweb-plugins]].
 
+
 Brendan Coles (bcoles)
 -------------
 
-**Updates**
-
-* open_graph_protocol
-* cpanel
-* linksys usb hdd
-* linksys network camera
-* IQEye Netcam
-
-**New**
-
-* robots.txt
-* Web-Publishing-Wizard
-* Web DAV
-* credentials
-* Microsoft office web server
-* IWSS
-* CSCSSM
-* oracle-iplanet
-* sun java system server
-* disabled-plugins/http-headers
-
-[[Feel free to try these plugins and submit suggestions/fixes|http://github.com/bcoles/whatweb-plugins]].
+* N/A
 
 
 Andrew Horton (urbanadventurer)
