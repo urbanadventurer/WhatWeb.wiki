@@ -107,8 +107,35 @@ More config files at the URLs listed below. Aruba and Nortel plugins have been w
 **Hardware - Routers**
 
 ```ruby
+
+
+# Unknown Router # Probably D-Link
+
+# About 62 ShodanHQ results for WWW-Authenticate: Basic realm="LOGIN Enter Password (default is private)"
+examples %w|
+82.35.80.76
+95.87.199.169
+81.104.44.67
+82.39.102.142
+95.87.212.11
+88.199.139.144
+95.87.196.252
+95.87.203.247
+83.89.21.117
+81.18.75.138
+|
+
+# Passive # HTTP Server Header and WWW-Authenticate Realm
+def passive
+    m=[]
+    m << { :name=>"HTTP Server Header and WWW-Authenticate Realm", :status=>401 } if @meta["server"] =~ /Boa\/[\d\.]+ \(with Intersil Extensions\)/ and @meta["www-authenticate"] =~ /Basic realm="LOGIN Enter Password \(default is private\)"/
+    m
+end
+
+
 # 2Wire
 { :model=>'2Wire 1000 Series', :status=>200, :url=>'/base/web/def/def/images/nav_sl_logo.gif', :certainty=>75 },
+
 
 # These device model fingerprints require md5 hashes as the file path is not unique:
 
@@ -129,12 +156,9 @@ More config files at the URLs listed below. Aruba and Nortel plugins have been w
 
 **Web Servers**
 
-Separate plugins for ease of maintainability and cleaner output.
+From `server:` HTTP header. Separate plugins for ease of maintainability and cleaner output.
 
-From `server:` HTTP header.
-
-              - More at [[ShodanHQ|http://www.shodanhq.com/?q=server%3A]] and [[http-stats.com|http://www.http-stats.com/]]
-              - mod_apreq (also handles mod_apreq2-20090110)
+See [[ShodanHQ|http://www.shodanhq.com/?q=server%3A]] and [[http-stats.com|http://www.http-stats.com/Web-Server-Software-Full]] for examples.
 
 
 **Third-Party Addons**
@@ -326,9 +350,6 @@ A plugin needs to be written for each one of these apps. In some cases a plugin 
 @meta["set-cookie"] =~ ssuid=Maxliw00vvM00001fbb6Oxn0wa; path= /; expires=Saturday, 06-Sep-2014 23:50:08 GMT
 @meta["set-cookie"] =~ vgnvisitor=Mawd0M00heY0000~fBiFkE0035; path= /; expires=Saturday, 06-Sep-2014 23:50:08 GMT
 
-# Microsoft IIS (www.microsoft.com)
-@meta["set-cookie"] =~ ASPSESSIONIDGQQGQYDC=KDGFBFGBLPNCMIIELPAINNJH; path=/
-
 # IBM Net.Commerce (www.ibm.com)
 @meta["set-cookie"] =~ SESSION_ID=203363,JdjXE+hB9ph06hBJ4NSD04uHsq/FktC/rNib7MJjNS3jk5fXEK9XBtkAx0zI7NkI; path=/;
 
@@ -347,9 +368,6 @@ A plugin needs to be written for each one of these apps. In some cases a plugin 
 # Jakarta Tomcat/JSERV (jakarta.apache.org/tomcat/)
 @meta["set-cookie"] =~ JSESSIONID=4ah34a8xo1;Path=/
 
-# Macromedia Jrun (www.macromedia.com)
-@meta["set-cookie"] =~ JSESSIONID=80302068121025709931685;path=/
-
 # Roxen Web Server (www.roxen.com)
 @meta["set-cookie"] =~ RoxenUserID=07761bc31df67ae8c4441a89bc7ceed5
 
@@ -359,17 +377,11 @@ A plugin needs to be written for each one of these apps. In some cases a plugin 
 # IBM Tivoli Policy Director WebSeal (www.ibm.com)
 @meta["set-cookie"] =~ PD-S-SESSION-ID=2_L7kl8vzZ9b8LMEwpm0PgqqQRIh2ZZakRamBlgvMXqIIAABDZ; Path=/; Secure
 
-# IBM WebSphere
-@meta["set-cookie"] =~ sesessionid=ZJ0DMWIAAA51VQFI50BD0VA;Path=/
-
 # Sun Java System Application Server (Netscape/iPlanet Applicaton Server)
 @meta["set-cookie"] =~ gx_session_id_=f42d0282513ff402; path=/
 
 # OpenMarket/FatWire Content Server (www.fatwire.com)
 @meta["set-cookie"] =~ SS_X_CSINTERSESSIONID=0001P73k2FUEYEU4Ks5TtKxcs2K:vv0b9pej; path=/
 @meta["set-cookie"] =~ CSINTERSESSIONID=0001xquPwAx2NFUFvi7yw-43f35:vv7sdeqs;Path=/
-
-# Siebel CRM
-@meta["set-cookie"] =~ _sn=u3YBSdYfaf0oa5H1hz7Tc0ccApc0T1Iz60QWgeSiMEA_; Version=1; Path=/
 
 ```
