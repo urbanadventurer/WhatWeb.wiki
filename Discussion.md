@@ -1,4 +1,4 @@
-Suggestions and discussion go here.
+Suggestions, feature requests and discussion go here.
 
 ------------------------
 
@@ -12,9 +12,7 @@ We've been tearing webpages apart and fingerprinting them piece by piece. We've 
 
 We're at a fork in the road on this one. On one side, we can fingerprint each application individually and write a plugin for each one. On the other we can incorporate many different applications of the same type into one plugin, for example all third party javascript libraries.
 
-This isn't really a design issue so much.
-
-bcoles: I'm in favor of categorizing plugins rather than combining multiple applications into a single plugin. I'd rather see output `Google-Analytics[713526426]` than `Third-Party-Library[Google-Analytics[713526426]]`
+bcoles: This isn't really a design issue so much. I'm in favor of categorizing plugins rather than combining multiple applications into a single plugin. I'd rather see output `Google-Analytics[713526426]` than `Third-Party-Library[Google-Analytics[713526426]]`
 
 Exceptions:
 
@@ -82,6 +80,15 @@ Users can just grep for 200 or -v 404
 **Follow frames**
 
 Many websites still use frames on intro pages. A --follow-frames option would allow WhatWeb to grab these URLs instead of being stuck trying to fingerprint a HTML frameset.
+
+------------------------
+### HTTP Auth
+
+bcoles: Using HTTP authorization for WWW-Authenticate would be nice for fingerprinting devices with default credentials. For example:
+
+* About 12,383 SHodanHQ results for `WWW-Authenticate: Basic realm="Default: admin/1234"`
+
+`admin:1234@target.com` usage would be ideal. Alternatively `--http-user` and `--http-pass` could be used.
 
 ------------------------
 
