@@ -25,30 +25,57 @@ These applications are currently allocated for fingerprinting and plugin develop
               - vTigerCRM
               - Microsoft Servers (Outlook Web Access,Commerce Server)
               - LASAWEB
-              - Servlet-Engine  
               - evercookie - http://samy.pl/evercookie/
               - Proxy-Authenticate
               - Anti-virus URL Filters
                          - AVG
                          - Kaspersky
                          - TO_ADD
+              - Servlet-Engine
+```ruby
+                  # Passive # HTTP Header
+                  def passive
+                      m=[]
+
+                      # X-Powered-By # ServletExec
+                      m << { :version=>@meta["x-powered-by"].scan(/ServletExec\/([\d\.]+)/) } if @meta["x-powered-by"] =~ /ServletExec\/([\d\.]+)/
+                      # X-Powered-By # Servlet
+                      m << { :string=>"Servlet/"+@meta["x-powered-by"].scan(/Servlet\/([\d\.]+)/) } if @meta["x-powered-by"] =~ /Servlet\/([\d\.]+)/
+                      # X-Powered-By # JSP
+                      m << { :string=>"JSP/"+@meta["x-powered-by"].scan(/JSP\/([\d\.]+)/) } if @meta["x-powered-by"] =~ /JSP\/([\d\.]+)/
+
+                      m
+
+                  end
+```
               - Hacker Safe Scans
                             - Identify and differentiate 3rd party hacker safe scan traces and logos
-                                     - Beyond Security
+                                      # 6 results for "this website is hacker safe"
+                                      - Beyond Security
                                       - IIScan
                                       - Mcfee
                                       - WebSafe Shield
-                                      - Hacker Safe
                                       - BBB
                                       - TRUSTe
                                       - TRUST Guard     
                                       - SafeTested
+                                      - Hacker Safe  [[Example URL|http://www.nonijuice.us/cart/tahitian-noni-original.htm]]
+```ruby
+                                                { :url=>"/images/hackersafe.gif", :md5=>"e9bb07c576dc473f2f120d600b410562" },
+                                                { :url=>"/hackersafe.gif", :md5=>"e9bb07c576dc473f2f120d600b410562" },
+                                                { :url=>"/images/hacker_safe.gif", :md5=>"ac092240ec08923021b21189991e3741" },
+                                                { :url=>"/hacker_safe.gif", :md5=>"ac092240ec08923021b21189991e3741" },
+```
+                                      - Comodo  [[Example URL|http://www.nonijuice.us/cart/tahitian-noni-original.htm]]
+```ruby
+                                                { :url=>"/images/secure_site.gif", :md5=>"ca98e22a0d22e7ee4bd0263db703cd38" },
+                                                { :url=>"/secure_site.gif", :md5=>"ca98e22a0d22e7ee4bd0263db703cd38" },
+```
                                       - TO_ADD
 
-              
 ** bcoles **
 
-* Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search metasploit for the CVE and parse the URL for exploitation.
+* Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search Metasploit for the CVE and parse the URL for exploitation.
 
 
 ____________________________________________________
@@ -58,7 +85,7 @@ ____________________________________________________
 
 No one is currently assigned to write plugins for these apps. Developers new to WhatWeb can start from this list.
 
-**Hardware [ Config Files ]**
+**Hardware - Routers [ Config Files ]**
 
 Config files for hardware (switches/routers) config files.
 
@@ -77,7 +104,7 @@ More config files at the URLs listed below. Aruba and Nortel plugins have been w
               - [[http://www.opus1.com/nac/lv08configs/|http://www.opus1.com/nac/lv08configs/]]
               - [[http://www.opus1.com/nac/ny06configs/|http://www.opus1.com/nac/ny06configs/]]
 
-**Hardware [ Routers ]**
+**Hardware - Routers**
 
 ```ruby
 # ZyXEL
@@ -118,7 +145,10 @@ From `server:` HTTP header.
 
 Separate plugins for ease of maintainability and cleaner output.
 
-There have been vulnerabilities in third party addons - [[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]] , [[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]]
+There have been vulnerabilities in third party addons:
+
+* [[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]]
+* [[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]]
 
               - Analytics ( Yahoo ..)
               - CaptCha (Recaptcha, ..etc)
@@ -177,7 +207,7 @@ Mostly from seclists and exploit-db. go go go
               - Pre Multi-Vendor Shopping Malls
               - [[phpLiterAdmin|http://code.google.com/p/phpliteradmin/]]
               - PTCPay
-              - Pulse Pro
+              - [[Pulse CMS|http://pulsecms.com/demo/]]
               - RapidLeech Scripts
               - [[Ronny CMS|http://www.ronny-cms.ru/]]
               - Simple Document Management System
@@ -192,7 +222,8 @@ Mostly from seclists and exploit-db. go go go
               - ZeeAdbox
               - ZeeMatri
               - ZeeNetworking
-              - zf-cms 
+              - zf-cms
+              - [[Truition|http://www.truition.com]] # 24 results for "powered by Truition" inurl:ExecMacro
 
 
 **Favicon Hashes**
