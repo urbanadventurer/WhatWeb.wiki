@@ -18,22 +18,22 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** Aung Khant **
 
-              - Symfony
-              - Swiftlet
+              - [[Symfony|http://www.symfony-project.org/]]
+              - [[Swiftlet|http://swiftlet.org/]]
               - [[Helma|http://helma.org/]] (eg, www.pcapr.com)
-              - Obcommerce
-              - vTigerCRM
+              - [[Obcommerce|http://www.obcommerce.org/]]
+              - [[vTigerCRM|http://www.vtigercrm.com/]]
               - Microsoft Servers (Outlook Web Access,Commerce Server)
               - LASAWEB
-              - evercookie - http://samy.pl/evercookie/
+              - [[evercookie|http://samy.pl/evercookie/]]
               - Proxy-Authenticate
               - Anti-virus URL Filters
                          - AVG
                          - Kaspersky
                          - TO_ADD
-              - Servlet-Engine
+
 ```ruby
-                  # Passive # HTTP Header
+              # Servlet-Engine
                   def passive
                       m=[]
 
@@ -48,6 +48,7 @@ These applications are currently allocated for fingerprinting and plugin develop
 
                   end
 ```
+
               - Hacker Safe Scans
                             - Identify and differentiate 3rd party hacker safe scan traces and logos
                                       # 6 results for "this website is hacker safe"
@@ -59,19 +60,18 @@ These applications are currently allocated for fingerprinting and plugin develop
                                       - TRUSTe
                                       - TRUST Guard     
                                       - SafeTested
-                                      - Hacker Safe  [[Example URL|http://www.nonijuice.us/cart/tahitian-noni-original.htm]]
+                                      - TO_ADD
 ```ruby
+                                      # Hacker Safe  [[Example URL|http://www.nonijuice.us/cart/tahitian-noni-original.htm]]
                                                 { :url=>"/images/hackersafe.gif", :md5=>"e9bb07c576dc473f2f120d600b410562" },
                                                 { :url=>"/hackersafe.gif", :md5=>"e9bb07c576dc473f2f120d600b410562" },
                                                 { :url=>"/images/hacker_safe.gif", :md5=>"ac092240ec08923021b21189991e3741" },
                                                 { :url=>"/hacker_safe.gif", :md5=>"ac092240ec08923021b21189991e3741" },
-```
-                                      - Comodo  [[Example URL|http://www.nonijuice.us/cart/tahitian-noni-original.htm]]
-```ruby
+
+                                      # Comodo  [[Example URL|http://www.nonijuice.us/cart/tahitian-noni-original.htm]]
                                                 { :url=>"/images/secure_site.gif", :md5=>"ca98e22a0d22e7ee4bd0263db703cd38" },
                                                 { :url=>"/secure_site.gif", :md5=>"ca98e22a0d22e7ee4bd0263db703cd38" },
 ```
-                                      - TO_ADD
 
 ** bcoles **
 
@@ -307,5 +307,73 @@ A plugin needs to be written for each one of these apps. In some cases a plugin 
 
 # i3micro VRG
 { :url=>"/favicon.ico", :md5=>"e4a509e78afca846cd0e6c0672797de5" },
+
+```
+
+
+**Cookies**
+
+These hashes are from http://seclists.org/pen-test/2006/Jan/att-210/cookie_fingerprinting.txt
+
+A plugin needs to be written for each one of these apps. In some cases a plugin already exists and just needs to be updated with the md5 hash.
+
+
+```ruby
+
+# BEA WebLogic (www.bea.com)
+@meta["set-cookie"] =~ WebLogicSession=PLLHV8No5ImB2wUo2mupD49Bdo2HxEXq7OjhAAEl1EP6tMr1KbtI|-2011799079004677001/-1062729195/6/7001/7001/7002/7002/7001/-1|-3433517045111774782/-1062729194/6/7001/7001/7002/7002/7001/-1; path=/
+
+# Sane NetTracker (www.sane.com)
+@meta["set-cookie"] =~ SaneID=213.63.123.42-1018349510644; path=/; expires=Tue, 09-Apr-07 06:51:50 GMT; domain=.sane.com
+
+# Vignette (www.vignette.com)
+@meta["set-cookie"] =~ ssuid=Maxliw00vvM00001fbb6Oxn0wa; path= /; expires=Saturday, 06-Sep-2014 23:50:08 GMT
+@meta["set-cookie"] =~ vgnvisitor=Mawd0M00heY0000~fBiFkE0035; path= /; expires=Saturday, 06-Sep-2014 23:50:08 GMT
+
+# Microsoft IIS (www.microsoft.com)
+@meta["set-cookie"] =~ ASPSESSIONIDGQQGQYDC=KDGFBFGBLPNCMIIELPAINNJH; path=/
+
+# IBM Net.Commerce (www.ibm.com)
+@meta["set-cookie"] =~ SESSION_ID=203363,JdjXE+hB9ph06hBJ4NSD04uHsq/FktC/rNib7MJjNS3jk5fXEK9XBtkAx0zI7NkI; path=/;
+
+# Netscape Enterprise Server (www.sun.com)
+@meta["set-cookie"] =~ NSES40Session=2%253A3e57d375%253Adc59172283a7e72c;path=/;expires=Sat, 22-Feb-2003 20:15:57 GMT
+
+# iPlanet (www.sun.com)
+@meta["set-cookie"] =~ iPlanetUserId=213.23.123.42:29511018555049; EXPIRES=Friday, 31-Dec-2010 23:59:59 GMT; DOMAIN=.iplanet.com; PATH=/
+
+# RealMedia OpenAdStream
+@meta["set-cookie"] =~ RMID=d442af2b3d1ccf30; expires=Fri, 31-Dec-2010 23:59:59 GMT; path=/; domain=.xxxx.net
+
+# Caucho Resin
+@meta["set-cookie"] =~ JSESSIONID=afbx7QRlFZje; path=/
+
+# Jakarta Tomcat/JSERV (jakarta.apache.org/tomcat/)
+@meta["set-cookie"] =~ JSESSIONID=4ah34a8xo1;Path=/
+
+# Macromedia Jrun (www.macromedia.com)
+@meta["set-cookie"] =~ JSESSIONID=80302068121025709931685;path=/
+
+# Roxen Web Server (www.roxen.com)
+@meta["set-cookie"] =~ RoxenUserID=07761bc31df67ae8c4441a89bc7ceed5
+
+# ApacheJServ (java.apache.org/jserv)
+@meta["set-cookie"] =~ JServSessionIdroot=vvni7vxu8n; path=/
+
+# IBM Tivoli Policy Director WebSeal (www.ibm.com)
+@meta["set-cookie"] =~ PD-S-SESSION-ID=2_L7kl8vzZ9b8LMEwpm0PgqqQRIh2ZZakRamBlgvMXqIIAABDZ; Path=/; Secure
+
+# IBM WebSphere
+@meta["set-cookie"] =~ sesessionid=ZJ0DMWIAAA51VQFI50BD0VA;Path=/
+
+# Sun Java System Application Server (Netscape/iPlanet Applicaton Server)
+@meta["set-cookie"] =~ gx_session_id_=f42d0282513ff402; path=/
+
+# OpenMarket/FatWire Content Server (www.fatwire.com)
+@meta["set-cookie"] =~ SS_X_CSINTERSESSIONID=0001P73k2FUEYEU4Ks5TtKxcs2K:vv0b9pej; path=/
+@meta["set-cookie"] =~ CSINTERSESSIONID=0001xquPwAx2NFUFvi7yw-43f35:vv7sdeqs;Path=/
+
+# Siebel CRM
+@meta["set-cookie"] =~ _sn=u3YBSdYfaf0oa5H1hz7Tc0ccApc0T1Iz60QWgeSiMEA_; Version=1; Path=/
 
 ```
