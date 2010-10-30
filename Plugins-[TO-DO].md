@@ -58,23 +58,51 @@ ____________________________________________________
 
 No one is currently assigned to write plugins for these apps. Developers new to WhatWeb can start from this list.
 
-**Hardware Config Files**
+**Hardware [ Config Files ]**
 
-Config files for hardware (switches/routers) config files. Aruba and Nortel plugins have been written already.
+Config files for hardware (switches/routers) config files.
+
+The Danish Interpretation Systems (DIS) CU 6005 Central Unit is a powerful microprocessor based control unit designed for the DIS DCS 6000 system. Only one DIS CU 6005 is needed for control of all types of conference units. 
+
+              # 3 results for "dis cu" ext:cfg password @ 2010-09-04
+              - 67.217.38.2/attachments/svc/documents/1257915636218.Hub.cfg
+              - 67.217.38.2/attachments/svc/documents/1257915666218.spoke1.cfg
+              - 67.217.38.2/attachments/svc/documents/1257915687093.spoke2.cfg
+              - 67.217.38.2/attachments/svc/documents/1257915718296.spoke2.cfg
+
+More config files at the URLs listed below. Aruba and Nortel plugins have been written already.
 
               - [[http://www.opus1.com/nac/lv06configs/|http://www.opus1.com/nac/lv06configs/]]
               - [[http://www.opus1.com/nac/lv07configs/|http://www.opus1.com/nac/lv07configs/]]
               - [[http://www.opus1.com/nac/lv08configs/|http://www.opus1.com/nac/lv08configs/]]
               - [[http://www.opus1.com/nac/ny06configs/|http://www.opus1.com/nac/ny06configs/]]
 
-The Danish Interpretation Systems (DIS) CU 6005 Central Unit is a powerful microprocessor based control unit designed for the DIS DCS 6000 system. Only one DIS CU 6005 is needed for control of all types of conference units. 
+**Hardware [ Routers ]**
 
-              - # 3 results for "dis cu" ext:cfg password @ 2010-09-04
-              - 67.217.38.2/attachments/svc/documents/1257915636218.Hub.cfg
-              - 67.217.38.2/attachments/svc/documents/1257915666218.spoke1.cfg
-              - 67.217.38.2/attachments/svc/documents/1257915687093.spoke2.cfg
-              - 67.217.38.2/attachments/svc/documents/1257915718296.spoke2.cfg
+```ruby
+# ZyXEL
+{ :model=>'Prestige 660H61', :status=>200, :url=>'/dslroutery/imgshop/full/NETZ1431.jpg' },
+{ :model=>'Zywall', :status=>200, :url=>'/images/Logo.gif' },
 
+# 2Wire
+{ :model=>'2Wire 1000 Series', :status=>200, :url=>'/base/web/def/def/images/nav_sl_logo.gif', :certainty=>75 },
+
+# These device model fingerprints require md5 hashes as the file path is not unique:
+
+{ :model=>'Sitecom WL114', :status=>200, :url=>'/slogo.gif', :certainty=>75 },
+
+{ :model=>'SurfinBird 313', :status=>200, :url=>'/images/help_p.gif', :certainty=>75 },
+
+{ :model=>'SMC 7004ABR', :status=>200, :url=>'/images/logo.gif', :certainty=>75 },
+
+{ :model=>'DI524', :status=>200, :url=>'/m524.gif', :certainty=>75 },
+
+{ :model=>'Thomson Cable Modem A801', :status=>200, :url=>'/images/thomson.gif', :certainty=>75 },
+
+{ :model=>'Vigor 2600V', :status=>200, :url=>'/images/logo1.jpg', :certainty=>75 },
+
+{ :model=>'Cisco 2600', :status=>200, :url=>'/images/logo.png', :certainty=>75 }
+```
 
 **Web Servers**
 
