@@ -107,10 +107,6 @@ More config files at the URLs listed below. Aruba and Nortel plugins have been w
 **Hardware - Routers**
 
 ```ruby
-# ZyXEL
-{ :model=>'Prestige 660H61', :status=>200, :url=>'/dslroutery/imgshop/full/NETZ1431.jpg' },
-{ :model=>'Zywall', :status=>200, :url=>'/images/Logo.gif' },
-
 # 2Wire
 { :model=>'2Wire 1000 Series', :status=>200, :url=>'/base/web/def/def/images/nav_sl_logo.gif', :certainty=>75 },
 
