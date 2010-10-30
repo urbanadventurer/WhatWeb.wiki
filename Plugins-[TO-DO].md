@@ -128,7 +128,7 @@ examples %w|
 # Passive # HTTP Server Header and WWW-Authenticate Realm
 def passive
     m=[]
-    m << { :name=>"HTTP Server Header and WWW-Authenticate Realm", :status=>401 } if @meta["server"] =~ /Boa\/[\d\.]+ \(with Intersil Extensions\)/ and @meta["www-authenticate"] =~ /Basic realm="LOGIN Enter Password \(default is private\)"/
+    m << { :name=>"HTTP Server Header and WWW-Authenticate Realm", :status=>401 } if @meta["server"] =~ /Boa\/[\d\.]+ (with Intersil Extensions)/ and @meta["www-authenticate"] =~ /Basic realm="LOGIN Enter Password (default is private)"/
     m
 end
 
