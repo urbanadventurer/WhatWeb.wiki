@@ -12,6 +12,10 @@ The following is a non-biased comparison about WhatWeb vs other tools concerning
 
 * [[multi-threaded scanner for webdav-enabled servers|http://www.pentestit.com/2009/05/20/source-code-perl-multithreaded-scanner-webdavenabled-servers/]]    [WhatWeb Coverage: 100%]
 
+* [[Metoscan|http://www.securiteam.com/tools/5CP0O20IAK.html]]
+
+   WhatWeb enumerates the allowed HTTP methods by passively checking for the `Allow:` HTTP header, where as [[Metoscan|http://www.securiteam.com/tools/5CP0O20IAK.html]] works by testing a URL and checking the responses for the different probes.
+
 * [[inspathx|http://code.google.com/p/inspathx/]]   
    WhatWeb searches for error patterns in a page or pages (in recursive mode) that link from the target url whereby inpathx uses the knowledge of particular web application to look for error patterns in every of its source pages - [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]] .  You can fill this gap by writing bash script that reads each file name from source directories, converts it to URL, feeds each URL to WhatWeb and asks it to search for possible error flaws.
 
