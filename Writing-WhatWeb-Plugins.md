@@ -112,6 +112,13 @@ If the software uses unique cookies (such as `Set-Cookie: PastVisitor=1; expires
 
 If the software uses unique HTTP headers (such as `Server:BarracudaHTTP`) then you can search for more instances of the software on [[ShodanHQ|http://www.shodanhq.com/]].
 
+```ruby
+# A typical match would look like:
+m << {:name=>"X-Caching-Rule-Id: plone-content-types" } if @meta["x-caching-rule-id"] =~ /plone-content-types/i
+```
+
+Note the value in @meta is always lowercase.
+
 **URL Pattern**
 
 If the software uses a unique URL pattern (such as `inurl:web.config ext:config "ConnectionString"`) then you can search for more instances of the software on [[Google|http://www.google.com/]] using `inurl:`
@@ -119,6 +126,14 @@ If the software uses a unique URL pattern (such as `inurl:web.config ext:config 
 **Unique Phrases**
 
 If the software uses a unique phrase (such as `intitle:"Powered by ABC Software"`) then you can search for more instances of the software on [[Google|http://www.google.com/]] using `intext:` or `intitle:`
+
+```ruby
+# A typical meta generator match looks like :
+{ :regexp=>/<meta name="generator" content="[^>]*http:\/\/plone.org" \/>/ }
+
+# A typical HTML div id match with a certainty of 75 looks like :
+{ :certainty=>75, :text=>'<div id="visual-portal-wrapper">' }
+```
 
 **HTML Tag Pattern**
 
@@ -131,6 +146,8 @@ Although it's not foolproof, we can use this approach as a final pattern. You ca
 If you port a GHDB match, use :ghdb. GHDB matches support the intitle, inurl, and filetype Google codes. For example:
 
 ```ruby
+	# A typical GHDB match looks like :
+
 	# http://johnny.ihackstuff.com/ghdb?function=detail&id=1840
 	{ :ghdb=>'"Powered by Vsns Lemon" intitle:"Vsns Lemon"' }
 ```
