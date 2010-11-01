@@ -108,98 +108,11 @@ More config files at the URLs listed below. Aruba and Nortel plugins have been w
 
 ```ruby
 
-# Unknown Router # 
-
-# 3020 ShodanHQ results for set-cookie: niagara_audit=guest; path=/
-examples %w|
-12.50.82.185
-65.103.138.230
-70.148.255.88
-74.204.63.227
-134.29.214.66
-173.14.85.126
-201.151.198.125
-208.90.101.48
-216.1.6.199
-|
-
-matches [
-
-# Login page # Default Title
-{ :url=>"/login", :text=>" <title>Login</title>", :certainty=>75 }
-
-# Login page # Default favicon
-{ :md5=>"d8d705cef8dbf67357ee908f42fd1baa", :url="/favicon.ico" },
-
-# Login page # Default image
-{ :md5=>"129f914b2570b50374ebeb8f1306617d", :url="/login/keys.png" },
-
-]
-
-# Passive #
-def passive
-    m=[]
-    # Check HTTP Server Header
-    if @meta["server"] =~ /Niagara Web Server\/([\d\.]+)/
-        m << { :name=>"niagara_audit=guest Cookie" } if @meta["set-cookie"] =~ /niagara_audit=guest; path=\//
-    end
-    m
-end
-
-
-# Unknown Router # Probably D-Link
-
-# About 62 ShodanHQ results for WWW-Authenticate: Basic realm="LOGIN Enter Password (default is private)"
-examples %w|
-82.35.80.76
-95.87.199.169
-81.104.44.67
-82.39.102.142
-95.87.212.11
-88.199.139.144
-95.87.196.252
-95.87.203.247
-83.89.21.117
-81.18.75.138
-|
-
-# Passive #
-def passive
-    m=[]
-    # HTTP Server Header and WWW-Authenticate Realm
-    m << { :name=>"HTTP Server Header and WWW-Authenticate Realm", :status=>401 } if @meta["server"] =~ /Boa\/[\d\.]+ (with Intersil Extensions)/ and @meta["www-authenticate"] =~ /Basic realm="LOGIN Enter Password (default is private)"/
-    m
-end
-
-
-
-# Arris Touchstone Device
-{ :url=>"/favicon.ico", :md5=>"a8fe5b8ae2c445a33ac41b33ccc9a120" },
-
-# ST 605
-{ :url=>"/favicon.ico", :md5=>"d16a0da12074dae41980a6918d33f031" },
-
-# SpeedTouch
-{ :url=>"/favicon.ico", :md5=>"befcded36aec1e59ea624582fcb3225c" },
-
-# i3micro VRG
-{ :url=>"/favicon.ico", :md5=>"e4a509e78afca846cd0e6c0672797de5" },
-
-# 2Wire
-{ :model=>'2Wire 1000 Series', :status=>200, :url=>'/base/web/def/def/images/nav_sl_logo.gif', :certainty=>75 },
-
-
 # These device model fingerprints require md5 hashes as the file path is not unique:
 
 { :model=>'Sitecom WL114', :status=>200, :url=>'/slogo.gif', :certainty=>75 },
 
-{ :model=>'SurfinBird 313', :status=>200, :url=>'/images/help_p.gif', :certainty=>75 },
-
 { :model=>'SMC 7004ABR', :status=>200, :url=>'/images/logo.gif', :certainty=>75 },
-
-{ :model=>'DI524', :status=>200, :url=>'/m524.gif', :certainty=>75 },
-
-{ :model=>'Thomson Cable Modem A801', :status=>200, :url=>'/images/thomson.gif', :certainty=>75 },
 
 { :model=>'Vigor 2600V', :status=>200, :url=>'/images/logo1.jpg', :certainty=>75 },
 
@@ -232,6 +145,7 @@ There have been vulnerabilities in third party addons:
 Mostly from seclists and exploit-db. go go go
 
               - [[4site|http://www.4site.com/]]
+              - ACC IMoveis|http://baixar7.com/download/acc-imoveis-script-php.rar/3d1e7bf4b9]]      `inurl:imoveis.php?id=`
               - Allomani - E-Store
               - AlstraSoft E-Friends
               - Allomani - Super Multimedia
@@ -264,8 +178,10 @@ Mostly from seclists and exploit-db. go go go
               - [[IXXO Cart for Joomla|http://www.php-shop-system.com/]]
               - Lara
               - [[Micro CMS|http://www.micro-cms.com/]]
+              - [[MetInfo|http://www.metinfo.cn/]]
               - MyCart
               - [[MyBB|http://www.mybb.com/]]
+              - mygamingladder
               - [[Novaboard|http://www.novaboard.net/]]
               - [[NinkoBB|http://ninkobb.com/]]
               - [[OrangeHRM|http://www.orangehrm.com/]]
@@ -279,11 +195,16 @@ Mostly from seclists and exploit-db. go go go
               - Pre Multi-Vendor Shopping Malls
               - [[phpLiterAdmin|http://code.google.com/p/phpliteradmin/]]
               - PTCPay
+              - PHPKit
               - [[Pulse CMS|http://pulsecms.com/demo/]]
+              - [[Pub-Me CMS|http://www.pub-me.com/]]
               - RapidLeech Scripts
               - [[Ronny CMS|http://www.ronny-cms.ru/]]
+              - [[RoSPORA|http://code.google.com/p/rospora/]]
+              - [[Simpli Easy (AFC Simple) Newsletter||http://scubadivingcalculators.com/simpli-easy-newsletter.php]]
               - Simple Document Management System
               - [[Simple Forum PHP|http://www.simpleforumphp.com/]] [[demo|http://www.simpleforumphp.com/demo_forum.php]]
+              - [[TFTgallery|http://prdownloads.sourceforge.net/tftgallery/]]
               - [[Site2Nite|http://www.site2nite.com/]]
               - [[SugarCRM|http://www.sugarcrm.com/]]
               - [[Tycoon CMS|http://sourceforge.net/projects/tycooncms/]]
