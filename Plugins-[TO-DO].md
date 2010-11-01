@@ -108,6 +108,44 @@ More config files at the URLs listed below. Aruba and Nortel plugins have been w
 
 ```ruby
 
+# Unknown Router # 
+
+# 3020 ShodanHQ results for set-cookie: niagara_audit=guest; path=/
+examples %w|
+12.50.82.185
+65.103.138.230
+70.148.255.88
+74.204.63.227
+134.29.214.66
+173.14.85.126
+201.151.198.125
+208.90.101.48
+216.1.6.199
+|
+
+matches [
+
+# Login page # Default Title
+{ :url=>"/login", :text=>" <title>Login</title>", :certainty=>75 }
+
+# Login page # Default favicon
+{ :md5=>"d8d705cef8dbf67357ee908f42fd1baa", :url="/favicon.ico" },
+
+# Login page # Default image
+{ :md5=>"129f914b2570b50374ebeb8f1306617d", :url="/login/keys.png" },
+
+]
+
+# Passive #
+def passive
+    m=[]
+    # Check HTTP Server Header
+    if @meta["server"] =~ /Niagara Web Server\/([\d\.]+)/
+        m << { :name=>"niagara_audit=guest Cookie" } if @meta["set-cookie"] =~ /niagara_audit=guest; path=\//
+    end
+    m
+end
+
 
 # Unknown Router # Probably D-Link
 
@@ -125,13 +163,27 @@ examples %w|
 81.18.75.138
 |
 
-# Passive # HTTP Server Header and WWW-Authenticate Realm
+# Passive #
 def passive
     m=[]
+    # HTTP Server Header and WWW-Authenticate Realm
     m << { :name=>"HTTP Server Header and WWW-Authenticate Realm", :status=>401 } if @meta["server"] =~ /Boa\/[\d\.]+ (with Intersil Extensions)/ and @meta["www-authenticate"] =~ /Basic realm="LOGIN Enter Password (default is private)"/
     m
 end
 
+
+
+# Arris Touchstone Device
+{ :url=>"/favicon.ico", :md5=>"a8fe5b8ae2c445a33ac41b33ccc9a120" },
+
+# ST 605
+{ :url=>"/favicon.ico", :md5=>"d16a0da12074dae41980a6918d33f031" },
+
+# SpeedTouch
+{ :url=>"/favicon.ico", :md5=>"befcded36aec1e59ea624582fcb3225c" },
+
+# i3micro VRG
+{ :url=>"/favicon.ico", :md5=>"e4a509e78afca846cd0e6c0672797de5" },
 
 # 2Wire
 { :model=>'2Wire 1000 Series', :status=>200, :url=>'/base/web/def/def/images/nav_sl_logo.gif', :certainty=>75 },
@@ -256,9 +308,6 @@ A plugin needs to be written for each one of these apps. In some cases a plugin 
 # penguin
 { :url=>"/favicon.ico", :md5=>"6399cc480d494bf1fcd7d16c42b1c11b"  },
 
-# Google web server
-{ :url=>"/favicon.ico", :md5=>"09b565a51e14b721a323f0ba44b2982a" },
-
 # SocialText
 { :url=>"/favicon.ico", :md5=>"506190fc55ceaa132f1bc305ed8472ca"},
 
@@ -289,9 +338,6 @@ A plugin needs to be written for each one of these apps. In some cases a plugin 
 # Zero byte favicon
 { :url=>"/favicon.ico", :md5=>"d41d8cd98f00b204e9800998ecf8427e" },
 
-# Yahoo!
-{ :url=>"/favicon.ico", :md5=>"6f767458b952d4755a795af0e4e0aa17" },
-
 # DotNetNuke (http://www.dotnetnuke.com)
 { :url=>"/favicon.ico", :md5=>"5b0e3b33aa166c88cee57f83de1d4e55" },
 
@@ -316,24 +362,12 @@ A plugin needs to be written for each one of these apps. In some cases a plugin 
 # Powered by Reynolds Web Solutions (Car sales CMS)
 { :url=>"/favicon.ico", :md5=>"edaaef7bbd3072a3a0c3fb3b29900bcb" },
 
-# Arris Touchstone Device
-{ :url=>"/favicon.ico", :md5=>"a8fe5b8ae2c445a33ac41b33ccc9a120" },
-
-# ST 605
-{ :url=>"/favicon.ico", :md5=>"d16a0da12074dae41980a6918d33f031" },
-
-# SpeedTouch
-{ :url=>"/favicon.ico", :md5=>"befcded36aec1e59ea624582fcb3225c" },
-
-# i3micro VRG
-{ :url=>"/favicon.ico", :md5=>"e4a509e78afca846cd0e6c0672797de5" },
-
 ```
 
 
 **Cookies**
 
-These hashes are from http://seclists.org/pen-test/2006/Jan/att-210/cookie_fingerprinting.txt
+These hashes are from [[http://seclists.org/pen-test/2006/Jan/att-210/cookie_fingerprinting.txt|http://seclists.org/pen-test/2006/Jan/att-210/cookie_fingerprinting.txt]]
 
 A plugin needs to be written for each one of these apps. In some cases a plugin already exists and just needs to be updated with the md5 hash.
 
@@ -341,47 +375,47 @@ A plugin needs to be written for each one of these apps. In some cases a plugin 
 ```ruby
 
 # BEA WebLogic (www.bea.com)
-@meta["set-cookie"] =~ WebLogicSession=PLLHV8No5ImB2wUo2mupD49Bdo2HxEXq7OjhAAEl1EP6tMr1KbtI|-2011799079004677001/-1062729195/6/7001/7001/7002/7002/7001/-1|-3433517045111774782/-1062729194/6/7001/7001/7002/7002/7001/-1; path=/
+if @meta["set-cookie"] =~ WebLogicSession=PLLHV8No5ImB2wUo2mupD49Bdo2HxEXq7OjhAAEl1EP6tMr1KbtI|-2011799079004677001/-1062729195/6/7001/7001/7002/7002/7001/-1|-3433517045111774782/-1062729194/6/7001/7001/7002/7002/7001/-1; path=/
 
 # Sane NetTracker (www.sane.com)
-@meta["set-cookie"] =~ SaneID=213.63.123.42-1018349510644; path=/; expires=Tue, 09-Apr-07 06:51:50 GMT; domain=.sane.com
+if @meta["set-cookie"] =~ SaneID=213.63.123.42-1018349510644; path=/; expires=Tue, 09-Apr-07 06:51:50 GMT; domain=.sane.com
 
 # Vignette (www.vignette.com)
-@meta["set-cookie"] =~ ssuid=Maxliw00vvM00001fbb6Oxn0wa; path= /; expires=Saturday, 06-Sep-2014 23:50:08 GMT
-@meta["set-cookie"] =~ vgnvisitor=Mawd0M00heY0000~fBiFkE0035; path= /; expires=Saturday, 06-Sep-2014 23:50:08 GMT
+if @meta["set-cookie"] =~ ssuid=Maxliw00vvM00001fbb6Oxn0wa; path= /; expires=Saturday, 06-Sep-2014 23:50:08 GMT
+if @meta["set-cookie"] =~ vgnvisitor=Mawd0M00heY0000~fBiFkE0035; path= /; expires=Saturday, 06-Sep-2014 23:50:08 GMT
 
 # IBM Net.Commerce (www.ibm.com)
-@meta["set-cookie"] =~ SESSION_ID=203363,JdjXE+hB9ph06hBJ4NSD04uHsq/FktC/rNib7MJjNS3jk5fXEK9XBtkAx0zI7NkI; path=/;
+if @meta["set-cookie"] =~ SESSION_ID=203363,JdjXE+hB9ph06hBJ4NSD04uHsq/FktC/rNib7MJjNS3jk5fXEK9XBtkAx0zI7NkI; path=/;
 
 # Netscape Enterprise Server (www.sun.com)
-@meta["set-cookie"] =~ NSES40Session=2%253A3e57d375%253Adc59172283a7e72c;path=/;expires=Sat, 22-Feb-2003 20:15:57 GMT
+if @meta["set-cookie"] =~ NSES40Session=2%253A3e57d375%253Adc59172283a7e72c;path=/;expires=Sat, 22-Feb-2003 20:15:57 GMT
 
 # iPlanet (www.sun.com)
-@meta["set-cookie"] =~ iPlanetUserId=213.23.123.42:29511018555049; EXPIRES=Friday, 31-Dec-2010 23:59:59 GMT; DOMAIN=.iplanet.com; PATH=/
+if @meta["set-cookie"] =~ iPlanetUserId=213.23.123.42:29511018555049; EXPIRES=Friday, 31-Dec-2010 23:59:59 GMT; DOMAIN=.iplanet.com; PATH=/
 
 # RealMedia OpenAdStream
-@meta["set-cookie"] =~ RMID=d442af2b3d1ccf30; expires=Fri, 31-Dec-2010 23:59:59 GMT; path=/; domain=.xxxx.net
+if @meta["set-cookie"] =~ RMID=d442af2b3d1ccf30; expires=Fri, 31-Dec-2010 23:59:59 GMT; path=/; domain=.xxxx.net
 
 # Caucho Resin
-@meta["set-cookie"] =~ JSESSIONID=afbx7QRlFZje; path=/
+if @meta["set-cookie"] =~ JSESSIONID=afbx7QRlFZje; path=/
 
 # Jakarta Tomcat/JSERV (jakarta.apache.org/tomcat/)
-@meta["set-cookie"] =~ JSESSIONID=4ah34a8xo1;Path=/
+if @meta["set-cookie"] =~ JSESSIONID=4ah34a8xo1;Path=/
 
 # Roxen Web Server (www.roxen.com)
-@meta["set-cookie"] =~ RoxenUserID=07761bc31df67ae8c4441a89bc7ceed5
+if @meta["set-cookie"] =~ RoxenUserID=07761bc31df67ae8c4441a89bc7ceed5
 
 # ApacheJServ (java.apache.org/jserv)
-@meta["set-cookie"] =~ JServSessionIdroot=vvni7vxu8n; path=/
+if @meta["set-cookie"] =~ JServSessionIdroot=vvni7vxu8n; path=/
 
 # IBM Tivoli Policy Director WebSeal (www.ibm.com)
-@meta["set-cookie"] =~ PD-S-SESSION-ID=2_L7kl8vzZ9b8LMEwpm0PgqqQRIh2ZZakRamBlgvMXqIIAABDZ; Path=/; Secure
+if @meta["set-cookie"] =~ PD-S-SESSION-ID=2_L7kl8vzZ9b8LMEwpm0PgqqQRIh2ZZakRamBlgvMXqIIAABDZ; Path=/; Secure
 
 # Sun Java System Application Server (Netscape/iPlanet Applicaton Server)
-@meta["set-cookie"] =~ gx_session_id_=f42d0282513ff402; path=/
+if @meta["set-cookie"] =~ gx_session_id_=f42d0282513ff402; path=/
 
 # OpenMarket/FatWire Content Server (www.fatwire.com)
-@meta["set-cookie"] =~ SS_X_CSINTERSESSIONID=0001P73k2FUEYEU4Ks5TtKxcs2K:vv0b9pej; path=/
-@meta["set-cookie"] =~ CSINTERSESSIONID=0001xquPwAx2NFUFvi7yw-43f35:vv7sdeqs;Path=/
+if @meta["set-cookie"] =~ SS_X_CSINTERSESSIONID=0001P73k2FUEYEU4Ks5TtKxcs2K:vv0b9pej; path=/
+if @meta["set-cookie"] =~ CSINTERSESSIONID=0001xquPwAx2NFUFvi7yw-43f35:vv7sdeqs;Path=/
 
 ```
