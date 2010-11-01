@@ -85,67 +85,13 @@ ____________________________________________________
 
 No one is currently assigned to write plugins for these apps. Developers new to WhatWeb can start from this list.
 
-**Hardware - Routers [ Config Files ]**
-
-Config files for hardware (switches/routers) config files.
-
-The Danish Interpretation Systems (DIS) CU 6005 Central Unit is a powerful microprocessor based control unit designed for the DIS DCS 6000 system. Only one DIS CU 6005 is needed for control of all types of conference units. 
-
-              # 3 results for "dis cu" ext:cfg password @ 2010-09-04
-              - 67.217.38.2/attachments/svc/documents/1257915636218.Hub.cfg
-              - 67.217.38.2/attachments/svc/documents/1257915666218.spoke1.cfg
-              - 67.217.38.2/attachments/svc/documents/1257915687093.spoke2.cfg
-              - 67.217.38.2/attachments/svc/documents/1257915718296.spoke2.cfg
-
-More config files at the URLs listed below. Aruba and Nortel plugins have been written already.
-
-              - [[http://www.opus1.com/nac/lv06configs/|http://www.opus1.com/nac/lv06configs/]]
-              - [[http://www.opus1.com/nac/lv07configs/|http://www.opus1.com/nac/lv07configs/]]
-              - [[http://www.opus1.com/nac/lv08configs/|http://www.opus1.com/nac/lv08configs/]]
-              - [[http://www.opus1.com/nac/ny06configs/|http://www.opus1.com/nac/ny06configs/]]
-
-**Hardware - Routers**
-
-```ruby
-
-# These device model fingerprints require md5 hashes as the file path is not unique:
-
-{ :model=>'Sitecom WL114', :status=>200, :url=>'/slogo.gif', :certainty=>75 },
-
-{ :model=>'SMC 7004ABR', :status=>200, :url=>'/images/logo.gif', :certainty=>75 },
-
-{ :model=>'Vigor 2600V', :status=>200, :url=>'/images/logo1.jpg', :certainty=>75 },
-
-{ :model=>'Cisco 2600', :status=>200, :url=>'/images/logo.png', :certainty=>75 }
-```
-
-**Web Servers**
-
-From `server:` HTTP header. Separate plugins for ease of maintainability and cleaner output.
-
-See [[ShodanHQ|http://www.shodanhq.com/?q=server%3A]] and [[http-stats.com|http://www.http-stats.com/Web-Server-Software-Full]] for examples.
-
-
-**Third-Party Addons**
-
-Separate plugins for ease of maintainability and cleaner output.
-
-There have been vulnerabilities in third party addons:
-
-* [[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]]
-* [[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]]
-
-              - Analytics ( Yahoo ..)
-              - CaptCha (Recaptcha, ..etc)
-              - Video Players (Youtube, Vimeo, ...etc)
-              - Widgets (addthis,..etc)
 
 **Web Applications**
 
 Mostly from seclists and exploit-db. go go go
 
               - [[4site|http://www.4site.com/]]
-              - ACC IMoveis|http://baixar7.com/download/acc-imoveis-script-php.rar/3d1e7bf4b9]]      `inurl:imoveis.php?id=`
+              - [[ACC IMoveis|http://baixar7.com/download/acc-imoveis-script-php.rar/3d1e7bf4b9]]      `inurl:imoveis.php?id=`
               - Allomani - E-Store
               - AlstraSoft E-Friends
               - Allomani - Super Multimedia
@@ -201,7 +147,7 @@ Mostly from seclists and exploit-db. go go go
               - RapidLeech Scripts
               - [[Ronny CMS|http://www.ronny-cms.ru/]]
               - [[RoSPORA|http://code.google.com/p/rospora/]]
-              - [[Simpli Easy (AFC Simple) Newsletter||http://scubadivingcalculators.com/simpli-easy-newsletter.php]]
+              - [[Simpli Easy (AFC Simple) Newsletter|http://scubadivingcalculators.com/simpli-easy-newsletter.php]]
               - Simple Document Management System
               - [[Simple Forum PHP|http://www.simpleforumphp.com/]] [[demo|http://www.simpleforumphp.com/demo_forum.php]]
               - [[TFTgallery|http://prdownloads.sourceforge.net/tftgallery/]]
@@ -217,6 +163,60 @@ Mostly from seclists and exploit-db. go go go
               - ZeeNetworking
               - zf-cms
               - [[Truition|http://www.truition.com]] # 24 results for "powered by Truition" inurl:ExecMacro
+
+
+**Hardware - Routers**
+
+```ruby
+
+# These device model fingerprints require md5 hashes as the file path is not unique:
+
+{ :model=>'Sitecom WL114', :status=>200, :url=>'/slogo.gif', :certainty=>75 },
+
+{ :model=>'SMC 7004ABR', :status=>200, :url=>'/images/logo.gif', :certainty=>75 },
+
+{ :model=>'Vigor 2600V', :status=>200, :url=>'/images/logo1.jpg', :certainty=>75 },
+
+{ :model=>'Cisco 2600', :status=>200, :url=>'/images/logo.png', :certainty=>75 }
+```
+
+The Danish Interpretation Systems (DIS) CU 6005 Central Unit is a powerful microprocessor based control unit designed for the DIS DCS 6000 system. Only one DIS CU 6005 is needed for control of all types of conference units. 
+
+              # 3 results for "dis cu" ext:cfg password @ 2010-09-04
+              - 67.217.38.2/attachments/svc/documents/1257915636218.Hub.cfg
+              - 67.217.38.2/attachments/svc/documents/1257915666218.spoke1.cfg
+              - 67.217.38.2/attachments/svc/documents/1257915687093.spoke2.cfg
+              - 67.217.38.2/attachments/svc/documents/1257915718296.spoke2.cfg
+
+More config files at the URLs listed below. Aruba and Nortel plugins have been written already.
+
+              - [[http://www.opus1.com/nac/lv06configs/|http://www.opus1.com/nac/lv06configs/]]
+              - [[http://www.opus1.com/nac/lv07configs/|http://www.opus1.com/nac/lv07configs/]]
+              - [[http://www.opus1.com/nac/lv08configs/|http://www.opus1.com/nac/lv08configs/]]
+              - [[http://www.opus1.com/nac/ny06configs/|http://www.opus1.com/nac/ny06configs/]]
+
+
+
+**Web Servers**
+
+From `server:` HTTP header. Separate plugins for ease of maintainability and cleaner output. Plugins for some HTTP Servers have already been written.
+
+See [[ShodanHQ|http://www.shodanhq.com/?q=server%3A]] and [[http-stats.com|http://www.http-stats.com/Web-Server-Software-Full]] for examples.
+
+
+**Third-Party Addons**
+
+Separate plugins for ease of maintainability and cleaner output.
+
+There have been vulnerabilities in third party addons:
+
+* [[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]]
+* [[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]]
+
+              - Analytics ( Yahoo ..)
+              - CaptCha (Recaptcha, ..etc)
+              - Video Players (Youtube, Vimeo, ...etc)
+              - Widgets (addthis,..etc)
 
 
 **Favicon Hashes**
