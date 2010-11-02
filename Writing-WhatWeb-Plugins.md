@@ -108,9 +108,16 @@ Generating a signature with ease
 
 If the software uses unique cookies (such as `Set-Cookie: PastVisitor=1; expires=Wed, 02-Jun-2010 04:05:29 GMT; path=/`) then you can search for more instances of the software on [[ShodanHQ|http://www.shodanhq.com/]].
 
+```ruby
+# A typical match would look like:
+m << {:name=>"PastVisitor Cookie" } if @meta["set-cookie"] =~ /PastVisitor=[0-9]+.*/
+```
+
+Note the value in @meta is always lowercase.
+
 **HTTP Headers**
 
-If the software uses unique HTTP headers (such as `Server:BarracudaHTTP`) then you can search for more instances of the software on [[ShodanHQ|http://www.shodanhq.com/]].
+If the software uses unique HTTP headers (such as `Server: BarracudaHTTP` or `X-Caching-Rule-Id: plone-content-types`) then you can search for more instances of the software on [[ShodanHQ|http://www.shodanhq.com/]].
 
 ```ruby
 # A typical match would look like:
@@ -121,7 +128,15 @@ Note the value in @meta is always lowercase.
 
 **URL Pattern**
 
-If the software uses a unique URL pattern (such as `inurl:web.config ext:config "ConnectionString"`) then you can search for more instances of the software on [[Google|http://www.google.com/]] using `inurl:`
+If the software uses a unique URL pattern (such as `inurl:web.config filetype:config "ConnectionString"`) then you can search for more instances of the software on [[Google|http://www.google.com/]] using `inurl:`
+
+```ruby
+# A typical match would look like:
+{ :ghdb=>'inurl:web.config filetype:config "ConnectionString"' },
+```
+
+Note the GHDB queries are case insensitive, as a Google query is.
+
 
 **Unique Phrases**
 
@@ -135,11 +150,15 @@ If the software uses a unique phrase (such as `intitle:"Powered by ABC Software"
 { :certainty=>75, :text=>'<div id="visual-portal-wrapper">' }
 ```
 
+Note the text queries are case sensitive.
+
+
 **HTML Tag Pattern**
 
 Although it's not foolproof, we can use this approach as a final pattern. You can generate a page URL pattern easily by using get-pattern script:
 
      $ [[./plugin-development/get-pattern|http://github.com/urbanadventurer/WhatWeb/blob/master/plugin-development/get-pattern]] http://www.google.com/
+
 
 **GHDB**
 
@@ -152,7 +171,9 @@ If you port a GHDB match, use :ghdb. GHDB matches support the intitle, inurl, an
 	{ :ghdb=>'"Powered by Vsns Lemon" intitle:"Vsns Lemon"' }
 ```
 
-I usually rewrite the GHDB matches with regular expressions, especially if they require `inurl:` Note the GHDB queries are case insensitive, as a Google query is.
+I usually rewrite the GHDB matches with regular expressions, especially if they require `inurl:`
+
+Note the GHDB queries are case insensitive, as a Google query is.
 
 
 Resources
@@ -163,6 +184,7 @@ Resources
 * Search [[Google|http://www.google.com/]] for unique phrases, titles or URL structures.
 
 * Check for demonstration or showcase websites hosted by the vendor.
+
 
 Tips
 --------------------
