@@ -75,10 +75,15 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** bcoles **
 
-              - Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search Metasploit for the CVE and parse the URL for exploitation.
+              * Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search Metasploit for the CVE and parse the URL for exploitation.
 
-              - [[WSN Links|http://www.wsnlinks.com/]]
-
+              - WSN Links
+              - WSN Gallery
+              - WSN Knowledge Base
+              - WSN Forum
+              - WSN Classifieds
+              - WSN Directory
+              - WSN Software Directory
 
 ____________________________________________________
 
