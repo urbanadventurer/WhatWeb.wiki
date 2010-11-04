@@ -75,7 +75,9 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** bcoles **
 
-* Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search Metasploit for the CVE and parse the URL for exploitation.
+              - Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search Metasploit for the CVE and parse the URL for exploitation.
+
+              - [[WSN Links|http://www.wsnlinks.com/]]
 
 
 ____________________________________________________
@@ -162,7 +164,21 @@ Mostly from seclists and exploit-db. go go go
               - ZeeMatri
               - ZeeNetworking
               - zf-cms
+              - [[Kandidat CMS|http://www.kan-studio.ru/]]
+              - [[MemHT Portal|http://www.memht.com/]]
+              - [[Webmedia Explorer|http://www.webmediaexplorer.com/]]
               - [[Truition|http://www.truition.com]] # 24 results for "powered by Truition" inurl:ExecMacro
+
+```ruby
+# 4 ShodanHQ results for WWW-Authenticate: Basic realm="GoogleDB"
+
+examples %w|
+http://62.241.56.221/
+http://62.241.55.220/
+http://82.210.35.116/
+http://82.210.34.117/
+|
+```
 
 
 **Hardware - Routers**
