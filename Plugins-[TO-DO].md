@@ -173,6 +173,24 @@ Mostly from seclists and exploit-db. go go go
               - [[MemHT Portal|http://www.memht.com/]]
               - [[Webmedia Explorer|http://www.webmediaexplorer.com/]]
               - [[Truition|http://www.truition.com]] # 24 results for "powered by Truition" inurl:ExecMacro
+              - Angel LMS
+              - JBI CMS
+              - MiniBB
+              - JAF CMS
+              - SweetRice CMS
+              - eoCMS
+              - E-Php Content Management System
+              - digiSHOP
+              - eLouai's Force Download Script
+              - Dolphin
+              - Site2Nite Business eListings
+              - Digger Solutions Newsletter Open Source
+              - Online Work Order System (OWOS) Professional Edition
+              - Comrie Software Pay Roll Time Sheet & Punch Card
+              - Site2Ntite Vacation Rental (VRBO) Listings
+              - Azaronline Design
+              - MetInfo
+
 
 ```ruby
 # 4 ShodanHQ results for WWW-Authenticate: Basic realm="GoogleDB"
