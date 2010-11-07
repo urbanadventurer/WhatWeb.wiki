@@ -27,6 +27,8 @@ These applications are currently allocated for fingerprinting and plugin develop
               - LASAWEB
               - [[evercookie|http://samy.pl/evercookie/]]
               - Proxy-Authenticate
+              - Sun Java System Application Server
+              - Sun Java System Application Server Administration Console
               - Anti-virus URL Filters
                          - AVG
                          - Kaspersky
