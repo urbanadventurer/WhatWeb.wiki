@@ -173,7 +173,6 @@ Mostly from seclists and exploit-db. go go go
               - zf-cms
               - [[Kandidat CMS|http://www.kan-studio.ru/]]
               - [[MemHT Portal|http://www.memht.com/]]
-              - [[Webmedia Explorer|http://www.webmediaexplorer.com/]]
               - [[Truition|http://www.truition.com]] # 24 results for "powered by Truition" inurl:ExecMacro
               - Angel LMS
               - JBI CMS
@@ -196,13 +195,23 @@ Mostly from seclists and exploit-db. go go go
 
 ```ruby
 # 4 ShodanHQ results for WWW-Authenticate: Basic realm="GoogleDB"
-
 examples %w|
-http://62.241.56.221/
-http://62.241.55.220/
-http://82.210.35.116/
-http://82.210.34.117/
+62.241.56.221
+62.241.55.220
+82.210.35.116
+82.210.34.117
 |
+
+# Passive #
+def passive
+    m=[]
+
+    # WWW Authenticate Realm
+    m << { :name=> "WWW Authenticate Realm" } if @meta["www-authenticate"] =~ /Basic realm="GoogleDB"/
+
+    m
+
+end
 ```
 
 
@@ -237,6 +246,36 @@ More config files at the URLs listed below. Aruba and Nortel plugins have been w
               - [[http://www.opus1.com/nac/ny06configs/|http://www.opus1.com/nac/ny06configs/]]
 
 
+```ruby
+# 3361 ShodanHQ results for Server: RomPager WWW-Authenticate: Basic realm="Default Admin.= admin/admin"
+# ADSL2+ Router
+# Find model info: /status/status_deviceinfo.htm
+
+examples %w|
+41.236.245.26
+80.179.16.172
+212.143.118.102
+87.70.164.56
+151.21.112.241
+217.147.236.230
+94.183.122.207
+79.41.8.195
+85.211.68.166
+95.247.64.11
+|
+
+# Passive #
+def passive
+    m=[]
+
+    # HTTP Server and WWW Authenticate Realm
+    m << { :name=> "HTTP Server and WWW Authenticate Realm" } if @meta["www-authenticate"] =~ /Basic realm="Default Admin.= admin\/admin"/ and @meta["server"] =~ /RomPager/
+
+    m
+
+end
+```
+
 
 **Web Servers**
 
@@ -248,11 +287,6 @@ See [[ShodanHQ|http://www.shodanhq.com/?q=server%3A]] and [[http-stats.com|http:
 **Third-Party Addons**
 
 Separate plugins for ease of maintainability and cleaner output.
-
-There have been vulnerabilities in third party addons:
-
-* [[http://jeremiahgrossman.blogspot.com/2010/06/full-disclosure-our-turn.html]]
-* [[http://yehg.net/lab/pr0js/advisories/sites/adbard.net/[adbard.net]_xss]]
 
               - Analytics ( Yahoo ..)
               - CaptCha (Recaptcha, ..etc)
