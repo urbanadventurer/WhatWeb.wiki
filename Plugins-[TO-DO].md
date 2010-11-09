@@ -2,12 +2,12 @@
 
 This page has been created in an attempt to prevent duplicate plugins from being developed. Please read this **before** writing a plugin.
 
-1. Check your desired plugins in [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
-2. Check them on this page and [[pending|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[Pending]/]] page.
-3. If you don't find them, write them down on this page so that others can see what you'll be doing
-4. Start writing new plugins
-5. Update this page accordingly by removing what you've written
-6. Test your plugins well against a wide range of targets as many as possible
+1. Check for your desired plugin(s) in [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
+2. Check for them on this page and [[pending|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[Pending]/]] page.
+3. If you don't find them, add them to this page so that others can see what you'll be doing.
+4. Start writing new plugins. Read [[Writing WhatWeb Plugins|https://github.com/urbanadventurer/WhatWeb/wiki/Writing-WhatWeb-Plugins]]
+5. Test your plugins well against a wide range of targets - as many different versions as possible.
+6. Update this page accordingly by removing what you've written.
 7. Submit your new plugins via [[email| horton.nz[at]gmail.com]] or [[forking|http://help.github.com/forking]] the project or via the [[Issues|http://github.com/urbanadventurer/WhatWeb/issues]] page.
 
 ____________________________________________________________________________
@@ -79,25 +79,25 @@ These applications are currently allocated for fingerprinting and plugin develop
 
               * Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search Metasploit for the CVE and parse the URL for exploitation.
 
-              - WSN Links
-              - WSN Gallery
-              - WSN Knowledge Base
-              - WSN Forum
-              - WSN Classifieds
-              - WSN Directory
-              - WSN Software Directory
+              * WSN Links
+              * WSN Gallery
+              * WSN Knowledge Base
+              * WSN Forum
+              * WSN Classifieds
+              * WSN Directory
+              * WSN Software Directory
 
 ____________________________________________________
 
 
 ### Unallocated
 
-No one is currently assigned to write plugins for these apps. Developers new to WhatWeb can start from this list.
+No-one is currently assigned to write plugins for these apps. Developers who are new to WhatWeb can start from this list.
 
 
 **Web Applications**
 
-Mostly from seclists and exploit-db. go go go
+Mostly from bugtraq / full-disclosure and exploit-db. Go Go Go. X1
 
               - [[4site|http://www.4site.com/]]
               - [[ACC IMoveis|http://baixar7.com/download/acc-imoveis-script-php.rar/3d1e7bf4b9]]      `inurl:imoveis.php?id=`
@@ -191,6 +191,8 @@ Mostly from seclists and exploit-db. go go go
               - Site2Ntite Vacation Rental (VRBO) Listings
               - Azaronline Design
               - MetInfo
+              - [[Seo Panel|http://www.seopanel.in/]]
+              - PHPShop
 
 
 ```ruby
