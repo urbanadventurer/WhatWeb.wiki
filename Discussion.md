@@ -166,3 +166,8 @@ Aung Khant: Some frameworks issue unique error response when we do invalid post 
 
 bcoles: post can be achieved with custom ruby but POST request support would be worth adding. Also support for OPTIONS requests may be useful, for example WebDav.
 
+
+### Should WhatWeb exploit vulnerabilities to test them?
+
+Andrew: No. Not yet at least. I want good coverage of plugins to identify systems first including aggressive plugins to detect exact version numbers.
+Plugins that test for vulnerabilities if or when introduced should be at a different aggression level, maybe 5.
