@@ -121,7 +121,20 @@ Users can just grep for 200 or -v 404
 Many websites still use frames on intro pages. A --follow-frames option would allow WhatWeb to grab these URLs instead of being stuck trying to fingerprint a HTML frameset.
 
 ------------------------
-### HTTP Auth
+### How to scan websites that need authentication?
+
+Types of authentication to potentially support:
+
+* HTTP Basic Authentication
+* HTTP Digest Authentication
+* URL parameter with session token
+* HTTP Cookies
+* SSL Certificate Support
+* HTTP Forms with passwords
+
+Curl supports these and it might make sense for WhatWeb to copy curl's command line syntax.
+
+A method, not necessarily a good one is to load WhatWeb with username and password combinations which it will try whenever it discovers a password prompt.
 
 bcoles: Using HTTP authorization for WWW-Authenticate would be nice for fingerprinting devices with default credentials. For example:
 
@@ -134,6 +147,8 @@ bcoles: Using HTTP authorization for WWW-Authenticate would be nice for fingerpr
 ### Perhaps escape `[ ]` brackets in output?
 
 For example, `<title>SMC[231] Console</title>` would currently return `Title[SMC[231] Console]` but perhaps the `[ ]` should be escaped with backslashes or URL encoded `Title[SMC%5B231%5D Console]`
+
+Andrew: The URL encoded version is much easier to deal with than backslashes. In fact I just implemented it.
 
 ------------------------
 
