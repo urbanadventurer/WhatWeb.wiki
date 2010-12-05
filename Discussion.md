@@ -20,7 +20,7 @@ An exception would be fingerprinting generic wep apps: admin panels or web backd
 
 It also acceptable to write plugins which return different models for hardware. It is not feasible to write a different plugin for every model.
 
-**HTML Elements**
+**Output becomes a wall of text**
 
 We now have numerous plugins which return a file path from the source of an HTML element. For example,
 
@@ -45,6 +45,7 @@ Alternatively you could suppress these plugins from the `--log-brief` mode but s
 
 For now most of these plugins are in the "plugins-disabled" directory.
 
+Another alternative solution is a new output format combined with plugin categories.
 ------------------------
 
 ### Categories
@@ -67,6 +68,43 @@ or
 * Development
 * Config/Log files
 
+or
+
+* HTTP Server. Apache, Nginx
+* Language. PHP, ASP, ASP.NET, ColdFusion
+* Framework. Cake, Zend, Ruby on Rails ( can u tell this from the language and CMS?)
+* CMS/Blog. WordPress, Joomla, Drupal
+* JS Library. Scriptaculus, Prototype, JQuery, Google Analytics
+* Hardware devices. Xerox Printers, Cisco routers, D-link cameras
+* Common. Title, Subdomains, Uncommon-headers, X-Powered-By, Mailto
+* Hashes. Header-hash, footer-hash
+
+I (Andrew) like the above categories best but it is far from complete. The first categories break down into an OSI-like set of layers nicely. The 'hardware devices' category should be considered covering all layers from the server to the JS library. The common category defines plugins that are common to all types of websites, not necessarily commonly found plugins. The hashes are kept separate from the common plugins as hashes are primarily used to discover common content after a scan and a user may wish to disable these.
+
+Here is a set of categories from builtwith.com:
+* Ads
+* Analytics
+* Blog
+* CDN
+* CMS
+* DocInfo
+* Ecommerce
+* Encoding (utf-8, big5)
+* Feeds (feed types and feed providers)
+* Framework (includes languages and frameworks)
+* JS (javascript libraries, not including analytics)
+* Media (Media provider such as youtube)
+* Server
+* Software (operating systems)
+* Widgets
+
+Perhaps a way for us to define better categories is to discuss what is wrong with the builtwith approach.
+Some problems are: 
+* Encoding should be a plugin value, not a plugin
+* Ecommerce has a lot of CMS's
+* Blogs and CMS's have cross over, such as WordPress
+
+Some notes are: The Analytics category could be included in JS but it's better to have it's own category.
 
 ------------------------
 
