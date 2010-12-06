@@ -3,7 +3,7 @@ I removed the following types of errors: "bad URI|Timed out exec|Socket error Ho
 
 The websites: firstcard.se and izo.cn caused many plugins to crash. For example:
 
-```
+```text
 ERROR: Plugin sX-Shop failed for http://firstcard.se. undefined method `include?' for nil:NilClass
 ERROR: Plugin sabros.us failed for http://firstcard.se. undefined method `include?' for nil:NilClass
 ERROR: Plugin samPHPweb failed for http://firstcard.se. undefined method `include?' for nil:NilClass
@@ -18,7 +18,7 @@ http://firstcard.se [204] probably 360-Web-Manager, Aardvark-Topsites-PHP, Cooki
 
 Here is a list of plugins and sites that cause them to crash for unknown reasons.
 
-```
+```text
 ERROR: Plugin Cookies failed for http://www.d1g.com/. comparison of String with nil failed
 ERROR: Plugin Cookies failed for http://www.dihitt.com.br/. undefined method `<=>' for nil:NilClass
 ERROR: Plugin Cookies failed for http://www.uptake.com/. comparison of String with nil failed
