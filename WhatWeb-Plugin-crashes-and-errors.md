@@ -21,6 +21,7 @@ http://firstcard.se [204] probably 360-Web-Manager, Aardvark-Topsites-PHP, Cooki
 
 The incidence of error messages is:
 
+```text
 *   25517  Socket error Hostname not known
 *   6500  Timed out execution expired
 *   5253 bad URI(is not URI?)
@@ -98,6 +99,7 @@ The incidence of error messages is:
 *      4 </BODY>
 *      4   
 *      3  wrong number of arguments (0 for 1)ERROR
+```
 
 So how do HTML elements get into the log file?
 Like this:
