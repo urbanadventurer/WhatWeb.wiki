@@ -179,16 +179,25 @@ Plugins that test for vulnerabilities if or when introduced should be at a diffe
 add option to save html files and headers. optional folder.
 how to save the files?
 
-option 1 (make folders for hostname parts but backwards by TLD)
+option 1 (hostnames backwards by TLD, IPs forwards by octet)
+for login.yahoo.com and 208.51.4.1 u get:
 com/yahoo/login/head and  download/com/yahoo/login/body
 208/51/4/1/head and 208/51/4/1/body
 
-option 2 (url, dots become -)
+option 2 (url, dots become -, every special char not allowed in a filename is converted to something? )
 login-yahoo-com_index-html.head
 login-yahoo-com_index-html.body
 
-option 3 (md5 hash of url)
+option 3 (md5 hash of url, this is kind of brutal)
 9e107d9d372bb6826bd81d3542a419d6.head
 9e107d9d372bb6826bd81d3542a419d6.body
 
-there should also be options for saving to DBs
+option 4 (URL encode every special character after the hostname. should dots remain dots?)
+login.yahoo.com%2findex.html.head
+login.yahoo.com%2findex.html.body
+
+
+
+There should also be options for saving to DBs like gridfs, etc
+
+
