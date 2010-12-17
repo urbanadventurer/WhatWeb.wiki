@@ -171,3 +171,24 @@ bcoles: post can be achieved with custom ruby but POST request support would be 
 
 Andrew: No. Not yet at least. I want good coverage of plugins to identify systems first including aggressive plugins to detect exact version numbers.
 Plugins that test for vulnerabilities if or when introduced should be at a different aggression level, maybe 5.
+
+
+
+### How should WhatWeb save/store webpages?
+
+add option to save html files and headers. optional folder.
+how to save the files?
+
+option 1 (make folders for hostname parts but backwards by TLD)
+com/yahoo/login/head and  download/com/yahoo/login/body
+208/51/4/1/head and 208/51/4/1/body
+
+option 2 (url, dots become -)
+login-yahoo-com_index-html.head
+login-yahoo-com_index-html.body
+
+option 3 (md5 hash of url)
+9e107d9d372bb6826bd81d3542a419d6.head
+9e107d9d372bb6826bd81d3542a419d6.body
+
+there should also be options for saving to DBs
