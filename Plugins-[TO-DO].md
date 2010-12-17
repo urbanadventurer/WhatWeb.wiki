@@ -16,7 +16,7 @@ ____________________________________________________________________________
 
 These applications are currently allocated for fingerprinting and plugin development.
 
-** Aung Khant **
+** yehgdotnet **
 
               - [[Symfony|http://www.symfony-project.org/]]
               - [[Swiftlet|http://swiftlet.org/]]
