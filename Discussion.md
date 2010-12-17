@@ -196,6 +196,10 @@ option 4 (URL encode every special character after the hostname. should dots rem
 login.yahoo.com%2findex.html.head
 login.yahoo.com%2findex.html.body
 
+thoughts...:
+large sets - splitting the hostnames across directories  (option 1)
+small sets - one directory for all hosts (keep the dots)
+URL encode every special character for the path
 
 
 There should also be options for saving to DBs like gridfs, etc
