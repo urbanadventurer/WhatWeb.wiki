@@ -29,10 +29,7 @@ These applications are currently allocated for fingerprinting and plugin develop
               - Proxy-Authenticate
               - Sun Java System Application Server
               - Sun Java System Application Server Administration Console
-              - Anti-virus URL Filters
-                         - AVG
-                         - Kaspersky
-                         - TO_ADD
+              - cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
 
 ```ruby
               # Servlet-Engine
