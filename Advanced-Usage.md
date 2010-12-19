@@ -170,3 +170,7 @@ $ echo "vuln.php?param1=<script>alert(1)</script>,vuln.php?param2=<script>alert(
 
 If the Vulnerable-To-XSS plugin is returned then the system is vulnerable to XSS.
 
+**Logging to MongoDB**
+
+You need the Charset plugin which requires the gem 'rchardet' for proper operation. Be warned, this eats CPU which is why it is in the plugins-disabled folder.
+
