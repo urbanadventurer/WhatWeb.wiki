@@ -332,6 +332,13 @@ This regexp means a line that starts with SESS followed by 32 lowercase letters 
 Line 44 ends the plugin which was started on line 1.
 
 
+Plugin functions can be:
+
+* passive
+* aggressive
+* startup
+* shutdown
+
 
 3. Research background information
 =================================================
