@@ -30,6 +30,7 @@ These applications are currently allocated for fingerprinting and plugin develop
               - Sun Java System Application Server
               - Sun Java System Application Server Administration Console
               - cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
+              - scanner_traces ( find 32 characters in /scan.txt, /zerodayscan.txt  to see if web site webmaster has used online web scanners)
 
 ```ruby
               # Servlet-Engine
