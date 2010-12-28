@@ -4,10 +4,22 @@ Read the [[Install|http://github.com/urbanadventurer/WhatWeb/blob/master/INSTALL
 Source
 -------------------
 
-* [[Source|http://github.com/urbanadventurer/WhatWeb/archives/master]]
+* [[WhatWeb 0.4.6 Development Build|http://github.com/urbanadventurer/WhatWeb/archives/master]]
+* [[WhatWeb 0.4.5|http://www.morningstarsecurity.com/downloads/whatweb-0.4.5.tar.gz]] - August 17th 2010
+
+
+Source Archive
+-------------------
+
+* [[WhatWeb 0.4.4|http://www.morningstarsecurity.com/downloads/whatweb-0.4.4.tar.gz]] - 29th June 2010
+* [[WhatWeb 0.4.3|http://www.morningstarsecurity.com/downloads/whatweb-0.4.3.tar.gz]] - 24th May 2009
+* [[WhatWeb 0.4.2|http://www.morningstarsecurity.com/downloads/whatweb-0.4.2.tar.gz]] - 30th April 2009
+* [[WhatWeb 0.4.1|http://www.morningstarsecurity.com/downloads/whatweb-0.4.1.tar.gz]] - 28th March 2009
 
 Packages
 -------------------
+
+Please note that these packages may not be up to date.
 
 * [[WhatWeb-0.4.5-noarch openSUSE package|http://pkgs.org/opensuse-11.2/opensuse-security-i386/whatweb-0.4.5-1.1.noarch.rpm.html]]
 * [[WhatWeb-0.4.5 Gentoo package|http://gpo.zugaina.org/net-analyzer/whatweb]]
@@ -15,6 +27,11 @@ Packages
 * [[WhatWeb-0.4.5-unstable Fedora 13 package|http://rebus.webz.cz/]]
 * [[WhatWeb Arch Linux packages no longer available|http://aur.archlinux.org/packages.php?ID=35521]]
 
+WhatWeb is bundled with:
+
+* [[BackTrack|http://www.backtrack-linux.org/forums/tool-requests/2582-whatweb-website-fingerprinting.html]] (The Default Penetration Testing Distribution)
+* [[Blackbuntu Linux|http://www.blackbuntu.com/network-mapping]] (Ubuntu Penetration Testing Distribution)
+* [[PenToo|https://www.pentoo.ch/pentoo/browser/portage/trunk/net-analyzer/whatweb?rev=1701]] (Gentoo Penetrating Testing Distribution)
 
 Tutorials
 -------------------
@@ -22,4 +39,45 @@ Tutorials
 Archangel Amael has written a tutorial on using WhatWeb 0.4.2 in Backtrack 4
 
 [[Quick guide to get Whatweb going in BT4|http://archangelamael.blogspot.com/2010/04/install-whatweb-042-in-bt4.html]]
+
+
+Optional Dependencies
+-------------------
+
+WhatWeb gracefully degrades when these dependencies aren't available. Gems are ruby libraries.
+
+
+**Em-Resolv-Replace**
+
+Greatly improves speed with concurrent DNS resolution.
+
+```bash
+sudo gem install em-resolv-replace
+```
+
+**JSON**
+
+Provides JSON format logging.
+
+```bash
+sudo gem install json
+```
+
+**MongoDB**
+
+Provides logging to Mongo databases.
+
+```bash
+sudo gem install bison
+sudo gem install bson_ext
+sudo gem install mongo
+```
+
+**RChardet**
+
+Character set detection which is required for converting results to UTF-8. This is required for stable logging to MongoDB and JSON.
+
+```bash
+sudo gem install rchardet
+```
 
