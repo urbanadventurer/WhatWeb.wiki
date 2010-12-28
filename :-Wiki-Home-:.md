@@ -17,6 +17,8 @@ WhatWeb's first birthday! One year since WhatWeb 0.3 was released on 1st Decembe
 
 **November 2010**
 
+WhatWeb added to the [[BackBox Linux repository|http://twitter.com/backboxlinux/status/3858305776623616]]
+
 [[Andrew Horton|http://github.com/urbanadventurer]] and Patrick Thomas are using two recently developed tools ([[WhatWeb|http://www.morningstarsecurity.com/research/whatweb/]] by Andrew and [[BlindElephant|http://blindelephant.sourceforge.net/]] by Patrick) to update the global vulnerability census for 2010, discovering un-patched and vulnerable devices and applications across a sample of 2 million hosts for their speech [[How Does Your Gut Stack Up|https://kiwicon.org/the-con/talks/#e32]] at [[Kiwicon 2010|https://kiwicon.org/the-con/talks/]].
 
 **September 2010**
