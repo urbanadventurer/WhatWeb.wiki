@@ -38,5 +38,7 @@ Thank you to the following people who have contributed plugins to WhatWeb.
 * Caleb Anderson
 * Tonmoy Saikia
 * [[Aung Khant|http://github.com/yehgdotnet]]
+* Erik Inge Bolsø
+* nk@dsigned.gr
 * Michal Ambroz for writing the Makefile and Man pages, not plugins.
 
