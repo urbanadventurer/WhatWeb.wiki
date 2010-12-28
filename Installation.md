@@ -31,6 +31,7 @@ Please note that these packages may not be up to date.
 
 WhatWeb is bundled with:
 
+* [[BackBox Linux|http://www.backbox.org/public/content/list-security-tools-available-backbox]] (Ubuntu Lucid Flexible Penetration Testing Distribution)
 * [[BackTrack|http://www.backtrack-linux.org/forums/tool-requests/2582-whatweb-website-fingerprinting.html]] (The Default Penetration Testing Distribution)
 * [[Blackbuntu Linux|http://www.blackbuntu.com/network-mapping]] (Ubuntu Penetration Testing Distribution)
 * [[PenToo|https://www.pentoo.ch/pentoo/browser/portage/trunk/net-analyzer/whatweb?rev=1701]] (Gentoo Penetrating Testing Distribution)
@@ -38,20 +39,20 @@ WhatWeb is bundled with:
 Tutorials
 -------------------
 
-Archangel Amael has written a tutorial on using WhatWeb 0.4.2 in Backtrack 4
+Archangel Amael has written a [[quick guide to get Whatweb 0.4.2 going in Backtrack 4|http://archangelamael.blogspot.com/2010/04/install-whatweb-042-in-bt4.html]]
 
-[[Quick guide to get Whatweb going in BT4|http://archangelamael.blogspot.com/2010/04/install-whatweb-042-in-bt4.html]]
+VulnerabilityAssessment.co.uk has written a small guide on [[installing WhatWeb in Ubuntu|http://www.vulnerabilityassessment.co.uk/whatweb.htm]]
 
 
 Optional Dependencies
 -------------------
 
-WhatWeb gracefully degrades when these dependencies aren't available. Gems are ruby libraries.
+WhatWeb degrades gracefully when these dependencies aren't available. Gems are ruby libraries.
 
 
 **Em-Resolv-Replace**
 
-Greatly improves speed with concurrent DNS resolution.
+Greatly improves speed with concurrent DNS resolution. This gem is strongly recommended.
 
 ```bash
 sudo gem install em-resolv-replace
