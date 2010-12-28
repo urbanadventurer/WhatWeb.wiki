@@ -17,19 +17,6 @@ Homepage: [[anemone.rubyforge.org|http://anemone.rubyforge.org/]]
 
 License: MIT
 
-**News**
-
-A [[Snort IDS rule for WhatWeb|http://article.gmane.org/gmane.comp.security.ids.snort.emerging-sigs/4262/match=whatweb]] has been created. It only matches based on User-Agent so avoiding snort is as easy as using the -U or --user-agent command line option.
-
-[[Andrew Horton|http://github.com/urbanadventurer]] and Patrick Thomas are using two recently developed tools ([[WhatWeb|http://www.morningstarsecurity.com/research/whatweb/]] by Andrew and [[BlindElephant|http://blindelephant.sourceforge.net/]] by Patrick) to update the global vulnerability census for 2010, discovering un-patched and vulnerable devices and applications across a sample of 2 million hosts for their speech [[How Does Your Gut Stack Up|https://kiwicon.org/the-con/talks/#e32]] at [[Kiwicon 2010|https://kiwicon.org/the-con/talks/]].
-
-[[WhatWeb has been Integrated Into Backtrack|http://www.backtrack-linux.org/forums/tool-requests/2582-whatweb-website-fingerprinting.html]]. Check out Archangel Amael's [[Quick guide to get Whatweb going in BT4|http://archangelamael.blogspot.com/2010/04/install-whatweb-042-in-bt4.html]].
-
-[[WhatWeb has been Integrated Into Pentoo|https://www.pentoo.ch/pentoo/browser/portage/trunk/net-analyzer/whatweb?rev=1701]]
-
-WhatWeb 0.4.5 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during August 2010.
-
-WhatWeb 0.4.4 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during July 2010.
 
 **Wrappers**
 
