@@ -2,6 +2,8 @@
 
 "With stealth-mode turned all the way up to 11 it's less intrusive than the Google crawler and eminently suitable for large scale internet scanning." [[http://www.vulnerabilityassessment.co.uk/whatweb.htm|http://www.vulnerabilityassessment.co.uk/whatweb.htm]]
 
+"The tool WhatWeb needs to be added to any pen tester’s arsenal."
+[[http://blog.tevora.com/info/whatweb-tool-for-pen-testers/|http://blog.tevora.com/info/whatweb-tool-for-pen-testers/]]
 
 **Credits**
 
