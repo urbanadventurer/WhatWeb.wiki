@@ -51,7 +51,7 @@ sudo apt-get install ruby ruby-dev libopenssl-ruby
 ```
 
 
-Optional Dependencies
+Recommended Dependencies
 -------------------
 
 WhatWeb degrades gracefully when these dependencies aren't available. Gems are ruby libraries.
