@@ -1,8 +1,5 @@
-Read the [[Install|http://github.com/urbanadventurer/WhatWeb/blob/master/INSTALL]] file from the repository.
-
-
-Source
--------------------
+Get the Source
+----------------------
 
 * [[WhatWeb 0.4.6 Development Build|http://github.com/urbanadventurer/WhatWeb/archives/master]]
 * [[WhatWeb 0.4.5|http://www.morningstarsecurity.com/downloads/whatweb-0.4.5.tar.gz]] - August 17th 2010
@@ -36,12 +33,22 @@ WhatWeb is bundled with:
 * [[Blackbuntu Linux|http://www.blackbuntu.com/network-mapping]] (Ubuntu Penetration Testing Distribution)
 * [[PenToo|https://www.pentoo.ch/pentoo/browser/portage/trunk/net-analyzer/whatweb?rev=1701]] (Gentoo Penetrating Testing Distribution)
 
+
 Tutorials
 -------------------
 
 Archangel Amael has written a [[quick guide to get Whatweb 0.4.2 going in Backtrack 4|http://archangelamael.blogspot.com/2010/04/install-whatweb-042-in-bt4.html]]
 
 VulnerabilityAssessment.co.uk has written a small guide on [[installing WhatWeb in Ubuntu|http://www.vulnerabilityassessment.co.uk/whatweb.htm]]
+
+
+Install Ruby
+--------------------
+If you are using Debian or Ubuntu Linux you can use apt.
+
+```bash
+sudo apt-get install ruby ruby-dev libopenssl-ruby
+```
 
 
 Optional Dependencies
@@ -83,4 +90,9 @@ Character set detection which is required for converting results to UTF-8. This 
 ```bash
 sudo gem install rchardet
 ```
+
+Troubleshooting
+-------------------
+
+If you have any trouble ask us for help. Note that WhatWeb is not compatible with Ruby 1.9.
 
