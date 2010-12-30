@@ -6,5 +6,6 @@ Use the following resources to write a new plugin.
 * [[http://www.microsoft.com/web/gallery/]]
 * [[http://webxadmin.free.fr/article/jsp-cms-list-1032.php]]
 
-* [[http://www.builtwith.com]]
+* [[http://www.builtwith.com]]  - http://trends.builtwith.com/
+http://scan.sucuri.net/
 * [[http://poweredsites.org/]]
