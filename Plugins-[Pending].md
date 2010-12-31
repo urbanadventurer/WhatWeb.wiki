@@ -20,7 +20,7 @@ Aung Khant (yehgdotnet)
 Brendan Coles (bcoles)
 -------------
 
-* N/A
+* [[Microsoft Remote Web Workplace|https://github.com/bcoles/WhatWeb/commit/5adc7e6d55016160b67d550b6d666e0889d4f2a9]]
 
 
 Andrew Horton (urbanadventurer)
