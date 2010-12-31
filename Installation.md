@@ -23,7 +23,7 @@ Please note that these packages may not be up to date.
 * [[WhatWeb-0.4.5-noarch openSUSE package|http://pkgs.org/opensuse-11.2/opensuse-security-i386/whatweb-0.4.5-1.1.noarch.rpm.html]]
 * [[WhatWeb-0.4.5 Gentoo package|http://gpo.zugaina.org/net-analyzer/whatweb]]
 * [[WhatWeb-0.4.5 FreeBSD package|http://www.freebsd.org/cgi/cvsweb.cgi/ports/security/whatweb/]]
-* [[WhatWeb-0.4.5-unstable Fedora 13 package|http://rebus.webz.cz/]]
+* [[WhatWeb-0.4.5 Fedora package|http://rebus.fedorapeople.org/SRPMS/whatweb-0.4.5-2.fc13.src.rpm]]
 * [[WhatWeb Arch Linux packages no longer available|http://aur.archlinux.org/packages.php?ID=35521]]
 
 WhatWeb is bundled with:
