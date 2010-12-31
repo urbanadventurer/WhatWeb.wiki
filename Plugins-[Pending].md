@@ -10,7 +10,6 @@ Aung Khant (yehgdotnet)
 * lifetype
 * WWW-Authenticate [ to be upgraded - http://www.shodanhq.com/?q=upgrade%3A ]
 * X-XSS-Protection 
-* OS (detect OS in server header)
 * TP-Link router
 * 2Wire router
 * Fortinet firewall
