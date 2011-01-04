@@ -31,23 +31,23 @@ Default settings:
 
 `./whatweb target.com --aggression 1 --recursion --spider-skip-extensions zip,gz,tar,jpg,exe,png,pdf --max-links 250 --depth 10`
 
---aggression, -a
+`--aggression`, `-a`
 
 1 passive - on-page, 2 polite - unimplemented, 3 impolite - guess URLs when plugin matches (smart, guess a few urls), 4 aggressive - guess URLs for every plugin (guess a lot of urls like nikto)
 
---recursion, -r
+`--recursion`, `-r`
 
 Follow links recursively. Only follows links under the path (default: off)
 
---depth, -d
+`--depth`, `-d`
 
 Maximum recursion depth (default: 10)
 
---max-links, -m
+`--max-links`, `-m`
 
 Maximum number of links to follow on one page (default: 250)
 
---spider-skip-extensions
+`--spider-skip-extensions`
 
 Redefine extensions to skip. (default: zip,gz,tar,jpg,exe,png,pdf)
 
