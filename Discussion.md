@@ -117,6 +117,15 @@ Some problems are:
 
 Some notes are: The Analytics category could be included in JS but it's better to have it's own category.
 
+## How should categories for plugins be defined?
+
+* option 1) define the category within the plugin's file
+* option 2) define the category by the directory it is within
+* option 3) a list of tags within the plugin file
+
+option 2 works well for multiple categories when used with symlinks.
+
+
 ------------------------
 
 ### Command Line Options
