@@ -101,7 +101,7 @@ http://www.google.com/ [200] Subdomains[www,video,maps,news,mail]
 ```
 OR
 ```bash
-.$ /whatweb -a 1 -p ./plugins-disabled/subdomains.rb --color never google.com | cut -d"[" -f3- | cut -d"]" -f1 | tr ',' '\n' | sort -u
+$ ./whatweb -a 1 -p ./plugins-disabled/subdomains.rb --color never google.com | cut -d"[" -f3- | cut -d"]" -f1 | tr ',' '\n' | sort -u
 mail
 maps
 news
