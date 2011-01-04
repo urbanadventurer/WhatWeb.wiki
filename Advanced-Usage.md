@@ -90,9 +90,9 @@ WhatWeb automatically extracts the following types of data:
 * and more . . .
 
 
-**Subdomain Enumeration**
+**Subdomain Discovery**
 
-WhatWeb automatically extracts subdomains however you can load the Subdomains plugin specifically for grabbing subdomains.
+WhatWeb can extract subdomains passively by loading the `Subdomains` plugin from the `plugins-disabled` directory.
 
 ```bash
 $ ./whatweb -a 1 -p ./plugins-disabled/subdomains.rb google.com
