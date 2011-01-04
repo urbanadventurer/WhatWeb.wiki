@@ -16,7 +16,7 @@ We've been tearing webpages apart and fingerprinting them piece by piece. We've 
 * avoid premature over-engineering. do not implement core code to handle types of information that few plugins currently return. allow plugins to return the information in generic formats such as :string instead. wait until many plugins are returning the same type of information, such as operating system, filepaths, versions, or modules before considering how to solve this problem in the core. premature over-engineering is the type of error that kills a project.
 * When a solution to a problem is inelegant then do not implement it in WhatWeb. Instead continue to meditate on the problem for as long as required. If you need a fast solution then hack up your own version of WhatWeb and do not introduce the patch into the core, I have done this many times.
 * whatweb must grow horizontally and vertically together. whatweb must be good at solving a type of problem before entering a new area. for example, whatweb must be competent at identifying a system before it starts becoming good at identifying versions of systems. if whatweb is known to be patchy in it's coverage this could kill the project. this is the rationale behind not implementing security checks yet.
-
+* breaking backwards compatibility is OK.
 
 **Multi-App plugins**
 
@@ -143,6 +143,12 @@ Should frames be followed by default?
 Should following off-site frames be ignored or be a configurable option?
 Andrew: this can be configured with  --follow-frames  off,on(on-site only),always
 Is using on for onsite a bad choice? the alternative is onsite instead of on.
+
+
+Andrew & Bredan decided on:
+
+--follow-frames never,frame-only,iframe-only,same-site,same-domain,always (default: same-domain)
+--follow-redirect never,http-only,meta-only,same-site,same-domain,always (default: always)
 
 
 ------------------------
