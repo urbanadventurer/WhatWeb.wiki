@@ -14,7 +14,7 @@ We've been tearing webpages apart and fingerprinting them piece by piece. We've 
 * always use an intuitive interface. never force a user to choose an option when a default is better. the following command must always work: ./whatweb slashdot.org
 * never take choices away from the user. each automatic decision should be a default for a configurable option. examples: follow redirects.
 * avoid premature over-engineering. do not implement core code to handle types of information that few plugins currently return. allow plugins to return the information in generic formats such as :string instead. wait until many plugins are returning the same type of information, such as operating system, filepaths, versions, or modules before considering how to solve this problem in the core. premature over-engineering is the type of error that kills a project.
-
+* When a solution to a problem is inelegant then do not implement it in WhatWeb. Instead continue to meditate on the problem for as long as required. If you need a fast solution then hack up your own version of WhatWeb and do not introduce the patch into the core, I have done this many times.
 
 
 
@@ -160,15 +160,15 @@ bcoles: Using HTTP authorization for WWW-Authenticate would be nice for fingerpr
 
 ------------------------
 
-### Perhaps escape `[ ]` brackets in output?
+### Perhaps escape `[ ]` brackets in output? (Solved)
 
 For example, `<title>SMC[231] Console</title>` would currently return `Title[SMC[231] Console]` but perhaps the `[ ]` should be escaped with backslashes or URL encoded `Title[SMC%5B231%5D Console]`
 
-Andrew: The URL encoded version is much easier to deal with than backslashes. In fact I just implemented it.
+Andrew: The solution is to use the URL encoded version of the square brackets and all characters with an ASCII code of 1 to 31. This fixes output problems too.
 
 ------------------------
 
-### Should :text=> matches be case insensitive?
+### Should :text=> matches be case insensitive? (Solved)
 
 bcoles: Case insensitive matches are currently done with regex. Regex matches are slower than text matches, however making text matches case insensitive would require changing many of the text matches to regex. Text matches are case sensitive for this reason.
 
