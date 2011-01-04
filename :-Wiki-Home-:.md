@@ -76,6 +76,8 @@ News
 
 **June 2010**
 
+* `Project milestone : 100 plugins!`
+
 * [[WhatWeb 0.4.4 released on 29th June 2010|http://www.morningstarsecurity.com/downloads/whatweb-0.4.4.tar.gz]].
 
 **May 2010**
