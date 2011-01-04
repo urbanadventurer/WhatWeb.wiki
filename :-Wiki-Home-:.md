@@ -48,30 +48,30 @@ News
 
 **November 2010**
 
-WhatWeb's first birthday! One year since WhatWeb 0.3 was released on November 2nd 2009 at Kiwicon III.
+* WhatWeb's first birthday! One year since WhatWeb 0.3 was released on November 2nd 2009 at Kiwicon III.
 
-WhatWeb has been integrated into [[BackBox|http://twitter.com/backboxlinux/status/3858305776623616]].
+* [[WhatWeb has been integrated into BackBox|http://twitter.com/backboxlinux/status/3858305776623616]].
 
-[[Andrew Horton|http://github.com/urbanadventurer]] and Patrick Thomas are using two recently developed tools ([[WhatWeb|http://www.morningstarsecurity.com/research/whatweb/]] by Andrew and [[BlindElephant|http://blindelephant.sourceforge.net/]] by Patrick) to update the global vulnerability census for 2010, discovering un-patched and vulnerable devices and applications across a sample of 2 million hosts for their speech [[How Does Your Gut Stack Up|https://kiwicon.org/the-con/talks/#e32]] at [[Kiwicon 2010|https://kiwicon.org/the-con/talks/]].
+* [[Andrew Horton|http://github.com/urbanadventurer]] and Patrick Thomas are using two recently developed tools ([[WhatWeb|http://www.morningstarsecurity.com/research/whatweb/]] by Andrew and [[BlindElephant|http://blindelephant.sourceforge.net/]] by Patrick) to update the global vulnerability census for 2010, discovering un-patched and vulnerable devices and applications across a sample of 2 million hosts for their speech [[How Does Your Gut Stack Up|https://kiwicon.org/the-con/talks/#e32]] at [[Kiwicon 2010|https://kiwicon.org/the-con/talks/]].
 
 **October 2010**
 
-`Project milestone : 500 plugins!`
+* `Project milestone : 500 plugins!`
 
 **September 2010**
 
-[[WhatWeb has been integrated into Backtrack|http://www.backtrack-linux.org/forums/tool-requests/2582-whatweb-website-fingerprinting.html]].
+* [[WhatWeb has been integrated into Backtrack|http://www.backtrack-linux.org/forums/tool-requests/2582-whatweb-website-fingerprinting.html]].
 
 **August 2010**
 
-[[WhatWeb has been integrated into Pentoo|https://www.pentoo.ch/pentoo/browser/portage/trunk/net-analyzer/whatweb?rev=1701]].
+* [[WhatWeb has been integrated into Pentoo|https://www.pentoo.ch/pentoo/browser/portage/trunk/net-analyzer/whatweb?rev=1701]].
 
-WhatWeb 0.4.5 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during August 2010.
+* WhatWeb 0.4.5 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during August 2010.
 
 **July 2010**
 
-WhatWeb 0.4.4 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during July 2010.
+* WhatWeb 0.4.4 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during July 2010.
 
 **March 2010**
 
-A [[Snort IDS rule for WhatWeb|http://article.gmane.org/gmane.comp.security.ids.snort.emerging-sigs/4262/match=whatweb]] has been created. It only matches based on User-Agent so avoiding snort is as easy as using the -U or --user-agent command line option.
+* A [[Snort IDS rule for WhatWeb|http://article.gmane.org/gmane.comp.security.ids.snort.emerging-sigs/4262/match=whatweb]] has been created. It only matches based on User-Agent so avoiding snort is as easy as using the -U or --user-agent command line option.
