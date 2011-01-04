@@ -145,9 +145,10 @@ Andrew: this can be configured with  --follow-frames  off,on(on-site only),alway
 Is using on for onsite a bad choice? the alternative is onsite instead of on.
 
 
-Andrew & Bredan decided on:
-
 --follow-frames never,frame-only,iframe-only,same-site,same-domain,always (default: same-domain)
+
+** Follow Redirect
+
 --follow-redirect never,http-only,meta-only,same-site,same-domain,always (default: always)
 
 
