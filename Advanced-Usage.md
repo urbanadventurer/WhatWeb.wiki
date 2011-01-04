@@ -3,6 +3,21 @@ While WhatWeb is primarily a website fingerprinter it can also be used for spide
 Advanced Options
 ------------------------
 
+**Plugin Selection**
+
+Plugins can be selected by directories, files or plugin names as a comma delimited list with the `-p` or `--plugin` command line option.
+
+Each list item may have a modifier: `+` adds to the full set, `-` removes from the fullset and no modifier overrides the defaults.
+
+Examples :
+
+* --plugins +plugins-disabled,-foobar
+* --plugins +/tmp/moo.rb
+* --plugins foobar (only select foobar)
+* -p title,md5,+./plugins-disabled/
+* -p ./plugins-disabled,-md5
+
+
 **IDS Evasion**
 
 WhatWeb features `--wait` and `--max-threads` commands.
@@ -80,18 +95,29 @@ WhatWeb automatically extracts the following types of data:
 WhatWeb automatically extracts subdomains however you can load the Subdomains plugin specifically for grabbing subdomains.
 
 ```bash
-$ ./whatweb -a 1 -p Subdomains google.com
+$ ./whatweb -a 1 -p ./plugins-disabled/subdomains.rb google.com
 http://google.com [301] Subdomains[www]
 http://www.google.com/ [200] Subdomains[www,video,maps,news,mail]
 ```
 OR
 ```bash
-.$ /whatweb -a 1 -p Subdomains --color never google.com | cut -d"[" -f3- | cut -d"]" -f1 | tr ',' '\n' | sort -u
+.$ /whatweb -a 1 -p ./plugins-disabled/subdomains.rb --color never google.com | cut -d"[" -f3- | cut -d"]" -f1 | tr ',' '\n' | sort -u
 mail
 maps
 news
 video
 www
+```
+
+Logging
+------------------------------
+
+**Logging to MongoDB**
+
+You need the Charset plugin which requires the gem 'rchardet' for proper operation. Be warned, this eats CPU which is why it is in the plugins-disabled folder.
+
+```bash
+$ ./whatweb -a 1 example.com --log-mongo scan
 ```
 
 
@@ -169,8 +195,4 @@ $ echo "vuln.php?param1=<script>alert(1)</script>,vuln.php?param2=<script>alert(
 ```
 
 If the Vulnerable-To-XSS plugin is returned then the system is vulnerable to XSS.
-
-**Logging to MongoDB**
-
-You need the Charset plugin which requires the gem 'rchardet' for proper operation. Be warned, this eats CPU which is why it is in the plugins-disabled folder.
 
