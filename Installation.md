@@ -13,7 +13,7 @@ Source Archive
 * [[WhatWeb 0.4.2|http://www.morningstarsecurity.com/downloads/whatweb-0.4.2.tar.gz]] - 30th April 2010
 * [[WhatWeb 0.4.1|http://www.morningstarsecurity.com/downloads/whatweb-0.4.1.tar.gz]] - 28th March 2010
 * [[WhatWeb 0.4|http://www.morningstarsecurity.com/downloads/whatweb-0.4.tar.gz]] - 14th March 2010
-* [[WhatWeb 0.3|http://www.morningstarsecurity.com/downloads/whatweb-0.3.tar.gz]] - 1st December 2009
+* [[WhatWeb 0.3|http://www.morningstarsecurity.com/downloads/whatweb-0.3.tar.gz]] - 2nd November 2009
 
 Packages
 -------------------
