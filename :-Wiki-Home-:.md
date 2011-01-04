@@ -68,10 +68,32 @@ News
 
 * WhatWeb 0.4.5 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during August 2010.
 
+* [[WhatWeb 0.4.5 released on August 17th 2010|http://www.morningstarsecurity.com/downloads/whatweb-0.4.5.tar.gz]].
+
 **July 2010**
 
 * WhatWeb 0.4.4 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during July 2010.
 
+**June 2010**
+
+* [[WhatWeb 0.4.4 released on 29th June 2010|http://www.morningstarsecurity.com/downloads/whatweb-0.4.4.tar.gz]].
+
+**May 2010**
+
+* [[WhatWeb 0.4.3 released on 24th May 2010|http://www.morningstarsecurity.com/downloads/whatweb-0.4.3.tar.gz]]. 
+
+**April 2010**
+
+* [[WhatWeb 0.4.2 released on 30th April 2010|http://www.morningstarsecurity.com/downloads/whatweb-0.4.2.tar.gz]]. 
+
 **March 2010**
 
+* [[WhatWeb 0.4.1 released on 28th March 2010|http://www.morningstarsecurity.com/downloads/whatweb-0.4.1.tar.gz]].
+
+* [[WhatWeb 0.4 released on 14th March 2010|http://www.morningstarsecurity.com/downloads/whatweb-0.4.tar.gz]].
+
 * A [[Snort IDS rule for WhatWeb|http://article.gmane.org/gmane.comp.security.ids.snort.emerging-sigs/4262/match=whatweb]] has been created. It only matches based on User-Agent so avoiding snort is as easy as using the -U or --user-agent command line option.
+
+**November 2009**
+
+* [[WhatWeb 0.3 released on 2nd November 2009|http://www.morningstarsecurity.com/downloads/whatweb-0.3.tar.gz]].
