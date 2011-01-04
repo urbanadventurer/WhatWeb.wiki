@@ -120,6 +120,12 @@ Users can just grep for 200 or -v 404
 
 Many websites still use frames on intro pages. A --follow-frames option would allow WhatWeb to grab these URLs instead of being stuck trying to fingerprint a HTML frameset.
 
+Should frames be followed by default?
+Should following off-site frames be ignored or be a configurable option?
+Andrew: this can be configured with  --follow-frames  off,on(on-site only),always
+Is using on for onsite a bad choice? the alternative is onsite instead of on.
+
+
 ------------------------
 ### How to scan websites that need authentication?
 
