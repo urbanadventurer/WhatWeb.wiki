@@ -8,7 +8,7 @@ Known issues or bugs.
 * The MD5 hashing algorithm is used not for it's security but for it's speed as a hashing algorithm especially compared to SHA1
 * Redirects without valid certificates return `ERROR: EOF error end of file reached`
 * Abnormal HTTP headers abort the request, ie.Shoutcast Administrator ( "ICY 200 OK"  "ICY 400 Server Full" )
-* [[Plugins containing special UTF-8 characters fail if used with Ruby 1.9|https://github.com/urbanadventurer/WhatWeb/issues#issue/31]]. WhatWeb currently ignores plugins which are incompatible with Ruby 1.9 when Ruby 1.9 is used.
+* Ruby 1.9 is not supported.
 
 **Libraries**
 
