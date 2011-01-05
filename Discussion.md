@@ -9,7 +9,7 @@ Things have been going well. WhatWeb 0.4.5 is a good, stable tool and has earned
 We've been tearing webpages apart and fingerprinting them piece by piece. We've built plugins for many web applications, client side libraries and HTML elements, but now we have a few important issues to consider regarding WhatWeb's direction.
 
 
-### Design Philosophy
+**Design Philosophy**
 
 * always use an intuitive interface. never force a user to choose an option when a default is better. the following command must always work: ./whatweb slashdot.org
 * never take choices away from the user. each automatic decision should be a default for a configurable option. examples: follow redirects.
@@ -56,6 +56,7 @@ Alternatively you could suppress these plugins from the `--log-brief` mode but s
 For now most of these plugins are in the "plugins-disabled" directory.
 
 Another alternative solution is a new output format combined with plugin categories.
+
 ------------------------
 
 ### Categories
@@ -117,13 +118,33 @@ Some problems are:
 
 Some notes are: The Analytics category could be included in JS but it's better to have it's own category.
 
-## How should categories for plugins be defined?
+
+**How should categories for plugins be defined?**
 
 * option 1) define the category within the plugin's file
 * option 2) define the category by the directory it is within
 * option 3) a list of tags within the plugin file
 
 option 2 works well for multiple categories when used with symlinks.
+
+
+**Categorization Trial**
+
+bcoles: I've trialled categorizing the plugins to determine the easiest way to implement directory based categorization. I know I've dropped a few plugins in the wrong directories. If you want to meticulously re-categorize 500+ plugins then be my guest. Here's what I came up with : [[http://whatweb.net/plugins-categorized.zip]]
+
+Issues I faced while categorizing :
+
+* About 50 plugins (~10%) are in ./plugins/misc category
+
+* Should proxy servers go under ./plugins/misc or ./plugins/server? Should HTTP and Proxy servers be in separate directories?
+
+* ./plugins/vendor could perhaps be split into ./plugins/hosting and ./plugins/third-party, however ./plugins/client-side libraries are often third-party resources as well.
+
+* ./plugins/web-app is rather vague as a category. About 400 (~60%) plugins are in this category. Splitting this category results in duplication of content which is probably best solved with symlinks?
+
+* Do we need sub categories? Do we need more categories? Is that over specializing (I think it would be)?
+
+* Indecision - For example, where does WebDAV belong?
 
 
 ------------------------
