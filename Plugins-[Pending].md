@@ -8,7 +8,6 @@ Aung Khant (yehgdotnet)
 
 * Localization (detects language, charset, country)
 * lifetype
-* WWW-Authenticate [ to be upgraded - http://www.shodanhq.com/?q=upgrade%3A ]
 * X-XSS-Protection 
 * TP-Link router
 * 2Wire router
