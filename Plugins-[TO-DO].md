@@ -232,7 +232,7 @@ end
 
 The Danish Interpretation Systems (DIS) CU 6005 Central Unit is a powerful microprocessor based control unit designed for the DIS DCS 6000 system. Only one DIS CU 6005 is needed for control of all types of conference units. 
 
-* # 3 results for "dis cu" ext:cfg password @ 2010-09-04
+* 3 results for "dis cu" ext:cfg password @ 2010-09-04
 * 67.217.38.2/attachments/svc/documents/1257915636218.Hub.cfg
 * 67.217.38.2/attachments/svc/documents/1257915666218.spoke1.cfg
 * 67.217.38.2/attachments/svc/documents/1257915687093.spoke2.cfg
@@ -288,10 +288,10 @@ See [[ShodanHQ|http://www.shodanhq.com/?q=server%3A]] and [[http-stats.com|http:
 
 Separate plugins for ease of maintainability and cleaner output.
 
-              - Analytics ( Yahoo ..)
-              - CaptCha (Recaptcha, ..etc)
-              - Video Players (Youtube, Vimeo, ...etc)
-              - Widgets (addthis,..etc)
+* Analytics ( Yahoo ..)
+* CaptCha (Recaptcha, ..etc)
+* Video Players (Youtube, Vimeo, ...etc)
+* Widgets (addthis,..etc)
 
 
 **Favicon Hashes**
