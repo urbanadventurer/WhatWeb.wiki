@@ -32,6 +32,7 @@ These applications are currently allocated for fingerprinting and plugin develop
               - scanner_traces ( find 32 characters in /scan.txt, /zerodayscan.txt  to see if web site webmaster has used online web scanners)
               - cross-domain (search <allow-access-from domain="*"/> in /crossdomain.xml)
               - WWW-Authenticate [ to be upgraded - http://www.shodanhq.com/?q=upgrade%3A ]
+              - X-XSS-Protection 
 
 ```ruby
               # Servlet-Engine
@@ -366,7 +367,7 @@ A plugin needs to be written for each one of these apps. Most require additional
 
 These hashes are from [[http://seclists.org/pen-test/2006/Jan/att-210/cookie_fingerprinting.txt|http://seclists.org/pen-test/2006/Jan/att-210/cookie_fingerprinting.txt]]
 
-A plugin needs to be written for each one of these apps. Most require additional research however in some cases a plugin already exists and just needs to be updated with the md5 hash.
+A plugin needs to be written for each one of these apps. Most require additional research however in some cases a plugin already exists and just needs to be updated with regex for the cookie.
 
 ```ruby
 
