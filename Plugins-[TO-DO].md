@@ -18,62 +18,60 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** yehgdotnet **
 
-              - [[Symfony|http://www.symfony-project.org/]]
-              - [[Swiftlet|http://swiftlet.org/]]
-              - [[Helma|http://helma.org/]] (eg, www.pcapr.com)
-              - [[Obcommerce|http://www.obcommerce.org/]]
-              - [[vTigerCRM|http://www.vtigercrm.com/]]
-              - Microsoft Outlook Web Access
-              - Microsoft Commerce Server
-              - LASAWEB
-              - [[evercookie|http://samy.pl/evercookie/]]
-              - Proxy-Authenticate
-              - cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
-              - scanner_traces ( find 32 characters in /scan.txt, /zerodayscan.txt  to see if web site webmaster has used online web scanners)
-              - cross-domain (search <allow-access-from domain="*"/> in /crossdomain.xml)
-              - WWW-Authenticate [ to be upgraded - http://www.shodanhq.com/?q=upgrade%3A ]
-              - X-XSS-Protection 
+* [[Symfony|http://www.symfony-project.org/]]
+* [[Swiftlet|http://swiftlet.org/]]
+* [[Helma|http://helma.org/]] (eg, www.pcapr.com)
+* [[Obcommerce|http://www.obcommerce.org/]]
+* [[vTigerCRM|http://www.vtigercrm.com/]]
+* Microsoft Outlook Web Access
+* LASAWEB
+* [[evercookie|http://samy.pl/evercookie/]]
+* Proxy-Authenticate
+* cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
+* scanner_traces ( find 32 characters in /scan.txt, /zerodayscan.txt  to see if web site webmaster has used online web scanners)
+* cross-domain (search <allow-access-from domain="*"/> in /crossdomain.xml)
+* WWW-Authenticate [ to be upgraded - http://www.shodanhq.com/?q=upgrade%3A ]
+* X-XSS-Protection 
+* Hacker Safe Scans
+  * Identify and differentiate 3rd party hacker safe scan traces and logos
+  * 6 Google results for "this website is hacker safe"
+    * Beyond Security
+    * IIScan
+    * Mcfee
+    * WebSafe Shield
+    * TRUSTe
+    * TRUST Guard     
+    * SafeTested
 
 ```ruby
-              # Servlet-Engine
-                  def passive
-                      m=[]
+# Hacker Safe  [[Example URL|http://www.nonijuice.us/cart/tahitian-noni-original.htm]]
+  { :url=>"/images/hackersafe.gif", :md5=>"e9bb07c576dc473f2f120d600b410562" },
+  { :url=>"/hackersafe.gif", :md5=>"e9bb07c576dc473f2f120d600b410562" },
+  { :url=>"/images/hacker_safe.gif", :md5=>"ac092240ec08923021b21189991e3741" },
+  { :url=>"/hacker_safe.gif", :md5=>"ac092240ec08923021b21189991e3741" },
 
-                      # X-Powered-By # ServletExec
-                      m << { :version=>@meta["x-powered-by"].scan(/ServletExec\/([\d\.]+)/) } if @meta["x-powered-by"] =~ /ServletExec\/([\d\.]+)/
-                      # X-Powered-By # Servlet
-                      m << { :string=>"Servlet/"+@meta["x-powered-by"].scan(/Servlet\/([\d\.]+)/) } if @meta["x-powered-by"] =~ /Servlet\/([\d\.]+)/
-                      # X-Powered-By # JSP
-                      m << { :string=>"JSP/"+@meta["x-powered-by"].scan(/JSP\/([\d\.]+)/) } if @meta["x-powered-by"] =~ /JSP\/([\d\.]+)/
-
-                      m
-
-                  end
+# Comodo  [[Example URL|http://www.nonijuice.us/cart/tahitian-noni-original.htm]]
+  { :url=>"/images/secure_site.gif", :md5=>"ca98e22a0d22e7ee4bd0263db703cd38" },
+  { :url=>"/secure_site.gif", :md5=>"ca98e22a0d22e7ee4bd0263db703cd38" },
 ```
 
-              - Hacker Safe Scans
-                            - Identify and differentiate 3rd party hacker safe scan traces and logos
-                                      # 6 results for "this website is hacker safe"
-                                      - Beyond Security
-                                      - IIScan
-                                      - Mcfee
-                                      - WebSafe Shield
-                                      - BBB
-                                      - TRUSTe
-                                      - TRUST Guard     
-                                      - SafeTested
-                                      - TO_ADD
 ```ruby
-                                      # Hacker Safe  [[Example URL|http://www.nonijuice.us/cart/tahitian-noni-original.htm]]
-                                                { :url=>"/images/hackersafe.gif", :md5=>"e9bb07c576dc473f2f120d600b410562" },
-                                                { :url=>"/hackersafe.gif", :md5=>"e9bb07c576dc473f2f120d600b410562" },
-                                                { :url=>"/images/hacker_safe.gif", :md5=>"ac092240ec08923021b21189991e3741" },
-                                                { :url=>"/hacker_safe.gif", :md5=>"ac092240ec08923021b21189991e3741" },
+# Servlet-Engine
+def passive
+m=[]
 
-                                      # Comodo  [[Example URL|http://www.nonijuice.us/cart/tahitian-noni-original.htm]]
-                                                { :url=>"/images/secure_site.gif", :md5=>"ca98e22a0d22e7ee4bd0263db703cd38" },
-                                                { :url=>"/secure_site.gif", :md5=>"ca98e22a0d22e7ee4bd0263db703cd38" },
+# X-Powered-By # ServletExec
+m << { :version=>@meta["x-powered-by"].scan(/ServletExec\/([\d\.]+)/) } if @meta["x-powered-by"] =~ /ServletExec\/([\d\.]+)/
+# X-Powered-By # Servlet
+m << { :string=>"Servlet/"+@meta["x-powered-by"].scan(/Servlet\/([\d\.]+)/) } if @meta["x-powered-by"] =~ /Servlet\/([\d\.]+)/
+# X-Powered-By # JSP
+m << { :string=>"JSP/"+@meta["x-powered-by"].scan(/JSP\/([\d\.]+)/) } if @meta["x-powered-by"] =~ /JSP\/([\d\.]+)/
+
+m
+
+end
 ```
+
 
 ** bcoles **
 
