@@ -8,7 +8,6 @@ Aung Khant (yehgdotnet)
 
 * Localization (detects language, charset, country)
 * lifetype
-* X-XSS-Protection 
 * TP-Link router
 * 2Wire router
 * Fortinet firewall
