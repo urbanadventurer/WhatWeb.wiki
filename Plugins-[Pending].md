@@ -13,16 +13,3 @@ Aung Khant (yehgdotnet)
 * Fortinet firewall
 
 [[Feel free to try these plugins and submit suggestions/fixes|http://github.com/yehgdotnet/whatweb-plugins]].
-
-
-Brendan Coles (bcoles)
--------------
-
-* N/A
-
-
-Andrew Horton (urbanadventurer)
--------------
-
-* N/A
-
