@@ -23,13 +23,15 @@ These applications are currently allocated for fingerprinting and plugin develop
               - [[Helma|http://helma.org/]] (eg, www.pcapr.com)
               - [[Obcommerce|http://www.obcommerce.org/]]
               - [[vTigerCRM|http://www.vtigercrm.com/]]
-              - Microsoft Servers (Outlook Web Access,Commerce Server)
+              - Microsoft Outlook Web Access
+              - Microsoft Commerce Server
               - LASAWEB
               - [[evercookie|http://samy.pl/evercookie/]]
               - Proxy-Authenticate
               - cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
               - scanner_traces ( find 32 characters in /scan.txt, /zerodayscan.txt  to see if web site webmaster has used online web scanners)
               - cross-domain (search <allow-access-from domain="*"/> in /crossdomain.xml)
+              - WWW-Authenticate [ to be upgraded - http://www.shodanhq.com/?q=upgrade%3A ]
 
 ```ruby
               # Servlet-Engine
@@ -89,7 +91,7 @@ ____________________________________________________
 
 ### Unallocated
 
-No-one is currently assigned to write plugins for these apps. Developers who are new to WhatWeb can start from this list.
+No-one is currently assigned to write these plugins.
 
 
 **Web Applications**
@@ -297,7 +299,7 @@ Separate plugins for ease of maintainability and cleaner output.
 
 These hashes are from the [[OWASP Favicon Database Project|http://www.owasp.org/index.php/Category:OWASP_Favicon_Database_Project]]
 
-A plugin needs to be written for each one of these apps. In some cases a plugin already exists and just needs to be updated with the md5 hash.
+A plugin needs to be written for each one of these apps. Most require additional research however in some cases a plugin already exists and just needs to be updated with the md5 hash.
 
 ```ruby
 # penguin
@@ -364,8 +366,7 @@ A plugin needs to be written for each one of these apps. In some cases a plugin 
 
 These hashes are from [[http://seclists.org/pen-test/2006/Jan/att-210/cookie_fingerprinting.txt|http://seclists.org/pen-test/2006/Jan/att-210/cookie_fingerprinting.txt]]
 
-A plugin needs to be written for each one of these apps. In some cases a plugin already exists and just needs to be updated with the md5 hash.
-
+A plugin needs to be written for each one of these apps. Most require additional research however in some cases a plugin already exists and just needs to be updated with the md5 hash.
 
 ```ruby
 
