@@ -29,7 +29,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 * Proxy-Authenticate
 * cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
 * scanner_traces ( find 32 characters in /scan.txt, /zerodayscan.txt  to see if web site webmaster has used online web scanners)
-* cross-domain (search <allow-access-from domain="*"/> in /crossdomain.xml)
 * WWW-Authenticate [ to be upgraded - http://www.shodanhq.com/?q=upgrade%3A ]
 * Hacker Safe Scans
   * Identify and differentiate 3rd party hacker safe scan traces and logos
@@ -278,7 +277,7 @@ end
 
 **Web Servers**
 
-From `server:` HTTP header. Separate plugins for ease of maintainability and cleaner output. Plugins for some HTTP Servers have already been written.
+From `server:` HTTP header. Separate plugins for ease of maintainability and cleaner output. Plugins for some HTTP servers have already been written.
 
 See [[ShodanHQ|http://www.shodanhq.com/?q=server%3A]] and [[http-stats.com|http://www.http-stats.com/Web-Server-Software-Full]] for examples.
 
