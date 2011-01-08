@@ -31,7 +31,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 * scanner_traces ( find 32 characters in /scan.txt, /zerodayscan.txt  to see if web site webmaster has used online web scanners)
 * cross-domain (search <allow-access-from domain="*"/> in /crossdomain.xml)
 * WWW-Authenticate [ to be upgraded - http://www.shodanhq.com/?q=upgrade%3A ]
-* X-XSS-Protection 
 * Hacker Safe Scans
   * Identify and differentiate 3rd party hacker safe scan traces and logos
   * 6 Google results for "this website is hacker safe"
