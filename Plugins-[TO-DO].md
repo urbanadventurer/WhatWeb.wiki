@@ -26,7 +26,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 * Microsoft Outlook Web Access
 * LASAWEB
 * [[evercookie|http://samy.pl/evercookie/]]
-* Proxy-Authenticate
 * cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
 * scanner_traces ( find 32 characters in /scan.txt, /zerodayscan.txt  to see if web site webmaster has used online web scanners)
 * WWW-Authenticate [ to be upgraded - http://www.shodanhq.com/?q=upgrade%3A ]
