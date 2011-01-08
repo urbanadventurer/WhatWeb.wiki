@@ -196,3 +196,4 @@ $ echo "vuln.php?param1=<script>alert(1)</script>,vuln.php?param2=<script>alert(
 
 If the Vulnerable-To-XSS plugin is returned then the system is vulnerable to XSS.
 
+WhatWeb will automatically retrieve the values for `X-XSS-Protection` and `X-Frame-Options` from the HTTP header if present.
