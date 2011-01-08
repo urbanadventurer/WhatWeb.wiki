@@ -149,7 +149,6 @@ Mostly from bugtraq / full-disclosure and exploit-db. Go Go Go. X1
 * PHPKit
 * [[Pulse CMS|http://pulsecms.com/demo/]]
 * [[Pub-Me CMS|http://www.pub-me.com/]]
-* RapidLeech Scripts
 * [[Ronny CMS|http://www.ronny-cms.ru/]]
 * [[RoSPORA|http://code.google.com/p/rospora/]]
 * [[Simpli Easy (AFC Simple) Newsletter|http://scubadivingcalculators.com/simpli-easy-newsletter.php]]
@@ -215,19 +214,6 @@ end
 
 **Hardware - Routers**
 
-```ruby
-
-# These device model fingerprints require md5 hashes as the file path is not unique:
-
-{ :model=>'Sitecom WL114', :status=>200, :url=>'/slogo.gif', :certainty=>75 },
-
-{ :model=>'SMC 7004ABR', :status=>200, :url=>'/images/logo.gif', :certainty=>75 },
-
-{ :model=>'Vigor 2600V', :status=>200, :url=>'/images/logo1.jpg', :certainty=>75 },
-
-{ :model=>'Cisco 2600', :status=>200, :url=>'/images/logo.png', :certainty=>75 }
-```
-
 The Danish Interpretation Systems (DIS) CU 6005 Central Unit is a powerful microprocessor based control unit designed for the DIS DCS 6000 system. Only one DIS CU 6005 is needed for control of all types of conference units. 
 
 * 3 results for "dis cu" ext:cfg password @ 2010-09-04
@@ -242,37 +228,6 @@ More config files at the URLs listed below. Aruba and Nortel plugins have been w
 * [[http://www.opus1.com/nac/lv07configs/|http://www.opus1.com/nac/lv07configs/]]
 * [[http://www.opus1.com/nac/lv08configs/|http://www.opus1.com/nac/lv08configs/]]
 * [[http://www.opus1.com/nac/ny06configs/|http://www.opus1.com/nac/ny06configs/]]
-
-
-```ruby
-# 3361 ShodanHQ results for Server: RomPager WWW-Authenticate: Basic realm="Default Admin.= admin/admin"
-# ADSL2+ Router
-# Find model info: /status/status_deviceinfo.htm
-
-examples %w|
-41.236.245.26
-80.179.16.172
-212.143.118.102
-87.70.164.56
-151.21.112.241
-217.147.236.230
-94.183.122.207
-79.41.8.195
-85.211.68.166
-95.247.64.11
-|
-
-# Passive #
-def passive
-    m=[]
-
-    # HTTP Server and WWW Authenticate Realm
-    m << { :name=> "HTTP Server and WWW Authenticate Realm" } if @meta["www-authenticate"] =~ /Basic realm="Default Admin.= admin\/admin"/ and @meta["server"] =~ /RomPager/
-
-    m
-
-end
-```
 
 
 **Web Servers**
@@ -361,7 +316,7 @@ A plugin needs to be written for each one of these apps. Most require additional
 
 **Cookies**
 
-These hashes are from [[http://seclists.org/pen-test/2006/Jan/att-210/cookie_fingerprinting.txt|http://seclists.org/pen-test/2006/Jan/att-210/cookie_fingerprinting.txt]]
+These cookies are from [[http://seclists.org/pen-test/2006/Jan/att-210/cookie_fingerprinting.txt|http://seclists.org/pen-test/2006/Jan/att-210/cookie_fingerprinting.txt]]
 
 A plugin needs to be written for each one of these apps. Most require additional research however in some cases a plugin already exists and just needs to be updated with regex for the cookie.
 
