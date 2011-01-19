@@ -79,16 +79,47 @@ WhatWeb automatically extracts the following types of data:
 
 * Local file paths
 * Hostnames
-* Subdomains
 * Usernames
 * Passwords
 * E-mail addresses
 * Active modules for certain web apps/hardware
 * Active ports
-* Bot command and control servers details
 * URLs
 * and more . . .
 
+Checkout [[mysql-miner|https://gist.github.com/785786]] for a simple script to mine mysql details from google.
+
+There are several plugins which are kept in the `plugins-disabled` directory by default as their output is rather lengthy :
+
+* Subdomains
+* Meta-Keywords
+* (I)Frame source URL(s)
+* Script source URL(s)
+* Flash source URL(s)
+* RSS Feed source URL(s)
+* Shortcut-Icon
+* HTML Comments
+* Links
+* and more . . .
+
+To enable these plugins use the `+` modifier on the the `-p` argument, for example :
+
+```bash
+$ ./whatweb -a 1 -p +plugins-disabled example.com
+```
+
+WhatWeb also supports mining profile information from a number of social networks :
+
+* bebo
+* Facebook
+* Friendster
+* GitHub
+* hi5
+* Myspace
+* Netlog
+* SourceForge
+* Tagged
+* Windows-Live
 
 **Subdomain Discovery**
 
