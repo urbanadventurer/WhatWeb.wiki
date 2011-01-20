@@ -87,12 +87,16 @@ WhatWeb automatically extracts the following types of data:
 * URLs
 * and more . . .
 
-Checkout [[mysql-miner|https://gist.github.com/785786]] for a simple script to mine mysql details from google.
+A few bash scripts exist to automate some parts of the data mining process :
 
-There are several plugins which are kept in the `plugins-disabled` directory by default as their output is rather lengthy :
+* [[mysql-miner|https://gist.github.com/785786]] - a simple script to mine mysql details from Google.
+* [[htpasswd-miner|https://gist.github.com/788551]] - a simple script to mine .htpasswd details from Google.
+
+Several plugins which are stored in the `plugins-disabled` directory by default as their output is rather lengthy :
 
 * Subdomains
 * Meta-Keywords
+* Meta-Description
 * (I)Frame source URL(s)
 * Script source URL(s)
 * Flash source URL(s)
@@ -143,6 +147,16 @@ www
 Logging
 ------------------------------
 
+** Reporting **
+
+An XSL file titled `whatweb.xsl` is provided for pretty XML reporting. Simply choose the `--log-xml` command line option :
+
+```bash
+$ ./whatweb -a 1 example.com --log-xml scan.xml
+```
+
+Then open `scan.xml` from the current working directory in your favorite browser.
+
 **Logging to MongoDB**
 
 You need the Charset plugin which requires the gem 'rchardet' for proper operation. Be warned, this eats CPU which is why it is in the plugins-disabled folder.
@@ -150,7 +164,6 @@ You need the Charset plugin which requires the gem 'rchardet' for proper operati
 ```bash
 $ ./whatweb -a 1 example.com --log-mongo scan
 ```
-
 
 Vulnerability Scanning
 ------------------------------
