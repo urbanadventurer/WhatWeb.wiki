@@ -32,11 +32,12 @@ For a short guide to plugin development and a few tips and tricks read [[Writing
 * [[Plugin Development Tools|http://github.com/urbanadventurer/WhatWeb/tree/master/plugin-development/]]
 
 
-New Plugins
+Plugins
 -----------------------
 
-
 [[Plugins [Pending]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BPending%5D]]
+
+[[Plugins [To Update]|https://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTo-Update%5D]]
 
 [[Plugins [TO DO]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]]
 
