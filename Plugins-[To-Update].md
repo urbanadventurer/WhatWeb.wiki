@@ -1,7 +1,25 @@
+### Allocated
+
+These plugins are currently allocated for updating.
+
+* N/A
+____________________________________________________________________________
+
+### Unallocated
+
 These problems are currently unfixed.
 
 This is a whatweb error log from scanning much of the Alexa top million websites.
-I removed the following types of errors: "bad URI|Timed out exec|Socket error Hostname|Too many redirects|Connection reset by peer|No route to host|Connection refused"
+
+The following types of errors have been removed :
+
+* bad URI
+* Timed out exec
+* Socket error Hostname
+* Too many redirects
+* Connection reset by peer
+* No route to host
+* Connection refused
 
 The incidence of error messages is:
 
@@ -84,8 +102,9 @@ The incidence of error messages is:
 *      3  wrong number of arguments (0 for 1)ERROR
 ```
 
+**Broken HTTP Servers**
 
-The websites: firstcard.se and izo.cn caused many plugins to crash. For example:
+The websites `firstcard.se` and `izo.cn` cause many plugins to crash. For example:
 
 ```text
 ERROR: Plugin sX-Shop failed for http://firstcard.se. undefined method `include?' for nil:NilClass
@@ -100,7 +119,7 @@ ERROR: Plugin zFeeder failed for http://firstcard.se. undefined method `include?
 http://firstcard.se [204] probably 360-Web-Manager, Aardvark-Topsites-PHP, Cookies[LBSESSIONID], Country[SE], probably DUclassified, probably FluentNET, HTTPServer[WebLogic Server], IP[62.13.0.68], probably JGS-Portal, probably Liferay, maybe PHP-Link-Directory, probably PHP-Shell, probably PHPraid, maybe Squid-Web-Proxy-Cache, probably TCMS, probably Trac, UncommonHeaders[x-squid-error], VSNSLemon, Via-Proxy[1.0 cache-b2.nordea.net:9945 (squid)], probably WoW-Raid-Manager, probably boastMachine, probably phpFreeChat, probably phpPgAdmin, probably phpinfo, probably uPortal
 ```
 
-The plugins error because `firstcard.se:80` and `izo.cn:80` do not serve HTTP traffic - in fact it serves nothing at all :
+The plugins error because `firstcard.se:80` and `izo.cn:80` do not serve HTTP traffic - in fact the socket maintains the connection while serving nothing at all :
 
 ```text
 $ netcat firstcard.se 80
@@ -124,15 +143,20 @@ LOGIN
 ^C
 ```
 
-**So how do HTML elements get into the log file?**
+**HTML elements in the log file**
+
+So how do HTML elements get into the log file?
 
 Both of these example websites are currently fixed. More examples needed.
 
 Like this:
+
 ```text
 http://vesti.ru ERROR: wrong status line: "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">"
 ```
+
 and this:
+
 ```text
 http://ubi.com/US/ ERROR: bad URI(is not URI?): './default.aspx'>
 
@@ -246,4 +270,3 @@ ERROR: Plugin WordPress failed for http://www.letsmix.com/. the scheme http does
 ERROR: Plugin WordPress failed for http://www.voitureelectrique.net/. the scheme http does not accept registry part: 2708_voitureelectrique.cachecentric.net (or bad hostname?)
 ERROR: Plugin WordPress failed for http://www.fumed.com/. the scheme http does not accept registry part: 2708_0001.cachecentric.net (or bad hostname?)
 ```
-
