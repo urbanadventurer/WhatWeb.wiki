@@ -3,22 +3,6 @@ These problems are currently unfixed.
 This is a whatweb error log from scanning much of the Alexa top million websites.
 I removed the following types of errors: "bad URI|Timed out exec|Socket error Hostname|Too many redirects|Connection reset by peer|No route to host|Connection refused"
 
-The websites: firstcard.se and izo.cn caused many plugins to crash. For example:
-
-```text
-ERROR: Plugin sX-Shop failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin sabros.us failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin samPHPweb failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin syntaxCMS failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin vbPortal failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin webbackdoor failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin wpQuiz failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin xGB failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin zFeeder failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-http://firstcard.se [204] probably 360-Web-Manager, Aardvark-Topsites-PHP, Cookies[LBSESSIONID], Country[SE], probably DUclassified, probably FluentNET, HTTPServer[WebLogic Server], IP[62.13.0.68], probably JGS-Portal, probably Liferay, maybe PHP-Link-Directory, probably PHP-Shell, probably PHPraid, maybe Squid-Web-Proxy-Cache, probably TCMS, probably Trac, UncommonHeaders[x-squid-error], VSNSLemon, Via-Proxy[1.0 cache-b2.nordea.net:9945 (squid)], probably WoW-Raid-Manager, probably boastMachine, probably phpFreeChat, probably phpPgAdmin, probably phpinfo, probably uPortal
-```
-
-
 The incidence of error messages is:
 
 ```text
@@ -37,7 +21,6 @@ The incidence of error messages is:
 *    381  No route to host - connect(2)
 *    338  Timed out execution expiredhttp
 *    184  Logging failed.
-*     97 undefined method `[]' for nil
 *     88 
 *     60 <br><br><br><br>
 *     56 comparison of String with nil failed
@@ -101,7 +84,50 @@ The incidence of error messages is:
 *      3  wrong number of arguments (0 for 1)ERROR
 ```
 
-So how do HTML elements get into the log file?
+
+The websites: firstcard.se and izo.cn caused many plugins to crash. For example:
+
+```text
+ERROR: Plugin sX-Shop failed for http://firstcard.se. undefined method `include?' for nil:NilClass
+ERROR: Plugin sabros.us failed for http://firstcard.se. undefined method `include?' for nil:NilClass
+ERROR: Plugin samPHPweb failed for http://firstcard.se. undefined method `include?' for nil:NilClass
+ERROR: Plugin syntaxCMS failed for http://firstcard.se. undefined method `include?' for nil:NilClass
+ERROR: Plugin vbPortal failed for http://firstcard.se. undefined method `include?' for nil:NilClass
+ERROR: Plugin webbackdoor failed for http://firstcard.se. undefined method `include?' for nil:NilClass
+ERROR: Plugin wpQuiz failed for http://firstcard.se. undefined method `include?' for nil:NilClass
+ERROR: Plugin xGB failed for http://firstcard.se. undefined method `include?' for nil:NilClass
+ERROR: Plugin zFeeder failed for http://firstcard.se. undefined method `include?' for nil:NilClass
+http://firstcard.se [204] probably 360-Web-Manager, Aardvark-Topsites-PHP, Cookies[LBSESSIONID], Country[SE], probably DUclassified, probably FluentNET, HTTPServer[WebLogic Server], IP[62.13.0.68], probably JGS-Portal, probably Liferay, maybe PHP-Link-Directory, probably PHP-Shell, probably PHPraid, maybe Squid-Web-Proxy-Cache, probably TCMS, probably Trac, UncommonHeaders[x-squid-error], VSNSLemon, Via-Proxy[1.0 cache-b2.nordea.net:9945 (squid)], probably WoW-Raid-Manager, probably boastMachine, probably phpFreeChat, probably phpPgAdmin, probably phpinfo, probably uPortal
+```
+
+The plugins error because `firstcard.se:80` and `izo.cn:80` do not serve HTTP traffic - in fact it serves nothing at all :
+
+```text
+$ netcat firstcard.se 80
+GET / HTTP/1.0
+
+
+USER * 0 :user
+
+HELO
+
+HELP
+
+?
+
+Q
+
+QUIT
+EXIT
+LOGIN
+
+^C
+```
+
+**So how do HTML elements get into the log file?**
+
+Both of these example websites are currently fixed. More examples needed.
+
 Like this:
 ```text
 http://vesti.ru ERROR: wrong status line: "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">"
@@ -119,6 +145,7 @@ http://ubi.com/US/ ERROR: bad URI(is not URI?): './default.aspx'>
 </html>
 ```
 
+**Plugin Errors**
 
 Here is a list of plugins and sites that cause them to crash for unknown reasons.
 
@@ -218,101 +245,5 @@ ERROR: Plugin WordPress failed for http://www.ce4arab.com/vba/. the scheme http 
 ERROR: Plugin WordPress failed for http://www.letsmix.com/. the scheme http does not accept registry part: toniumlive_letsmix_blog.s3.amazonaws.com (or bad hostname?)
 ERROR: Plugin WordPress failed for http://www.voitureelectrique.net/. the scheme http does not accept registry part: 2708_voitureelectrique.cachecentric.net (or bad hostname?)
 ERROR: Plugin WordPress failed for http://www.fumed.com/. the scheme http does not accept registry part: 2708_0001.cachecentric.net (or bad hostname?)
-ERROR: Plugin WWW-Authenticate failed for http://ilsole24ore.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for https://email.nohold.com/exchange. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://9w2000.cn. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://en-bank.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://205.209.140.195. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://ltxjob.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://jituanwang.net. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://sylvania.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://205.209.140.195/888.htm. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for https://www.teamcomcast.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://backview.net. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://sc126.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://jk51.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://fashaoxiang.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://geojit.net. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://xiazaiduo.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://health.gov.ir. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://3389hack.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://sapco.ir. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://collaborationhost.net. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://greengazette.co.za. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://cobramall.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://ftpgrupocanton.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://ftpgrupocanton.com/index.php. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://ftpgrupocanton.com/index.php. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://ftpgrupocanton.com/index.php. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://ftpgrupocanton.com/index.php. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://ftpgrupocanton.com/index.php. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://ftpgrupocanton.com/index.php. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://ftpgrupocanton.com/index.php. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://ftpgrupocanton.com/index.php. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://ftpgrupocanton.com/index.php. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://66460.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://mobilink.net. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://officialmerchshop.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://gymborebel.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://51ecshop.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for https://web.ttmail.com/epostayonetim. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://136z.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://217.219.123.43. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://xbjob.cn. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for https://www.remax.net/. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://liuxue.net. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://rss.game.tw. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://techlib.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://5maiya.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://gwynedd.gov.uk. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://casaminas.com.br. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://cals.nl. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://chinayz.org. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://topaff.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://028xinyi.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://loweconnect.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://lovepopbag.info. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://aliyeee.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://sageminderdemo.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://eurasianhub.org. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://cadopolis.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://bwatchnetworks.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://210.82.53.46. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://imissyoudear.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://artwe.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://213.190.195.41. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://ordercontrol.net. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://diqiye.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for https://mail.sisohamilton.org/owa. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://119.161.149.220. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://tntpostkantoorzoeker.nl. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for https://myfairmont.com/. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://77xianhua.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://iiisci.org. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://mssinergija.net. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://shuijingzhilian.com.cn. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://pay-intelligent.de. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://247driversafety.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://comparateur-automobiles.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://notaris.nl. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://smart.net.ph/corporate. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://idepa.es. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://demo.vanir.com/Home.aspx. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://lsfyw.net. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://cmfutxt.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://fantasyfootballdraft.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://onix.co.jp. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://netput2100.familydoctor.com.cn/~channel. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://yhwl.net.cn. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://58.61.37.48. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://promoopcion.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://colorweekly.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://221.199.150.103. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://emit.biz. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for https://britishlegion.org.uk/. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://gghappy.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://fuermosi.cn. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://gograph.com. undefined method `[]' for nil:NilClass
-ERROR: Plugin WWW-Authenticate failed for http://mi-cang.com. undefined method `[]' for nil:NilClass
 ```
 
