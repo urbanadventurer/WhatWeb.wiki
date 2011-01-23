@@ -28,7 +28,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 * [[evercookie|http://samy.pl/evercookie/]]
 * cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
 * scanner_traces ( find 32 characters in /scan.txt, /zerodayscan.txt  to see if web site webmaster has used online web scanners)
-* WWW-Authenticate [ to be upgraded - http://www.shodanhq.com/?q=upgrade%3A ]
 * Juniper Networks Application Acceleration Platform  via (rl-sticky-key and Via header)
 * Hacker Safe Scans
   * Identify and differentiate 3rd party hacker safe scan traces and logos
