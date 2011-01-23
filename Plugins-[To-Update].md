@@ -2,12 +2,19 @@
 
 These plugins are currently allocated for updating.
 
-* N/A
+** yehgdotnet **
+
+* WWW-Authenticate [ to be upgraded - http://www.shodanhq.com/?q=upgrade%3A ]
+
 ____________________________________________________________________________
 
 ### Unallocated
 
-These problems are currently unfixed.
+These problems have not yet been allocated to a developer to be resolved.
+
+____________________________________________________________________________
+
+### Plugin Errors and Crashes
 
 This is a whatweb error log from scanning much of the Alexa top million websites.
 
