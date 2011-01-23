@@ -91,6 +91,7 @@ A few bash scripts exist to automate some parts of the data mining process :
 
 * [[mysql-miner|https://gist.github.com/785786]] - a simple script to mine mysql details from Google.
 * [[htpasswd-miner|https://gist.github.com/788551]] - a simple script to mine .htpasswd details from Google.
+* [[phpinfo-miner|https://gist.github.com/791666]] - a simple script to mine phpinfo() details from Google.
 
 Several plugins which are stored in the `plugins-disabled` directory by default as their output is rather lengthy :
 
@@ -161,8 +162,10 @@ Then open `scan.xml` from the current working directory in your favorite browser
 
 You need the Charset plugin which requires the gem 'rchardet' for proper operation. Be warned, this eats CPU which is why it is in the plugins-disabled folder.
 
+By default MongoDB is only accessible to localhost. Each database has many collections. Each collection has many documents (records).
+
 ```bash
-$ ./whatweb -a 1 example.com --log-mongo scan
+$ ./whatweb -a 1 example.com --log-mongo-host localhost --log-mongo-database scanning --log-mongo-collection australia
 ```
 
 Vulnerability Scanning
