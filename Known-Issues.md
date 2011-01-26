@@ -4,11 +4,13 @@ Known issues or bugs.
 **WhatWeb**
 
 * Don't use aggressive modes with website spidering as it will repeat the tests and URL requests.
-* :regexp matches are case sensitive, you can make then case insensitive by appending `i`, eg. `/foobar/i` will match FOObar
+* :regexp matches are case sensitive, you can make then case insensitive by appending `i`, eg. `/foobar/i` will match `FOObar`
 * The MD5 hashing algorithm is used not for it's security but for it's speed as a hashing algorithm especially compared to SHA1
 * Redirects without valid certificates return `ERROR: EOF error end of file reached`
-* Abnormal HTTP headers abort the request, ie.Shoutcast Administrator ( "ICY 200 OK"  "ICY 400 Server Full" )
-* Ruby 1.9 is not supported.
+* [[Ruby 1.9 is not supported|https://github.com/urbanadventurer/WhatWeb/issues#issue/31]]
+* Abnormal HTTP headers abort the request, for example :
+  - Shoutcast Administrator `ICY 200 OK`  `ICY 400 Server Full`
+  - SIP `SIP/2.0 200 OK`  `SIP/2.0 404 Not Found - Unable to dispatch to user 100 `
 
 **Libraries**
 
