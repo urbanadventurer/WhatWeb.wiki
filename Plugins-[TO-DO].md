@@ -228,8 +228,9 @@ More config files at the URLs listed below. Aruba and Nortel plugins have been w
 * [[http://www.opus1.com/nac/lv08configs/|http://www.opus1.com/nac/lv08configs/]]
 * [[http://www.opus1.com/nac/ny06configs/|http://www.opus1.com/nac/ny06configs/]]
 
-
 **Web Servers**
+
+A list of router `server:` HTTP headers can be found here [http://fhscanhttplibrary.googlecode.com/svn-history/r70/HTTPCore/trunk/release/RouterAuth.ini]
 
 From `server:` HTTP header. Separate plugins for ease of maintainability and cleaner output. Plugins for some HTTP servers have already been written.
 
