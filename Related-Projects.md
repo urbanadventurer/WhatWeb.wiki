@@ -1,55 +1,94 @@
 WhatWeb is unique however there are some web projects with the same goal of identifying a website.
 
-[[WhatWeb.net|http://www.whatweb.net/]]
+An extremely simplistic comparison between WhatWeb and a few other open source web application fingerprinting tools is available here : [[http://whatweb.net/fingerprinting.php]]
 
-Brendan Coles has set up a web frontend to WhatWeb. No registration required.
+**Complete Coverage**
+
+* [[fingerprint-http-cpanel|http://itsecuritysolutions.org/2010-02-06_fingerprint-http-cpanel/]]
+* [[What's that web server running 1.0 (whatweb.exe)|http://www.spambutcher.com/whatweb.html]]
+* [[HTTP Server Type|http://sourceforge.net/projects/httptype/]]
+* [[Simple HTTP Scanner|http://sourceforge.net/projects/shttpscanner/]]
+* [[1st SEO Meta Extractor|http://www.brothersoft.com/1st-seo-meta-extractor-41192.html]]
+* [[multi-threaded scanner for webdav-enabled servers|http://www.pentestit.com/2009/05/20/source-code-perl-multithreaded-scanner-webdavenabled-servers/]]
+
+**Similar Tools**
+
+**[[Metoscan|http://www.securiteam.com/tools/5CP0O20IAK.html]]**
+
+WhatWeb enumerates the allowed HTTP methods by passively checking for the `Allow:` HTTP header, where as [[Metoscan|http://www.securiteam.com/tools/5CP0O20IAK.html]] works by testing a URL and checking the responses for the different probes.
+
+**[[inspathx|http://code.google.com/p/inspathx/]]**
+
+WhatWeb searches for error patterns in a page or pages (in recursive mode) that link from the target url whereby inpathx uses the knowledge of particular web application to look for error patterns in every of its source pages - for example: [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]]. You can fill this gap by writing a bash script which reads each file name from the source directories and parses them to WhatWeb appended to the target domain name, using `--url-suffix` or `--url-pattern`. WhatWeb will automatically extract local file paths from PHP errors. Some WhatWeb plugins also extract the local file path from known information disclosure vulnerabilities within the target application.
+
+**[[Blind Elephant|http://blindelephant.sourceforge.net/]]**
+
+The BlindElephant Web Application Fingerprinter attempts to discover the version of a (known) web application by comparing static files at known  locations against precomputed hashes for versions of those files in all all available releases. The technique is fast, low-bandwidth, non-invasive, generic,  and highly automatable. WhatWeb doesn't currently possess much of known application version fingerprints. Although Blind Elephant is similar to WhatWeb's aggressive mode, the main purpose of WhatWeb is to identify as many as applications as possible regardless of versioning information.
 
 
+**[[WAFP - Web Application Finger Printing|http://www.mytty.org/wafp]]**
 
-[[HTTPRecon|http://w3dt.net/tools/httprecon/]]
+WAFP identifies systems by requesting a large quantity of URLs and comparing md5 sums of the results against a database. This method is reliable for known systems in the database and it is simple to add new ones.  WhatWeb doesn't currently possess much of known application version fingerprints. Although WAFP is similar to WhatWeb's aggressive mode, the main purpose of WhatWeb is to identify as many as applications as possible regardless of versioning information.
+
+
+**[[Wappalyzer|https://addons.mozilla.org/en-US/firefox/addon/10229]]**
+
+Wappalyzer, a firefox plugin, identifies sites using 1 regexp each. Only looks for obvious identifiers like meta generator tags. Sends all recognized URLs to a DB. Has nice icons. Although WhatWeb covers more depth of checks than Wappalyzer's database, Wappalyzer has some client side checks that WhatWeb is planned to cover in the future. 
+
+
+**[[w3af|http://w3af.sourceforge.net]]**
+
+The purpose of WhatWeb is the same as that of  grep and discovery scripts section of w3af. However, w3af focuses more on application auditing. Currently, there are a few overlapping features such as errorPages, error500, metaTags, favicon_identification, serverHeader, serverStatus...etc.
+
+
+**[[NMap NSE Plugins|http://nmap.org/]]**
+
+Nmap shows some info about HTTP servers when using version scan, eg. nmap -sV -p80 treshna.com
+
+NMap plugin developers have also been trying for full-fledged web app fingerprintering  -   [[http://pastebin.com/jBrMGa7A]]
+
+Currently these plugins are in development state.
+
+
+**[[HTTPRecon|http://w3dt.net/tools/httprecon/]]**
 
 No feature overlap, fingerprints the HTTP Server.
 
 
-Httprint
-
-[[http://www.net-square.com/httprint/httprint_paper.html]]
+**[[Httprint|http://www.net-square.com/httprint/httprint_paper.html]]**
 
 [[http://www.darknet.org.uk/2007/09/httprint-v301-web-server-fingerprinting-tool-download/]]
 
 
 
-[[Nmap|http://nmap.org/]]
-
-Nmap shows some info about HTTP servers when using version scan, eg. nmap -sV -p80 treshna.com
-NMap plugin developers have also been trying for full-fledge web app fingerprinters - [[http://pastebin.com/jBrMGa7A]] Currently these plugins are in development state.
-
-
-
-[[THC's Amap|http://thc.org/thc-amap/]]
+**[[THC's Amap|http://thc.org/thc-amap/]]**
 
 This tool is an application fingerprint scanner which can identify an HTTP protocol server. It doesn't identify types of HTTP servers.
 
 
+**[[WhatWeb.net|http://www.whatweb.net/]]**
 
-[[What's that web server running 1.0 (whatweb.exe)|http://www.spambutcher.com/whatweb.html]]
+Brendan Coles has set up a web frontend to WhatWeb. No registration required.
+
+
+**[[What's that web server running 1.0 (whatweb.exe)|http://www.spambutcher.com/whatweb.html]]**
 
 This shares the same name and goal but is shit. It ONLY uses the HTTP Server string. For example 'Apache/2.0.55 (Ubuntu) PHP/5.1.2'
 
 
 
-[[http-stats.com|http://www.http-stats.com/]]
+**[[http-stats.com|http://www.http-stats.com/]]**
 
 Lots of info about HTTP server names
 
 
 
-[[BuiltWith.com|http://www.BuiltWith.com/]]
+**[[BuiltWith.com|http://www.BuiltWith.com/]]**
 
 Stats of popularity of web stuff.
 
 
 
-[[Shodan Computer Search Engine|http://www.shodanhq.com/]]
+**[[Shodan Computer Search Engine|http://www.shodanhq.com/]]**
 
 ShodanHQ returns the HTTP header, country and fingerprints some hardware devices. Full results requires registration.
