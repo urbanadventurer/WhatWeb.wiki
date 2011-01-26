@@ -7,7 +7,7 @@ This page has been created in an attempt to prevent duplicate plugins from being
 3. If you don't find them, add them to this page so that others can see what you'll be doing.
 4. Start writing new plugins. Read [[Writing WhatWeb Plugins|https://github.com/urbanadventurer/WhatWeb/wiki/Writing-WhatWeb-Plugins]]
 5. Test your plugins well against a wide range of targets - as many different versions as possible.
-6. Update [[this page|https://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BPending%5D]] accordingly by removing what you've written.
+6. Add your plugin to the [[Plugins [Pending]|https://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BPending%5D]] page.
 7. Submit your new plugins via [[email| horton.nz[at]gmail.com]] or [[forking|http://help.github.com/forking]] the project or via the [[Issues|http://github.com/urbanadventurer/WhatWeb/issues]] page.
 
 ____________________________________________________________________________
