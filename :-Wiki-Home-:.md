@@ -77,15 +77,12 @@ Read the developer [[Discussion|Discussion]] regarding the future of WhatWeb.
 Plugin Development
 -----------------------
 
-[[Plugins [Pending]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BPending%5D]]
-
-[[Plugins [To Update]|https://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTo-Update%5D]]
-
-[[Plugins [TO DO]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]]
-
 For a short guide to plugin development and a few tips and tricks read [[Writing WhatWeb Plugins|Writing-WhatWeb-Plugins]].
 
 For an in depth guide to plugin development read [[How to develop WhatWeb plugins|How to develop WhatWeb plugins]].
 
 * [[Sources for Plugin Writing|Sources-for-Plugin-Writing]]
+* [[Plugins [Pending]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BPending%5D]]
+* [[Plugins [To Update]|https://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTo-Update%5D]]
+* [[Plugins [To Do]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]]
 * [[Plugin Development Tools|http://github.com/urbanadventurer/WhatWeb/tree/master/plugin-development/]]
