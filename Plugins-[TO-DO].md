@@ -213,6 +213,10 @@ end
 
 **Hardware - Routers**
 
+[[http://fhscanhttplibrary.googlecode.com/svn/!svn/bc/70/HTTPCore/trunk/release/KnownRouters.ini]]
+
+[[http://fhscanhttplibrary.googlecode.com/svn-history/r70/HTTPCore/trunk/release/RouterAuth.ini]]
+
 The Danish Interpretation Systems (DIS) CU 6005 Central Unit is a powerful microprocessor based control unit designed for the DIS DCS 6000 system. Only one DIS CU 6005 is needed for control of all types of conference units. 
 
 * 3 results for "dis cu" ext:cfg password @ 2010-09-04
@@ -230,11 +234,13 @@ More config files at the URLs listed below. Aruba and Nortel plugins have been w
 
 **Web Servers**
 
-A list of router `server:` HTTP headers can be found here [http://fhscanhttplibrary.googlecode.com/svn-history/r70/HTTPCore/trunk/release/RouterAuth.ini]
-
 From `server:` HTTP header. Separate plugins for ease of maintainability and cleaner output. Plugins for some HTTP servers have already been written.
 
-See [[ShodanHQ|http://www.shodanhq.com/?q=server%3A]] and [[http-stats.com|http://www.http-stats.com/Web-Server-Software-Full]] for examples.
+[[http://fhscanhttplibrary.googlecode.com/svn/!svn/bc/70/HTTPCore/trunk/release/Webservers.ini]]
+
+[[http://fhscanhttplibrary.googlecode.com/svn/!svn/bc/70/HTTPCore/trunk/release/KnownWebservers.ini]]
+
+See [[ShodanHQ|http://www.shodanhq.com/?q=server%3A]] and [[http-stats.com|http://www.http-stats.com/Web-Server-Software-Full]] for more examples.
 
 
 **Third-Party Addons**
