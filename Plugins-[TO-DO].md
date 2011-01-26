@@ -3,11 +3,11 @@
 This page has been created in an attempt to prevent duplicate plugins from being developed. Please read this **before** writing a plugin.
 
 1. Check for your desired plugin(s) in [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
-2. Check for them on this page and [[pending|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[Pending]/]] page.
+2. Check for them on this page and [[Plugins [Pending]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[Pending]/]] page.
 3. If you don't find them, add them to this page so that others can see what you'll be doing.
 4. Start writing new plugins. Read [[Writing WhatWeb Plugins|https://github.com/urbanadventurer/WhatWeb/wiki/Writing-WhatWeb-Plugins]]
 5. Test your plugins well against a wide range of targets - as many different versions as possible.
-6. Update this page accordingly by removing what you've written.
+6. Update [[this page|https://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BPending%5D]] accordingly by removing what you've written.
 7. Submit your new plugins via [[email| horton.nz[at]gmail.com]] or [[forking|http://help.github.com/forking]] the project or via the [[Issues|http://github.com/urbanadventurer/WhatWeb/issues]] page.
 
 ____________________________________________________________________________
@@ -71,8 +71,6 @@ end
 
 
 ** bcoles **
-
-Once CVE Arrays are implemented for reporting I will attempt to write a bash script to take WhatWeb output, search Metasploit for the CVE and parse the URL for exploitation.
 
 * WSN Links
 * WSN Gallery
