@@ -87,13 +87,17 @@ WhatWeb automatically extracts the following types of data:
 * URLs
 * and more . . .
 
-A few bash scripts exist to automate some parts of the data mining process :
+Six proof of concept bash scripts were created demonstrating how WhatWeb fingerprinting technology brings simplicity to targeted web-app exploit delivery in large-scale network scanning.
 
-* [[mysql-miner|https://gist.github.com/785786]] - a simple script to mine mysql details from Google.
-* [[htpasswd-miner|https://gist.github.com/788551]] - a simple script to mine .htpasswd details from Google.
-* [[phpinfo-miner|https://gist.github.com/791666]] - a simple script to mine phpinfo() details from Google.
+* PoC 01 [[mysql-mine|https://gist.github.com/785786]] - a simple script to mine mysql details from Google.
+* PoC 02 [[htpasswd-mine|https://gist.github.com/788551]] - a simple script to mine .htpasswd details from Google.
+* PoC 03 [[phpinfo-mine|https://gist.github.com/791666]] - a simple script to mine phpinfo() details from Google.
+* PoC 04 [[qnap-nas-mine|https://gist.github.com/796428]] - a simple script to mine QNAP-NAS details from Google.
+* PoC 05 [[cisco-ip-phone-mine|https://gist.github.com/796445]] - a simple script to mine Cisco-IP-Phone details from Google.
+* PoC 06 [[rfi-scanner-bot-mine|https://gist.github.com/796468]] - a simple script to mine RFI-Scanner bot command and control details from Google.
 
-Several plugins which are stored in the `plugins-disabled` directory by default as their output is rather lengthy :
+
+Several plugins are stored in the `./plugins-disabled/` directory by default as their output is rather lengthy :
 
 * Subdomains
 * Meta-Keywords
