@@ -6,7 +6,7 @@ Welcome to the WhatWeb wiki!
 New to WhatWeb?
 ----------------------
 
-[[Get the latest development build here|http://github.com/urbanadventurer/WhatWeb/archives/master]]. Check out the [[Features|Features]] which have earned WhatWeb community [[recognition|Credits]]. [[Learn why WhatWeb is the next generation web scanner|https://github.com/urbanadventurer/WhatWeb/wiki/WhatWeb-Vs-Others]]. Find out how to [[Install WhatWeb|Installation]], see the list of [[Plugins|Plugins]] or find out about WhatWeb [[Usage|Usage]] and [[Advanced Usage|Advanced Usage]].
+[[Get the latest development build here|http://github.com/urbanadventurer/WhatWeb/archives/master]]. Check out the [[Features|Features]] which have earned WhatWeb community [[recognition|Credits]]. [[Learn what makes WhatWeb a next generation web scanner|https://github.com/urbanadventurer/WhatWeb/wiki/Related-Projects]]. Find out how to [[Install WhatWeb|Installation]], see the list of [[Plugins|Plugins]] or find out about WhatWeb [[Usage|Usage]] and [[Advanced Usage|Advanced Usage]].
 
 Get the Source
 ----------------------
