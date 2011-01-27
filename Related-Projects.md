@@ -19,7 +19,18 @@ WhatWeb enumerates the allowed HTTP methods by passively checking for the `Allow
 
 **[[inspathx|http://code.google.com/p/inspathx/]]**
 
-WhatWeb searches for error patterns in a page or pages (in recursive mode) that link from the target url whereby inpathx uses the knowledge of particular web application to look for error patterns in every of its source pages - for example: [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]]. You can fill this gap by writing a bash script which reads each file name from the source directories and parses them to WhatWeb appended to the target domain name, using `--url-suffix` or `--url-pattern`. WhatWeb will automatically extract local file paths from PHP errors. Some WhatWeb plugins also extract the local file path from known information disclosure vulnerabilities within the target application.
+inpathx uses the knowledge of a particular web application to look for error patterns in all of its source pages. Example output :
+
+* [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]]
+* [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]].
+
+WhatWeb will automatically extract local file paths from PHP errors. WhatWeb searches for error patterns in a page (or pages in recursive mode) that link from the target URL. Some WhatWeb plugins also extract the local file path from known information disclosure vulnerabilities within the target application. You can fill this gap by using the inspathx path lists in WhatWeb with `--url-suffix` or `--url-pattern`
+
+For example to run the `wordpress-3.0.4` plugin against `wordpress.com` :
+
+```
+./whatweb --url-pattern wordpress.com/%insert% -i ../inspathx/paths_vuln/wordpress-3.0.4
+```
 
 **[[Blind Elephant|http://blindelephant.sourceforge.net/]]**
 
