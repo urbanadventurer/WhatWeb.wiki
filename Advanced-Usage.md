@@ -24,6 +24,18 @@ WhatWeb features `--wait` and `--max-threads` commands.
 
 Furthermore, change the useragent using the -U or --user-agent command line option to avoid the [[Snort IDS rule for WhatWeb|http://article.gmane.org/gmane.comp.security.ids.snort.emerging-sigs/4262/match=whatweb]]
 
+**Aggression**
+
+WhatWeb features several levels of aggression. By default the aggression level is set to `1 passive` which sends a single `HTTP GET` request.
+ 
+Don't use aggressive modes with website `--recursion` spidering as it will repeat the tests and URL requests.
+
+`--aggression`, `-a`
+
+* `1 passive` - on-page
+* `2 polite` - unimplemented
+* `3 impolite` - guess URLs when plugin matches (smart, guess a few urls)
+* `4 aggressive` - guess URLs for every plugin (guess a lot of urls like nikto)
 
 **Spidering**
 
@@ -51,6 +63,22 @@ Maximum number of links to follow on one page (default: 250)
 
 Redefine extensions to skip. (default: zip,gz,tar,jpg,exe,png,pdf)
 
+
+WhatWeb Automation
+------------------------------
+
+[[Nmap-to-WhatWeb|https://gist.github.com/798148]] has been written to automate banner grabbing. It takes Nmap standard output as input in stdin and parses it to WhatWeb for fingerprinting.
+
+A few proof of concept bash scripts were written to demonstrate the simplicity with which WhatWeb can be automated in large-scale network scanning :
+
+* Data Mine - [[mysql-mine|https://gist.github.com/785786]] - a simple script to mine mysql host & credentials from Google.
+* Data Mine - [[htpasswd-mine|https://gist.github.com/788551]] - a simple script to mine .htpasswd credentials from Google.
+* Data Mine - [[phpinfo-mine|https://gist.github.com/791666]] - a simple script to mine phpinfo() details from Google.
+* Locate Device - [[qnap-nas-mine|https://gist.github.com/796428]] - a simple script to locate and fingerprint QNAP-NAS devices from Google.
+* Locate Device - [[cisco-ip-phone-mine|https://gist.github.com/796445]] - a simple script to locate and fingerprint Cisco-IP-Phone devices from Google.
+* Defense - [[rfi-scanner-bot-mine|https://gist.github.com/796468]] - a simple script to locate and extract the command and control details from RFI-Scanner bot config files from Google.
+
+
 Reconnaissance 
 ------------------------
 
@@ -70,7 +98,6 @@ http://whatweb.net:21 ERROR: Connection refused - connect(2)
 http://whatweb.net:22 ERROR: wrong status line: "SSH-2.0-OpenSSH_5.1p1 Debian-5"`
 ```
 
-
 **Data Mining**
 
 WhatWeb also extracts useful information from config files, error messages, administration panels, meta data and more without sending any additional requests. If you're going to send a GET request, you may as well grab whatever juicy info you can while you're there, right?
@@ -86,16 +113,6 @@ WhatWeb automatically extracts the following types of data:
 * Active ports
 * URLs
 * and more . . .
-
-Six proof of concept bash scripts were created demonstrating how WhatWeb fingerprinting technology brings simplicity to targeted web-app exploit delivery in large-scale network scanning.
-
-* PoC 01 [[mysql-mine|https://gist.github.com/785786]] - a simple script to mine mysql details from Google.
-* PoC 02 [[htpasswd-mine|https://gist.github.com/788551]] - a simple script to mine .htpasswd details from Google.
-* PoC 03 [[phpinfo-mine|https://gist.github.com/791666]] - a simple script to mine phpinfo() details from Google.
-* PoC 04 [[qnap-nas-mine|https://gist.github.com/796428]] - a simple script to mine QNAP-NAS details from Google.
-* PoC 05 [[cisco-ip-phone-mine|https://gist.github.com/796445]] - a simple script to mine Cisco-IP-Phone details from Google.
-* PoC 06 [[rfi-scanner-bot-mine|https://gist.github.com/796468]] - a simple script to mine RFI-Scanner bot command and control details from Google.
-
 
 Several plugins are stored in the `./plugins-disabled/` directory by default as their output is rather lengthy :
 
