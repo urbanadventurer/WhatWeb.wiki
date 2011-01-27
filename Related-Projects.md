@@ -19,18 +19,22 @@ WhatWeb enumerates the allowed HTTP methods by passively checking for the `Allow
 
 **[[inspathx|http://code.google.com/p/inspathx/]]**
 
-inpathx uses the knowledge of a particular web application to look for error patterns in all of its source pages. Example output :
+Web application developers sometimes fail to add safe checks against authentications, file inclusion, etc which are prone to reveal possible sensitive information when those applications' URLs are directly requested. Sometimes, it's a clue to Local File Inclusion vulnerability.
+
+inpathx is a tool which uses a copy of an application's source tree to make requests for files in known locations and search for path inclusion error messages. Example output :
 
 * [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]]
-* [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]].
+* [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_mambo_.log]]
 
-WhatWeb will automatically extract local file paths from PHP errors. WhatWeb searches for error patterns in a page (or pages in recursive mode) that link from the target URL. Some WhatWeb plugins also extract the local file path from known information disclosure vulnerabilities within the target application. You can fill this gap by using the inspathx path lists in WhatWeb with `--url-suffix` or `--url-pattern`
+WhatWeb will automatically extract local file paths from PHP errors. WhatWeb searches for error patterns in a page (or multiple pages in recursive mode) which are linked from the target URL. Some WhatWeb plugins also extract the local file path using known information disclosure vulnerabilities within the target application. You can fill this gap by using the inspathx path lists in WhatWeb with `--url-suffix` or `--url-pattern`
 
 For example to run the `wordpress-3.0.4` plugin against `wordpress.com` :
 
 ```
 ./whatweb --url-pattern wordpress.com/%insert% -i ../inspathx/paths_vuln/wordpress-3.0.4
 ```
+
+Note that using this method will ignore any comments in the inspathx path list.
 
 **[[Blind Elephant|http://blindelephant.sourceforge.net/]]**
 
