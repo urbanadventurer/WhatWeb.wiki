@@ -5,7 +5,7 @@ This page has been created in an attempt to prevent duplicate plugins from being
 1. Check for your desired plugin(s) in [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
 2. Check for them on this page and [[Plugins [Pending]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[Pending]/]] page.
 3. If you don't find them, add them to this page so that others can see what you'll be doing.
-4. Start writing new plugins. Read [[Writing WhatWeb Plugins|https://github.com/urbanadventurer/WhatWeb/wiki/Writing-WhatWeb-Plugins]]
+4. Start writing new plugins. Check out [[Writing WhatWeb Plugins|https://github.com/urbanadventurer/WhatWeb/wiki/Writing-WhatWeb-Plugins]] for some tips.
 5. Test your plugins well against a wide range of targets - as many different versions as possible.
 6. Add your plugin to the [[Plugins [Pending]|https://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BPending%5D]] page.
 7. Submit your new plugins via [[email| horton.nz[at]gmail.com]] or [[forking|http://help.github.com/forking]] the project or via the [[Issues|http://github.com/urbanadventurer/WhatWeb/issues]] page.
@@ -50,23 +50,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 # Comodo  [[Example URL|http://www.nonijuice.us/cart/tahitian-noni-original.htm]]
   { :url=>"/images/secure_site.gif", :md5=>"ca98e22a0d22e7ee4bd0263db703cd38" },
   { :url=>"/secure_site.gif", :md5=>"ca98e22a0d22e7ee4bd0263db703cd38" },
-```
-
-```ruby
-# Servlet-Engine
-def passive
-m=[]
-
-# X-Powered-By # ServletExec
-m << { :version=>@meta["x-powered-by"].scan(/ServletExec\/([\d\.]+)/) } if @meta["x-powered-by"] =~ /ServletExec\/([\d\.]+)/
-# X-Powered-By # Servlet
-m << { :string=>"Servlet/"+@meta["x-powered-by"].scan(/Servlet\/([\d\.]+)/) } if @meta["x-powered-by"] =~ /Servlet\/([\d\.]+)/
-# X-Powered-By # JSP
-m << { :string=>"JSP/"+@meta["x-powered-by"].scan(/JSP\/([\d\.]+)/) } if @meta["x-powered-by"] =~ /JSP\/([\d\.]+)/
-
-m
-
-end
 ```
 
 
