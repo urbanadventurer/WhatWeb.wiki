@@ -42,6 +42,7 @@ News
 * [[WhatWeb has been integrated into Pentoo|https://www.pentoo.ch/pentoo/browser/portage/trunk/net-analyzer/whatweb?rev=1701]].
 * WhatWeb 0.4.5 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during August 2010.
 * [[WhatWeb 0.4.5 released on August 17th 2010|http://www.morningstarsecurity.com/downloads/whatweb-0.4.5.tar.gz]].
+* An  [[AtomiCorp modsecurity rule for WhatWeb|http://updates.atomicorp.com/channels/rules/delayed/modsec/20_asl_useragents.conf]] has been created. Avoiding the rule is as easy as using the -U or --user-agent command line option.
 
 **July 2010**
 
@@ -64,7 +65,7 @@ News
 
 * [[WhatWeb 0.4.1 released on 28th March 2010|http://www.morningstarsecurity.com/downloads/whatweb-0.4.1.tar.gz]].
 * [[WhatWeb 0.4 released on 14th March 2010|http://www.morningstarsecurity.com/downloads/whatweb-0.4.tar.gz]].
-* A [[Snort IDS rule for WhatWeb|http://article.gmane.org/gmane.comp.security.ids.snort.emerging-sigs/4262/match=whatweb]] has been created. It only matches based on User-Agent so avoiding snort is as easy as using the -U or --user-agent command line option.
+* A [[Snort IDS rule for WhatWeb|http://article.gmane.org/gmane.comp.security.ids.snort.emerging-sigs/4262/match=whatweb]] has been created. Avoiding the rule is as easy as using the -U or --user-agent command line option.
 
 **November 2009**
 
