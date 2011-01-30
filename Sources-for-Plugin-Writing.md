@@ -37,7 +37,6 @@ Here's a list of sources for applications which require fingerprinting :
 
 Mostly from bugtraq / full-disclosure and exploit-db.
 
-* [[4site|http://www.4site.com/]]
 * [[ACC IMoveis|http://baixar7.com/download/acc-imoveis-script-php.rar/3d1e7bf4b9]]      `inurl:imoveis.php?id=`
 * Allomani - E-Store
 * AlstraSoft E-Friends
@@ -74,7 +73,6 @@ Mostly from bugtraq / full-disclosure and exploit-db.
 * [[MetInfo|http://www.metinfo.cn/]]
 * MyCart
 * [[MyBB|http://www.mybb.com/]]
-* mygamingladder
 * [[Novaboard|http://www.novaboard.net/]]
 * [[NinkoBB|http://ninkobb.com/]]
 * [[OrangeHRM|http://www.orangehrm.com/]]
@@ -86,13 +84,7 @@ Mostly from bugtraq / full-disclosure and exploit-db.
 * Pre SoftClones Marketing Management System
 * Pre Web Host System
 * Pre Multi-Vendor Shopping Malls
-* [[phpLiterAdmin|http://code.google.com/p/phpliteradmin/]]
 * PTCPay
-* PHPKit
-* [[Pulse CMS|http://pulsecms.com/demo/]]
-* [[Pub-Me CMS|http://www.pub-me.com/]]
-* [[Ronny CMS|http://www.ronny-cms.ru/]]
-* [[RoSPORA|http://code.google.com/p/rospora/]]
 * [[Simpli Easy (AFC Simple) Newsletter|http://scubadivingcalculators.com/simpli-easy-newsletter.php]]
 * Simple Document Management System
 * [[Simple Forum PHP|http://www.simpleforumphp.com/]] [[demo|http://www.simpleforumphp.com/demo_forum.php]]
