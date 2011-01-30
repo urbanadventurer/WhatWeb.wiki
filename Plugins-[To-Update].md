@@ -122,7 +122,7 @@ ERROR: Plugin zFeeder failed for http://firstcard.se. undefined method `include?
 http://firstcard.se [204] probably 360-Web-Manager, Aardvark-Topsites-PHP, Cookies[LBSESSIONID], Country[SE], probably DUclassified, probably FluentNET, HTTPServer[WebLogic Server], IP[62.13.0.68], probably JGS-Portal, probably Liferay, maybe PHP-Link-Directory, probably PHP-Shell, probably PHPraid, maybe Squid-Web-Proxy-Cache, probably TCMS, probably Trac, UncommonHeaders[x-squid-error], VSNSLemon, Via-Proxy[1.0 cache-b2.nordea.net:9945 (squid)], probably WoW-Raid-Manager, probably boastMachine, probably phpFreeChat, probably phpPgAdmin, probably phpinfo, probably uPortal
 ```
 
-The plugins error because `firstcard.se:80` and `izo.cn:80` do not serve HTTP traffic - in fact the socket maintains the connection while serving nothing at all :
+The plugins error because `firstcard.se:80` and `izo.cn:80` do not serve HTTP traffic - in fact it stays alive while serving nothing at all :
 
 ```text
 $ netcat firstcard.se 80
@@ -177,74 +177,6 @@ http://ubi.com/US/ ERROR: bad URI(is not URI?): './default.aspx'>
 Here is a list of plugins and sites that cause them to crash for unknown reasons.
 
 ```text
-ERROR: Plugin Cookies failed for http://www.d1g.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.dihitt.com.br/. undefined method `<=>' for nil:NilClass
-ERROR: Plugin Cookies failed for http://www.uptake.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.mynewsdesk.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.wordnik.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.dailymile.com/. undefined method `<=>' for nil:NilClass
-ERROR: Plugin Cookies failed for http://www.entertainmentearth.com. undefined method `<=>' for nil:NilClass
-ERROR: Plugin Cookies failed for http://koolinar.ru. comparison of String with nil failed
-ERROR: Plugin Cookies failed for https://www.cashu.com/. undefined method `<=>' for nil:NilClass
-ERROR: Plugin Cookies failed for http://oneforty.com. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.courseadvisor.com/. undefined method `<=>' for nil:NilClass
-ERROR: Plugin Cookies failed for http://jobsradar.com. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://gomiso.com. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://learnhub.com. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.kazaa.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.sott.net/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.devex.com/en/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://channels.com. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.ubuyibuy.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.ziki.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.ziki.com/en. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://userfly.com. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://winit.womansworldmag.com. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.jovoto.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.wordans.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://tweetree.com. undefined method `<=>' for nil:NilClass
-ERROR: Plugin Cookies failed for http://www.heiaheia.com/account. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.zoocasa.com/en/. undefined method `<=>' for nil:NilClass
-ERROR: Plugin Cookies failed for http://www.juiceinthecity.com/markets/seattle-tacoma/deals. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://peerpong.com. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.jibe.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.adilitydeal.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.bestinclass.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.bestinclass.com/digital-cameras. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://fantasylingerie.com.au. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.fantasylingerie.com.au/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.dailydealster.com. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.witze-fun.de/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://sixent.com. undefined method `<=>' for nil:NilClass
-ERROR: Plugin Cookies failed for http://www.shortform.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.groupsmore.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.fertilityties.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://wildsecrets.com.au. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.wildsecrets.com.au/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.adility.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.obala.net/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.gettherating.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://intersect.com. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://crystalheadvodka.com. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://teacherportal.com. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.secondporch.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://getgrouby.com/seattle. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://shanghai.citymoments.cn/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.snozoneuk.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://rhohub.com. undefined method `<=>' for nil:NilClass
-ERROR: Plugin Cookies failed for http://www.volksbund.de. undefined method `<=>' for nil:NilClass
-ERROR: Plugin Cookies failed for http://quiz.quizfest.com/. undefined method `<=>' for nil:NilClass
-ERROR: Plugin Cookies failed for http://www.sportrabbit.com/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://zwartopwit.com/tabs/home. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.medikamentepreisvergleich.de//. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://qfly.nl. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.trivium.org/board_posts. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://tutor24.ch. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.mylugo.de/. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.qncstore.com/CGI-BIN/LANSAWEB?PROCFUN+WORDPR01+WEBFUNC+M37. undefined method `<=>' for nil:NilClass
-ERROR: Plugin Cookies failed for http://koolinar.ru/user/view. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://winit.astrogirlfreebies.com. comparison of String with nil failed
-ERROR: Plugin Cookies failed for http://www.rectool.de/. comparison of String with nil failed
 ERROR: Plugin CSS failed for http://kirtsy.com. the scheme https does not accept registry part: youdata_adgets.s3.amazonaws.com (or bad hostname?)
 ERROR: Plugin CSS failed for http://www.pe.com/. the scheme https does not accept registry part: youdata_adgets.s3.amazonaws.com (or bad hostname?)
 ERROR: Plugin CSS failed for http://www.i4u.com/. the scheme http does not accept registry part: static_1.i4u.com (or bad hostname?)
