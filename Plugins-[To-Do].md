@@ -55,6 +55,11 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** bcoles **
 
+* Allomani - E-Store
+* AlstraSoft E-Friends
+* [[ACC IMoveis|http://baixar7.com/download/acc-imoveis-script-php.rar/3d1e7bf4b9]]      `inurl:imoveis.php?id=`
+* [[Kandidat CMS|http://www.kan-studio.ru/]]
+* [[MemHT Portal|http://www.memht.com/]]
 * [[Pulse CMS|http://pulsecms.com/demo/]]
 * [[Pub-Me CMS|http://www.pub-me.com/]]
 * [[Ronny CMS|http://www.ronny-cms.ru/]]
