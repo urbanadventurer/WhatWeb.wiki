@@ -10,6 +10,7 @@ This page has been created in an attempt to prevent duplicate plugins from being
 6. Add your plugin to the [[Plugins [Pending]|https://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BPending%5D]] page.
 7. Submit your new plugins via [[email| horton.nz[at]gmail.com]] or [[forking|http://help.github.com/forking]] the project or via the [[Issues|http://github.com/urbanadventurer/WhatWeb/issues]] page.
 
+
 ____________________________________________________________________________
 
 ### Allocated
@@ -18,7 +19,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** yehgdotnet **
 
-* [[Symfony|http://www.symfony-project.org/]]
 * [[Swiftlet|http://swiftlet.org/]]
 * [[Helma|http://helma.org/]] (eg, www.pcapr.com)
 * [[Obcommerce|http://www.obcommerce.org/]]
@@ -55,21 +55,27 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** bcoles **
 
+* Apache-SSL / Ben-SSL
 * Allomani - E-Store
 * AlstraSoft E-Friends
-* [[ACC IMoveis|http://baixar7.com/download/acc-imoveis-script-php.rar/3d1e7bf4b9]]      `inurl:imoveis.php?id=`
+* ACC IMoveis `inurl:imoveis.php?id=`
+* [[CGI IRC|http://cgiirc.org]]
 * [[Kandidat CMS|http://www.kan-studio.ru/]]
 * [[MemHT Portal|http://www.memht.com/]]
+* [[phpMySport|phpmysport.sourceforge.net]]
 * [[Pulse CMS|http://pulsecms.com/demo/]]
 * [[Pub-Me CMS|http://www.pub-me.com/]]
 * [[Ronny CMS|http://www.ronny-cms.ru/]]
 * [[RoSPORA|http://code.google.com/p/rospora/]]
 * [[phpLiterAdmin|http://code.google.com/p/phpliteradmin/]]
+* [[Sun Java System Application Server|http://developers.sun.com/appserver/]]
+* [[Symfony|http://www.symfony-project.org/]]
 * [[4site|http://www.4site.com/]]
-* WSN Links
-* WSN Gallery
-* WSN Knowledge Base
-* WSN Forum
-* WSN Classifieds
-* WSN Directory
-* WSN Software Directory
+* [[WSN Links|http://www.webmastersite.net/]]
+* [[WSN Gallery|http://www.webmastersite.net/]]
+* [[WSN Knowledge Base|http://www.webmastersite.net/]]
+* [[WSN Forum|http://www.webmastersite.net/]]
+* [[WSN Classifieds|http://www.webmastersite.net/]]
+* [[WSN Directory|http://www.webmastersite.net/]]
+* [[WSN Software Directory|http://www.webmastersite.net/]]
+* Yamamah
