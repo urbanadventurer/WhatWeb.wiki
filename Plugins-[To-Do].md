@@ -55,6 +55,12 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** bcoles **
 
+* [[Pulse CMS|http://pulsecms.com/demo/]]
+* [[Pub-Me CMS|http://www.pub-me.com/]]
+* [[Ronny CMS|http://www.ronny-cms.ru/]]
+* [[RoSPORA|http://code.google.com/p/rospora/]]
+* [[phpLiterAdmin|http://code.google.com/p/phpliteradmin/]]
+* [[4site|http://www.4site.com/]]
 * WSN Links
 * WSN Gallery
 * WSN Knowledge Base
