@@ -1,6 +1,6 @@
 ```text
                ,'``.._   ,'``.
-              :,--._:)\,:,._,.:       HYPNOTOAD REQUIRES
+              :,--._:)\,:,._,.:       HYPNOTOAD DESIRES
               :`--,''   :`...';\      WHATWEB PLUGINS !
                `,'       `---'  `.
                /                 :
@@ -18,7 +18,7 @@
 ```
 [[ASCII art stolen from r33b.net|http://r33b.net/]]
 
-Have you ever wanted to target your exploits more efficiently? Ever wanted to engage in stealthy, large-scale internet scanning? Ever wanted to write a data-mining script for a web service? Ever wanted to parse local or remote files through several regular expressions and generate a tidy, grep-able report? Ever lost a web-app on your network because the only admin was hit by a bus during the install? Ever wanted to write and distribute a simple HTTP GET application but became overwhelmed with the amount of error-checking, escaping, encoding, HTTP authorization, HTML parsing and error-logging required for what is essentially a really simple task? Bored?
+Have you ever wanted to target your exploits more efficiently? Ever wanted to engage in stealthy, large-scale internet scanning? Ever wanted to write a data-mining script for a web service? Ever wanted to parse local or remote files through several regular expressions and generate a tidy, grep-able report? Ever lost a web-app on your network because the only admin was hit by a bus during the install? Ever wanted to write and distribute a simple HTTP GET application but became overwhelmed with the amount of error-checking, escaping, encoding, HTTP authorization, HTML parsing and error-logging required for what is essentially a really simple task? Bored? Write a WhatWeb plugin!
 
 Here's a list of sources for applications which require fingerprinting :
 
@@ -32,18 +32,19 @@ Here's a list of sources for applications which require fingerprinting :
 * [[http://poweredsites.org/]]
 * [[http://www.exploit-db.com/]]
 
-
 **Web Applications**
 
-Mostly from bugtraq / full-disclosure and exploit-db.
+If you discover that an application on this list is extremely outdated, does not have any examples on the internet or the source is not publicly available then please remove it.
 
-* [[ACC IMoveis|http://baixar7.com/download/acc-imoveis-script-php.rar/3d1e7bf4b9]]      `inurl:imoveis.php?id=`
-* Allomani - E-Store
-* AlstraSoft E-Friends
-* Allomani - Super Multimedia
+These apps are mostly from bugtraq and exploit-db :
+
 * AJ Article Persistent
 * AJ HYIP MERIDIAN
 * AJ HYIP PRIME
+* Allomani - Super Multimedia
+* Angel LMS
+* Azaronline Design
+* [[BaconMap|http://http://baconmap.nmsu.edu/]]
 * Bilder Upload Script
 * [[BlogBird|http://www.blogbird.nl/]]
 * [[BloofoxCMS|http://bloofox.com/]]
@@ -52,14 +53,19 @@ Mostly from bugtraq / full-disclosure and exploit-db.
 * BS Classifieds Ads
 * BS Events Directory
 * BS Scripts Directory
-* [[BaconMap|http://http://baconmap.nmsu.edu/]]
 * [[Django|http://www.djangoproject.com/]]
 * [[DBHcms|http://www.drbenhur.com/]]
 * [[DeluxeBB|http://www.deluxebb.com/]]
+* digiSHOP
+* Digger Solutions Newsletter Open Source
 * [[DM Filemanager|http://filemanager.dutchmonkey.com/]]
+* Dolphin
 * [[DZCP|http://www.dzcp.de/]]
 * [[Ecomat CMS|http://www.ecomat.ch/]]
 * Edgephp Clickbank Affiliate Marketplace
+* eoCMS
+* E-Php Content Management System
+* eLouai's Force Download Script
 * [[Energine|http://energine.org/]]
 * [[Entrans|http://entrans.sourceforge.net/]]
 * Expression CMS
@@ -73,11 +79,17 @@ Mostly from bugtraq / full-disclosure and exploit-db.
 * [[MetInfo|http://www.metinfo.cn/]]
 * MyCart
 * [[MyBB|http://www.mybb.com/]]
+* [[MultiPowUpload|http://www.element-it.com/]]
 * [[Novaboard|http://www.novaboard.net/]]
 * [[NinkoBB|http://ninkobb.com/]]
 * [[OrangeHRM|http://www.orangehrm.com/]]
 * [[Pecio CMS|http://www.pecio-cms.com/]]
 * [[PageDirector CMS|http://www.customerparadigm.com/index/17/pageDirector.php]]
+* PHPShop
+* PHP auctions
+* PHP Lowbids
+* PHP Coupon Script
+* PHPDirector Game Edition|http://scriptsgratuits.info/Scripts/PHP/Jeux/PHPDirector-Game-Edition_7.html]]
 * Pre Dynamic Institution Web
 * Pre E-Smart Cart
 * Pre Podcast Portal
@@ -85,9 +97,11 @@ Mostly from bugtraq / full-disclosure and exploit-db.
 * Pre Web Host System
 * Pre Multi-Vendor Shopping Malls
 * PTCPay
+* [[Seo Panel|http://www.seopanel.in/]]
 * [[Simpli Easy (AFC Simple) Newsletter|http://scubadivingcalculators.com/simpli-easy-newsletter.php]]
 * Simple Document Management System
 * [[Simple Forum PHP|http://www.simpleforumphp.com/]] [[demo|http://www.simpleforumphp.com/demo_forum.php]]
+* Simploo CMS
 * [[TFTgallery|http://prdownloads.sourceforge.net/tftgallery/]]
 * [[Site2Nite|http://www.site2nite.com/]]
 * [[SugarCRM|http://www.sugarcrm.com/]]
@@ -100,29 +114,16 @@ Mostly from bugtraq / full-disclosure and exploit-db.
 * ZeeMatri
 * ZeeNetworking
 * zf-cms
-* [[Kandidat CMS|http://www.kan-studio.ru/]]
-* [[MemHT Portal|http://www.memht.com/]]
-* [[Truition|http://www.truition.com]] # 24 results for "powered by Truition" inurl:ExecMacro
-* Angel LMS
 * JBI CMS
 * MiniBB
 * JAF CMS
 * SweetRice CMS
-* eoCMS
-* E-Php Content Management System
-* digiSHOP
-* eLouai's Force Download Script
-* Dolphin
 * Site2Nite Business eListings
-* Digger Solutions Newsletter Open Source
 * Online Work Order System (OWOS) Professional Edition
 * Comrie Software Pay Roll Time Sheet & Punch Card
 * Site2Ntite Vacation Rental (VRBO) Listings
-* Azaronline Design
 * MetInfo
-* [[Seo Panel|http://www.seopanel.in/]]
-* PHPShop
-
+* [[Xnova Legacies|http://www.xnova-ng.org/]]
 
 ```ruby
 # 4 ShodanHQ results for WWW-Authenticate: Basic realm="GoogleDB"
@@ -160,7 +161,7 @@ The Danish Interpretation Systems (DIS) CU 6005 Central Unit is a powerful micro
 * 67.217.38.2/attachments/svc/documents/1257915687093.spoke2.cfg
 * 67.217.38.2/attachments/svc/documents/1257915718296.spoke2.cfg
 
-More config files at the URLs listed below. Aruba and Nortel plugins have been written already.
+More config files at the URLs listed below. Plugins have already been written for the Aruba and Nortel devices.
 
 * [[http://www.opus1.com/nac/lv06configs/|http://www.opus1.com/nac/lv06configs/]]
 * [[http://www.opus1.com/nac/lv07configs/|http://www.opus1.com/nac/lv07configs/]]
