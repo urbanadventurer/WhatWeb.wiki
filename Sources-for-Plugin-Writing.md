@@ -146,6 +146,30 @@ def passive
 end
 ```
 
+**Hacker Safe Scans**
+
+* Identify and differentiate 3rd party hacker safe scan traces and logos
+* 6 Google results for "this website is hacker safe"
+  * Beyond Security
+  * IIScan
+  * Mcfee
+  * WebSafe Shield
+  * TRUSTe
+  * TRUST Guard     
+  * SafeTested
+
+```ruby
+# Hacker Safe  [[Example URL|http://www.nonijuice.us/cart/tahitian-noni-original.htm]]
+  { :url=>"/images/hackersafe.gif", :md5=>"e9bb07c576dc473f2f120d600b410562" },
+  { :url=>"/hackersafe.gif", :md5=>"e9bb07c576dc473f2f120d600b410562" },
+  { :url=>"/images/hacker_safe.gif", :md5=>"ac092240ec08923021b21189991e3741" },
+  { :url=>"/hacker_safe.gif", :md5=>"ac092240ec08923021b21189991e3741" },
+
+# Comodo  [[Example URL|http://www.nonijuice.us/cart/tahitian-noni-original.htm]]
+  { :url=>"/images/secure_site.gif", :md5=>"ca98e22a0d22e7ee4bd0263db703cd38" },
+  { :url=>"/secure_site.gif", :md5=>"ca98e22a0d22e7ee4bd0263db703cd38" },
+```
+
 
 **Hardware - Routers**
 
