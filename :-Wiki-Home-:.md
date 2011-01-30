@@ -36,6 +36,7 @@ News
 **September 2010**
 
 * [[WhatWeb has been integrated into Backtrack|http://www.backtrack-linux.org/forums/tool-requests/2582-whatweb-website-fingerprinting.html]].
+* WhatWeb has been included on the DVD supplement to the Russian magazine [[Хакер|http://www.xakep.ru/magazine/xa/140/default.asp]]
 
 **August 2010**
 
