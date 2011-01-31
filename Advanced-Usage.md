@@ -209,6 +209,15 @@ OR
 $ echo "/wp-content/themes/default/index.php,/wp-content/plugins/hello.php" | tr ',' '\n' | ./whatweb -a 1 --url-pattern example.com/%insert% --input-file /dev/stdin
 ```
 
+It is also possible to use [[inspathx|http://code.google.com/p/inspathx/]] plugins in WhatWeb using the `--url-pattern` argument.
+
+For example to run the `wordpress-3.0.4` inspathx plugin against `wordpress.com` :
+
+```
+cat /path/to/inspathx/paths/wordpress-3.0.4 | egrep -v "^#" | ./whatweb -i /dev/stdin --url-pattern wordpress.com/%insert%
+```
+
+
 **RCE Scanning**
 
 It is possible to use WhatWeb as a very basic Remote Command Execution scanner. Unfortunately WhatWeb only supports GET requests at this point.
@@ -243,7 +252,7 @@ OR
 $ echo "vuln.php?param1=1'order%20by%2010--,vuln.php?param1=1'order%20by%209--,vuln.php?param1=1'order%20by%208--,vuln.php?param1=1'order%20by%207--,vuln.php?param1=1'order%20by%206--,vuln.php?param1=1'order%20by%205--" | tr ',' '\n' | ./whatweb -a 1 --url-pattern example.com/%insert% --input-file /dev/stdin
 ```
 
-If the mySQL-Error plugin is returned then the system is vulnerable to SQL Injection with mySQL.
+If the mySQL-Error plugin is returned then the system may be vulnerable to SQL Injection with mySQL.
 
 
 **XSS Scanner**
@@ -262,6 +271,6 @@ OR
 $ echo "vuln.php?param1=<script>alert(1)</script>,vuln.php?param2=<script>alert(1)</script>" | tr ',' '\n' | ./whatweb -a 1 -p Vulnerable-To-XSS --url-pattern example.com/%insert% --input-file /dev/stdin
 ```
 
-If the Vulnerable-To-XSS plugin is returned then the system is vulnerable to XSS.
+If the Vulnerable-To-XSS plugin is returned then the system may be vulnerable to XSS.
 
 WhatWeb will automatically retrieve the values for `X-XSS-Protection` and `X-Frame-Options` from the HTTP header if present.
