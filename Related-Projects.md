@@ -26,15 +26,13 @@ inpathx is a tool which uses a copy of an application's source tree to make requ
 * [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]]
 * [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_mambo_.log]]
 
-WhatWeb will automatically extract local file paths from PHP errors. WhatWeb searches for error patterns in a page (or multiple pages in recursive mode) which are linked from the target URL. Some WhatWeb plugins also extract the local file path using known information disclosure vulnerabilities within the target application. You can fill this gap by using the inspathx path lists in WhatWeb with `--url-suffix` or `--url-pattern`
+WhatWeb will automatically extract local file paths from PHP errors. WhatWeb searches for error patterns in a page (or multiple pages in recursive mode) which are linked from the target URL. Some WhatWeb plugins also extract the local file path using known information disclosure vulnerabilities within the target application. You can fill this gap by using the inspathx path lists in WhatWeb with `--url-pattern`
 
-For example to run the `wordpress-3.0.4` plugin against `wordpress.com` :
+For example to run the `wordpress-3.0.4` inspathx plugin against `wordpress.com` :
 
 ```
-./whatweb --url-pattern wordpress.com/%insert% -i ../inspathx/paths_vuln/wordpress-3.0.4
+cat /path/to/inspathx/paths/wordpress-3.0.4 | egrep -v "^#" | ./whatweb -i /dev/stdin --url-pattern wordpress.com/%insert%
 ```
-
-Note that using this method will ignore any comments in the inspathx path list.
 
 **[[Blind Elephant|http://blindelephant.sourceforge.net/]]**
 
@@ -48,7 +46,7 @@ WAFP identifies systems by requesting a large quantity of URLs and comparing md5
 
 **[[Wappalyzer|https://addons.mozilla.org/en-US/firefox/addon/10229]]**
 
-Wappalyzer, a firefox plugin, identifies sites using 1 regexp each. Only looks for obvious identifiers like meta generator tags. Sends all recognized URLs to a DB. Has nice icons. Although WhatWeb covers more depth of checks than Wappalyzer's database, Wappalyzer has some client side checks that WhatWeb is planned to cover in the future. 
+Wappalyzer, a firefox plugin, identifies software using 1 regexp for each app. Only looks for obvious identifiers like meta generator tags. Sends all recognized URLs to a DB. Has nice icons. Although WhatWeb covers more depth of checks than Wappalyzer's database, Wappalyzer has some client side checks that WhatWeb is planned to cover in the future. 
 
 
 **[[w3af|http://w3af.sourceforge.net]]**
@@ -63,6 +61,10 @@ Nmap shows some info about HTTP servers when using version scan, eg. nmap -sV -p
 NMap plugin developers have also been trying for full-fledged web app fingerprintering  -   [[http://pastebin.com/jBrMGa7A]]
 
 Currently these plugins are in development state.
+
+**[[plecost|https://code.google.com/p/plecost/]]**
+
+Wordpress finger printer tool, plecost search and retrieve information about the plugins versions installed in Wordpress systems. It can analyze a single URL or perform an analysis based on the results indexed by Google. Additionally displays CVE code associated with each plugin, if there.
 
 
 **[[HTTPRecon|http://w3dt.net/tools/httprecon/]]**
@@ -83,7 +85,7 @@ This tool is an application fingerprint scanner which can identify an HTTP proto
 
 **[[WhatWeb.net|http://www.whatweb.net/]]**
 
-Brendan Coles has set up a web frontend to WhatWeb. No registration required.
+A web front-end for WhatWeb/0.4.5-stable. Aggression is set to `passive` `1`. No registration required.
 
 
 **[[What's that web server running 1.0 (whatweb.exe)|http://www.spambutcher.com/whatweb.html]]**
@@ -94,8 +96,7 @@ This shares the same name and goal but is shit. It ONLY uses the HTTP Server str
 
 **[[http-stats.com|http://www.http-stats.com/]]**
 
-Lots of info about HTTP server names
-
+Lots of info about HTTP server headers.
 
 
 **[[BuiltWith.com|http://www.BuiltWith.com/]]**
