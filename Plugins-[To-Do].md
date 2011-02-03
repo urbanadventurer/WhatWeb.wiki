@@ -2,8 +2,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** yehgdotnet **
 
-* [[vTigerCRM|http://www.vtigercrm.com/]]
-* cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
 * Juniper Networks Application Acceleration Platform  via (rl-sticky-key and Via header)
 * Juniper Networks NetScreen Secure Access (SSL VPN)
 
