@@ -2,7 +2,12 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** yehgdotnet **
 
-* Barracuda Load Balancer *
+*  Citrix NetScaler Device
+*  Radware Device
+*  Juniper Device
+*  WatchGuard Firewall
+*  Profense
+*  BinaryCheck
 
 
 ***
