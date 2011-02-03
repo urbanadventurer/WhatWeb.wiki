@@ -2,14 +2,9 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** yehgdotnet **
 
-* [[Swiftlet|http://swiftlet.org/]]
-* [[Helma|http://helma.org/]] (eg, www.pcapr.com)
-* [[Obcommerce|http://www.obcommerce.org/]]
 * [[vTigerCRM|http://www.vtigercrm.com/]]
-* LASAWEB
 * [[evercookie|http://samy.pl/evercookie/]]
 * cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
-* scanner_traces ( find 32 characters in /scan.txt, /zerodayscan.txt  to see if web site webmaster has used online web scanners)
 * Juniper Networks Application Acceleration Platform  via (rl-sticky-key and Via header)
 * Juniper Networks NetScreen Secure Access (SSL VPN)
 
@@ -35,3 +30,9 @@ These applications are currently allocated for fingerprinting and plugin develop
 * [[WSN Classifieds|http://www.webmastersite.net/]]
 * [[WSN Directory|http://www.webmastersite.net/]]
 * [[WSN Software Directory|http://www.webmastersite.net/]]
+
+**un-assigned**
+
+* [[Swiftlet|http://swiftlet.org/]]
+* [[Helma|http://helma.org/]] (eg, www.pcapr.com)
+* [[Obcommerce|http://www.obcommerce.org/]]
