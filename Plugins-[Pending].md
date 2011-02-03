@@ -9,5 +9,8 @@ Aung Khant (yehgdotnet)
 * Localization (detects language, charset, country)
 * 2Wire router
 * Fortinet firewall
+* Microsoft Outlook Web Access
+* EverCookie
+* vTigerCRM
 
 [[Feel free to try these plugins and submit suggestions/fixes|http://github.com/yehgdotnet/whatweb-plugins]].
