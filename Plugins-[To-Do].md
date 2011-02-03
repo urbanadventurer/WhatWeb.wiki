@@ -8,6 +8,8 @@ These applications are currently allocated for fingerprinting and plugin develop
 * Juniper Networks Application Acceleration Platform  via (rl-sticky-key and Via header)
 * Juniper Networks NetScreen Secure Access (SSL VPN)
 
+***
+
 ** bcoles **
 
 * Apache-SSL / Ben-SSL
@@ -30,6 +32,8 @@ These applications are currently allocated for fingerprinting and plugin develop
 * [[WSN Classifieds|http://www.webmastersite.net/]]
 * [[WSN Directory|http://www.webmastersite.net/]]
 * [[WSN Software Directory|http://www.webmastersite.net/]]
+
+***
 
 **un-assigned**
 
