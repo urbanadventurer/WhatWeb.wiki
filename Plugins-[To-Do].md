@@ -3,7 +3,7 @@ These applications are currently allocated for fingerprinting and plugin develop
 ** yehgdotnet **
 
 * Barracuda Load Balancer *
-* Juniper Networks NetScreen Secure Access (SSL VPN)
+
 
 ***
 
