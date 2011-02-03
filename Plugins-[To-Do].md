@@ -4,7 +4,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 *  Citrix NetScaler Device
 *  Radware Device
-*  Juniper Device
 *  WatchGuard Firewall
 *  Profense
 *  BinaryCheck
