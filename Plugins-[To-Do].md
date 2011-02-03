@@ -11,6 +11,7 @@ These applications are currently allocated for fingerprinting and plugin develop
 * cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
 * scanner_traces ( find 32 characters in /scan.txt, /zerodayscan.txt  to see if web site webmaster has used online web scanners)
 * Juniper Networks Application Acceleration Platform  via (rl-sticky-key and Via header)
+* Juniper Networks NetScreen Secure Access (SSL VPN)
 
 ** bcoles **
 
