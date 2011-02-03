@@ -11,6 +11,7 @@ Aung Khant (yehgdotnet)
 * Fortinet firewall
 * Microsoft Outlook Web Access
 * EverCookie
-* vTigerCRM
+* [[vTigerCRM|http://www.vtigercrm.com/]]
+* cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
 
 [[Feel free to try these plugins and submit suggestions/fixes|http://github.com/yehgdotnet/whatweb-plugins]].
