@@ -6,7 +6,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 * [[Helma|http://helma.org/]] (eg, www.pcapr.com)
 * [[Obcommerce|http://www.obcommerce.org/]]
 * [[vTigerCRM|http://www.vtigercrm.com/]]
-* Microsoft Outlook Web Access
 * LASAWEB
 * [[evercookie|http://samy.pl/evercookie/]]
 * cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
