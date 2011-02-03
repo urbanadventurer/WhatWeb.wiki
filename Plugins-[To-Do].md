@@ -2,7 +2,7 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** yehgdotnet **
 
-* Juniper Networks Application Acceleration Platform  via (rl-sticky-key and Via header)
+* Barracuda Load Balancer *
 * Juniper Networks NetScreen Secure Access (SSL VPN)
 
 ***
