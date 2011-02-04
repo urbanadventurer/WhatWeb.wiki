@@ -38,6 +38,9 @@ If you discover that an application on this list is extremely outdated, does not
 
 These apps are mostly from bugtraq and exploit-db :
 
+* [[Swiftlet|http://swiftlet.org/]]
+* [[Helma|http://helma.org/]] (eg, www.pcapr.com)
+* [[Obcommerce|http://www.obcommerce.org/]]
 * AJ Article Persistent
 * AJ HYIP MERIDIAN
 * AJ HYIP PRIME
@@ -89,7 +92,7 @@ These apps are mostly from bugtraq and exploit-db :
 * PHP auctions
 * PHP Lowbids
 * PHP Coupon Script
-* PHPDirector Game Edition|http://scriptsgratuits.info/Scripts/PHP/Jeux/PHPDirector-Game-Edition_7.html]]
+* [[PHPDirector Game Edition|http://scriptsgratuits.info/Scripts/PHP/Jeux/PHPDirector-Game-Edition_7.html]]
 * Pre Dynamic Institution Web
 * Pre E-Smart Cart
 * Pre Podcast Portal
