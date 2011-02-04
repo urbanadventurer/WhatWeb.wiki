@@ -15,5 +15,6 @@ Aung Khant (yehgdotnet)
 * cloudflare [by cookie] - http://www.shodanhq.com/?q=__cfduid
 * Juniper Networks Application Acceleration Platform  via (rl-sticky-key and Via header)
 * Juniper Networks NetScreen Secure Access (SSL VPN)
-* Barracuda Load Balancer *
+* Barracuda Load Balancer
+
 [[Feel free to try these plugins and submit suggestions/fixes|http://github.com/yehgdotnet/whatweb-plugins]].
