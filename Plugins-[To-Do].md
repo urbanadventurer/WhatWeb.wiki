@@ -26,6 +26,7 @@ These applications are currently allocated for fingerprinting and plugin develop
 * [[RoSPORA|http://code.google.com/p/rospora/]]
 * [[phpLiterAdmin|http://code.google.com/p/phpliteradmin/]]
 * [[4site|http://www.4site.com/]]
+* ReOS
 * [[WSN Links|http://www.webmastersite.net/]]
 * [[WSN Gallery|http://www.webmastersite.net/]]
 * [[WSN Knowledge Base|http://www.webmastersite.net/]]
@@ -34,10 +35,3 @@ These applications are currently allocated for fingerprinting and plugin develop
 * [[WSN Directory|http://www.webmastersite.net/]]
 * [[WSN Software Directory|http://www.webmastersite.net/]]
 
-***
-
-**un-assigned**
-
-* [[Swiftlet|http://swiftlet.org/]]
-* [[Helma|http://helma.org/]] (eg, www.pcapr.com)
-* [[Obcommerce|http://www.obcommerce.org/]]
