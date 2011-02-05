@@ -17,7 +17,6 @@ Aung Khant (yehgdotnet)
 * Juniper Networks NetScreen Secure Access (SSL VPN)
 * Barracuda Load Balancer
 *  Citrix NetScaler 
-*  Radware Device
 *  WatchGuard Firewall
 *  Profense
 *  BinaryCheck
