@@ -16,5 +16,10 @@ Aung Khant (yehgdotnet)
 * Juniper Networks Application Acceleration Platform  via (rl-sticky-key and Via header)
 * Juniper Networks NetScreen Secure Access (SSL VPN)
 * Barracuda Load Balancer
+*  Citrix NetScaler 
+*  Radware Device
+*  WatchGuard Firewall
+*  Profense
+*  BinaryCheck
 
 [[Feel free to try these plugins and submit suggestions/fixes|http://github.com/yehgdotnet/whatweb-plugins]].
