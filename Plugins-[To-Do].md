@@ -2,11 +2,7 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** yehgdotnet **
 
-*  Citrix NetScaler 
-*  Radware Device
-*  WatchGuard Firewall
-*  Profense
-*  BinaryCheck
+
 
 
 ***
