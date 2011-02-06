@@ -67,7 +67,7 @@ Redefine extensions to skip. (default: zip,gz,tar,jpg,exe,png,pdf)
 WhatWeb Automation
 ------------------------------
 
-[[Nmap-to-WhatWeb|https://gist.github.com/798148]] has been written to automate banner grabbing. It takes Nmap standard output as input in stdin and parses it to WhatWeb for fingerprinting.
+[[Nmap-to-WhatWeb|https://gist.github.com/798148]] & [[Tell-Me-Web|http://bl0g.yehg.net/2011/02/tool-tell-me-web-automating-whatweb.html]] have been written to automate banner grabbing and web app fingerprinting. It takes Nmap standard output as input in stdin and parses it to WhatWeb for fingerprinting.
 
 A few proof of concept bash scripts were written to demonstrate the simplicity with which WhatWeb can be automated in large-scale network scanning :
 
