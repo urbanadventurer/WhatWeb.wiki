@@ -9,10 +9,7 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** bcoles **
 
-* Apache-SSL / Ben-SSL
 * [[Kandidat CMS|http://www.kan-studio.ru/]]
-* [[MemHT Portal|http://www.memht.com/]]
-* [[Pulse CMS|http://pulsecms.com/demo/]]
 * [[Pub-Me CMS|http://www.pub-me.com/]]
 * [[Ronny CMS|http://www.ronny-cms.ru/]]
 * [[RoSPORA|http://code.google.com/p/rospora/]]
