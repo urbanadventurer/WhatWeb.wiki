@@ -10,10 +10,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 ** bcoles **
 
 * Apache-SSL / Ben-SSL
-* Allomani - E-Store
-* AlstraSoft E-Friends
-* ACC IMoveis `inurl:imoveis.php?id=`
-* [[CGI IRC|http://cgiirc.org]]
 * [[Kandidat CMS|http://www.kan-studio.ru/]]
 * [[MemHT Portal|http://www.memht.com/]]
 * [[Pulse CMS|http://pulsecms.com/demo/]]
@@ -21,8 +17,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 * [[Ronny CMS|http://www.ronny-cms.ru/]]
 * [[RoSPORA|http://code.google.com/p/rospora/]]
 * [[phpLiterAdmin|http://code.google.com/p/phpliteradmin/]]
-* [[4site|http://www.4site.com/]]
-* ReOS
 * [[WSN Links|http://www.webmastersite.net/]]
 * [[WSN Gallery|http://www.webmastersite.net/]]
 * [[WSN Knowledge Base|http://www.webmastersite.net/]]
