@@ -14,7 +14,7 @@ New to WhatWeb?
 
 * **Download**
   * [[WhatWeb 0.4.5|http://www.morningstarsecurity.com/downloads/whatweb-0.4.5.tar.gz]] - Stable - August 17th 2010
-  * [[WhatWeb 0.4.6 Development Build|http://github.com/urbanadventurer/WhatWeb/archives/master]]
+  * [[WhatWeb 0.4.6-dev|http://github.com/urbanadventurer/WhatWeb/archives/master]] - Development Build
 * Check out the [[Features|Features]] which have earned WhatWeb community [[recognition|Credits]].
 * [[Learn what makes WhatWeb a next generation web scanner|https://github.com/urbanadventurer/WhatWeb/wiki/Related-Projects]].
 * Find out how to [[Install WhatWeb|Installation]], see the list of [[Plugins|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]] or find out about WhatWeb [[Usage|Usage]] and [[Advanced Usage|Advanced Usage]].
@@ -29,8 +29,8 @@ News
 * WhatWeb's first birthday! One year since WhatWeb 0.3 was released on November 2nd 2009 at Kiwicon III.
 * [[WhatWeb has been integrated into BackBox|http://twitter.com/backboxlinux/status/3858305776623616]].
 * [[WhatWeb|http://www.morningstarsecurity.com/research/whatweb/]] and [[BlindElephant|http://blindelephant.sourceforge.net/]] were featured in the How Does Your Gut Stack Up presentation at [[Kiwicon4|https://kiwicon.org/the-con/talks/]].
-  * [[How Does Your Gut Stack Up - no videos|http://whatweb.net/Kiwicon4_2010_HowDoesYourGutStackUp_novids.zip]] - 6,890 KB
-  * [[How Does Your Gut Stack Up - slides+videos|http://whatweb.net/Kiwicon4_2010_HowDoesYourGutStackUp_nsv.zip]] - Low Quality NSV - 14,452 KB
+  * How Does Your Gut Stack Up - no videos - 6,890 KB
+  * How Does Your Gut Stack Up - slides+videos - Low Quality NSV - 14,452 KB
 
 **October 2010**
 
@@ -81,7 +81,7 @@ News
 Development
 -----------------------
 
-Read the developer [[Discussion|Discussion]] regarding the future of WhatWeb.
+Read the WhatWeb [[RoadMap|Roadmap]] and developer [[Discussion|Discussion]] regarding the future of WhatWeb.
 
 **Core**
 
@@ -92,7 +92,7 @@ Read the developer [[Discussion|Discussion]] regarding the future of WhatWeb.
 **Plugins**
 
 * [[Latest Plugins|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
-  * A list of plugins in the latest development build.
+  * All plugins in the latest development build.
 * [[Plugins [Pending]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BPending%5D]]
   * Plugins pending peer-review and testing.
 * [[Plugins [To Update]|https://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTo-Update%5D]]
