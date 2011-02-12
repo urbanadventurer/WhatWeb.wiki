@@ -74,6 +74,7 @@ A few proof of concept bash scripts were written to demonstrate the simplicity w
 * Data Mine - [[mysql-mine|https://gist.github.com/785786]] - a simple script to mine mysql host & credentials from Google.
 * Data Mine - [[htpasswd-mine|https://gist.github.com/788551]] - a simple script to mine .htpasswd credentials from Google.
 * Data Mine - [[phpinfo-mine|https://gist.github.com/791666]] - a simple script to mine phpinfo() details from Google.
+* Data Mine - [[php-error-mine|https://gist.github.com/823841]] - a simple script to mine details from php errors from Google.
 * Locate Device - [[qnap-nas-mine|https://gist.github.com/796428]] - a simple script to locate and fingerprint QNAP-NAS devices from Google.
 * Locate Device - [[cisco-ip-phone-mine|https://gist.github.com/796445]] - a simple script to locate and fingerprint Cisco-IP-Phone devices from Google.
 * Defense - [[rfi-scanner-bot-mine|https://gist.github.com/796468]] - a simple script to locate and extract the command and control details from RFI-Scanner bot config files from Google.
