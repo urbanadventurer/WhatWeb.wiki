@@ -156,46 +156,8 @@ Like this:
 http://vesti.ru ERROR: wrong status line: "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">"
 ```
 
-and this:
+This example is due to a broken HTTP server returning HTML source and no HTTP headers. You can find a few of these on ShodanHQ by searching for `-HTTP -SIP -FTP -400 html`
 
-```text
-http://ubi.com/US/ ERROR: bad URI(is not URI?): './default.aspx'>
-
-</head>
-<body>
-
-
-
-</body>
-</html>
-```
-
-The first is due to a broken HTTP server returning HTML source and no HTTP headers. You can find a few of these on ShodanHQ by searching for `-HTTP -SIP -FTP -400 html`
-
-The second is due to a poor regex on the following two lines in `./whatweb` :
-
-```text
-1167: if body =~ /<meta[^>]*http\-equiv[^>]*refresh[^>]*url=([^\"]*)/i
-1168: metarefresh=body.scan(/<meta[^>]*http\-equiv[^>]*refresh[^>]*url=([^\"]*)/i)[0].to_s
-```
-
-Unless I'm mistaken, the correct regex should be :
-
-```text
-1167: if body =~ /<meta[^>]*http\-equiv[^>]*refresh[^>]*url=([^"^']*)[^>]*>/i
-1168: metarefresh=body.scan(/<meta[^>]*http\-equiv[^>]*refresh[^>]*url=([^"^']*)[^>]*>/i)[0].to_s
-```
-
-or, alternatively :
-
-```text
-1167: if body =~ /<meta[\s]+http\-equiv[\s]*=[\s]*['"]?refresh['"]?[^>]+content[\s]*=[^>]*[0-9]+;[\s]*url=['"]?([^"^'^>]+)['"]?[^>]*>/i
-1168: metarefresh=body.scan(/<meta[\s]+http\-equiv[\s]*=[\s]*['"]?refresh['"]?[^>]+content[\s]*=[^>]*[0-9]+;[\s]*url=['"]?([^"^'^>]+)['"]?[^>]*>/i)[0].to_s
-```
-
-This successfully extracts the URL even when the tag is malformed, such as :
-
-`<meta http-equiv=Refresh content=0;URL='./default.aspx'>`
 
 **Plugin Errors**
 
