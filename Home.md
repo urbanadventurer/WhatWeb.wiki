@@ -9,6 +9,12 @@
                          $$$$$$ $$$$$ $$$$  $$$ $$$$  $$$     $$$$     $$$$$$ $$$$$ $$$$$$$$$ $$$$$$$$$'                         
 ```
 
+Identify content management systems (CMS), blogging platforms, stats/analytics packages, javascript libraries, servers and more. When you visit a website in your browser the transaction includes many unseen hints about how the webserver is set up and what software is delivering the webpage. Some of these hints are obvious, eg. "Powered by XYZ" and others are more subtle. WhatWeb recognises these cues and reports what it finds.
+
+WhatWeb has over 600 plugins and needs community support to develop more. Plugins can identify systems with obvious identifying hints removed by also looking for subtle clues. For example, a WordPress site might remove the tag <meta name="generator" content="WordPress 2.6.5"> but the WordPress plugin also looks for "wp-content" which is less easy to disguise. Plugins are flexible and can return any datatype, for example plugins can return version numbers, email addresses, account ID's and more.
+
+There are both passive and aggressive plugins. Passive plugins use information on the page, in cookies and in the URL to identify the system. A passive request is as light weight as a simple GET / HTTP/1.1 request. Aggressive plugins guess URLs and request more files. Plugins are easy to write, you don't need to know ruby to make them.
+
 New to WhatWeb?
 ----------------------
 
@@ -24,13 +30,19 @@ New to WhatWeb?
 News
 -----------------------
 
+**December 2010**
+
+* WhatWeb added to [[VulnerabilityAssessment.co.uk|http://www.vulnerabilityassessment.co.uk/whatweb.htm]]
+
 **November 2010**
 
 * WhatWeb's first birthday! One year since WhatWeb 0.3 was released on November 2nd 2009 at Kiwicon III.
 * [[WhatWeb has been integrated into BackBox|http://twitter.com/backboxlinux/status/3858305776623616]].
+* WhatWeb added to the Rochester Institute of Technology [[SPARSA Wiki|http://sparsa-wiki.rit.edu/index.php/Tactical_Web_Application_Penetration_Testing_Methodology]] (Security Practices and Research Student Association)
 * [[WhatWeb|http://www.morningstarsecurity.com/research/whatweb/]] and [[BlindElephant|http://blindelephant.sourceforge.net/]] were featured in the How Does Your Gut Stack Up presentation at [[Kiwicon4|https://kiwicon.org/the-con/talks/]].
   * How Does Your Gut Stack Up - no videos - 6,890 KB
   * How Does Your Gut Stack Up - slides+videos - Low Quality NSV - 14,452 KB
+  * How Does Your Gut Stack Up - slides+videos - High Quality AVI - ~115MB
 
 **October 2010**
 
@@ -81,7 +93,7 @@ News
 Development
 -----------------------
 
-Read the WhatWeb [[RoadMap|Roadmap]] and developer [[Discussion|Discussion]] regarding the future of WhatWeb.
+Read the [[RoadMap|Roadmap]] and developer [[Discussion|Discussion]] regarding the future of WhatWeb.
 
 **Core**
 
