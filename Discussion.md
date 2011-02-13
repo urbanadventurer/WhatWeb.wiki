@@ -15,7 +15,7 @@ We've been tearing webpages apart and fingerprinting them piece by piece. We've 
 * never take choices away from the user. each automatic decision should be a default for a configurable option. examples: follow redirects.
 * avoid premature over-engineering. do not implement core code to handle types of information that few plugins currently return. allow plugins to return the information in generic formats such as :string instead. wait until many plugins are returning the same type of information, such as operating system, filepaths, versions, or modules before considering how to solve this problem in the core. premature over-engineering is the type of error that kills a project.
 * When a solution to a problem is inelegant then do not implement it in WhatWeb. Instead continue to meditate on the problem for as long as required. If you need a fast solution then hack up your own version of WhatWeb and do not introduce the patch into the core, I have done this many times.
-* whatweb must grow horizontally and vertically together. whatweb must be good at solving a type of problem before entering a new area. for example, whatweb must be competent at identifying a system before it starts becoming good at identifying versions of systems. if whatweb is known to be patchy in it's coverage this could kill the project. this is the rationale behind not implementing security checks yet.
+* whatweb must grow horizontally and vertically together. whatweb must be good at solving a type of problem before entering a new area. for example, whatweb must be competent at identifying a system before it starts becoming good at identifying versions of systems. if whatweb is known to be patchy in it's coverage this could kill the project. this is the rationale behind not implementing security checks yet. this also works with the unix philosophy of doing one thing but doing it really well.
 * breaking backwards compatibility is OK.
 
 **Multi-App plugins**
@@ -256,5 +256,24 @@ URL encode every special character for the path
 
 
 There should also be options for saving to DBs like gridfs, etc
+
+
+***
+
+### Custom Plugins
+bcoles: "how goddam hard it is to use custom plugin"
+
+aims of the feature: 
+reduce barrier to entry for custom searching with whatweb and remove the need for anyone to write this
+
+> echo "GET / HTTP/1.0\nHost: example.com\n\n" | nc exampels.com 80 | grep '/tpl_image/by_phpmysport.gif" border="0"'
+
+
+option1
+--custom-plugin-text, --custom-plugin-regex
+
+option2
+--find-text, --find-regex, --find-md5 might be better
+
 
 
