@@ -268,6 +268,7 @@ reduce barrier to entry for custom searching with whatweb and remove the need fo
 
 > echo "GET / HTTP/1.0\nHost: example.com\n\n" | nc exampels.com 80 | grep '/tpl_image/by_phpmysport.gif" border="0"'
 
+This feature should provide a gentle introduction into custom usage of whatweb and eventually lead into plugin writing.
 
 option1
 --custom-plugin-text, --custom-plugin-regex
