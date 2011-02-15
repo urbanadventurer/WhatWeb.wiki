@@ -197,7 +197,7 @@ bcoles: Using HTTP authorization for WWW-Authenticate would be nice for fingerpr
 
 ------------------------
 
-### Perhaps escape `[ ]` brackets in output? (Solved)
+### Perhaps escape `[ ]` brackets in output? (Status: Solved)
 
 For example, `<title>SMC[231] Console</title>` would currently return `Title[SMC[231] Console]` but perhaps the `[ ]` should be escaped with backslashes or URL encoded `Title[SMC%5B231%5D Console]`
 
@@ -205,7 +205,7 @@ Andrew: The solution is to use the URL encoded version of the square brackets an
 
 ------------------------
 
-### Should :text=> matches be case insensitive? (Solved)
+### Should :text=> matches be case insensitive? (Status: Solved)
 
 bcoles: Case insensitive matches are currently done with regex. Regex matches are slower than text matches, however making text matches case insensitive would require changing many of the text matches to regex. Text matches are case sensitive for this reason.
 
@@ -219,13 +219,14 @@ Aung Khant: Some frameworks issue unique error response when we do invalid post 
 
 bcoles: post can be achieved with custom ruby but POST request support would be worth adding. Also support for OPTIONS requests may be useful, for example WebDav.
 
+------------------------
 
 ### Should WhatWeb exploit vulnerabilities to test them?
 
 Andrew: No. Not yet at least. I want good coverage of plugins to identify systems first including aggressive plugins to detect exact version numbers.
 Plugins that test for vulnerabilities if or when introduced should be at a different aggression level, maybe 5.
 
-
+------------------------
 
 ### How should WhatWeb save/store webpages?
 
@@ -257,24 +258,37 @@ URL encode every special character for the path
 
 There should also be options for saving to DBs like gridfs, etc
 
-
-***
+------------------------
 
 ### Custom Plugins
-bcoles: "how goddam hard it is to use custom plugin"
 
-aims of the feature: 
-reduce barrier to entry for custom searching with whatweb and remove the need for anyone to write this
+This feature should provide a gentle introduction into custom usage of WhatWeb and eventually lead into plugin writing.
 
-> echo "GET / HTTP/1.0\nHost: example.com\n\n" | nc exampels.com 80 | grep '/tpl_image/by_phpmysport.gif" border="0"'
+Aims of the feature :
 
-This feature should provide a gentle introduction into custom usage of whatweb and eventually lead into plugin writing.
+Reduce barrier to entry for custom searching with WhatWeb and remove the need for anyone to write this :
 
-option1
+`echo "\n\n" | netcat whatweb.net 80 | grep -Eo "<title>([^<]+)<\/title>"`
+
+For example:
+
+`$ ./whatweb --custom-plugin "{:version=>/<title>([^<]+)<\/title>/i,:regexp_offset=>0}" whatweb.net`
+
+This option allows WhatWeb to act as a powerful, threaded, grep-engine for HTTP(S).
+
+Unfortunately the `--custom-plugin` option needs to be escaped and in some cases double-escaped as it parsed directly from the command-line. This results in a complicated and unreadable command line argument.
+
+Splitting each match method up into its own command line argument would help reduce the complexity :
+
+option 1
 --custom-plugin-text, --custom-plugin-regex
 
-option2
---find-text, --find-regex, --find-md5 might be better
+option 2
+--find-text, --find-regex, --find-md5
 
+option 3
+--match-text, --match-regex, --match-md5
 
+option 4
+--grep-text, --grep-regex, --grep-md5
 
