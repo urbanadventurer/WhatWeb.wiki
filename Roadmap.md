@@ -5,15 +5,13 @@ Note: The roadmap is brand new and still under development. For the moment it's 
 
 **Issues**
 
-These issues will need to be resolved :
-
-* [[Issue 36|https://github.com/urbanadventurer/WhatWeb/issues/issue/36]]
-* [[Issue 37|https://github.com/urbanadventurer/WhatWeb/issues/issue/37]]
+* [[Issue 36|https://github.com/urbanadventurer/WhatWeb/issues/issue/36]] - `new redirecting broken` error caused by meta refresh regex in ./whatweb
+* [[Issue 37|https://github.com/urbanadventurer/WhatWeb/issues/issue/37]] - Matches throwing `TypeError at ./lib/output.rb:36 - can't convert String into Array`
 
 **Sweep and Clear Campaign**
 
-Progress: ~30%
+Progress: ~35%
 
 * Update plugin architecture to accept `:offset=>x` in place of `:regexp_offset=>x`
   * Update all plugins to reflect this change
-* Update all plugins using `:x=>@body.scan(//)` in `passive[]` to use the new `:x=>//, :regexp_offset=>x` method in `matches[]`. Approximately 190 plugins remaining.
+* Update all plugins using `:x=>@body.scan(//)` in `passive` to use the new `:x=>//, :regexp_offset=>x` method in `matches[]`. Approximately 170 plugins remaining.
