@@ -10,8 +10,7 @@ Note: The roadmap is brand new and still under development. For the moment it's 
 
 **Sweep and Clear Campaign**
 
-Progress: ~35%
-
-* Update plugin architecture to accept `:offset=>x` in place of `:regexp_offset=>x`
-  * Update all plugins to reflect this change
-* Update all plugins using `:x=>@body.scan(//)` in `passive` to use the new `:x=>//, :regexp_offset=>x` method in `matches[]`. Approximately 170 plugins remaining.
+* Update plugin architecture to accept `:offset=>x` in place of `:regexp_offset=>x` and update all plugins to reflect this change.
+  * Progress: 0% - This update is script-able and can be completed at any time.
+* Update all plugins using `:x=>@body.scan(//)` in `passive` to use the new `:x=>//, :regexp_offset=>x` method in `matches[]`.
+  * Progress: ~25% - Approximately 150 plugins remaining.
