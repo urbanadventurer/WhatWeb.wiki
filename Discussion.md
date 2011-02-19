@@ -228,6 +228,24 @@ Plugins that test for vulnerabilities if or when introduced should be at a diffe
 
 ------------------------
 
+### Returning Data
+
+According to the WhatWeb design philosophy: avoid premature over-engineering. Do not implement core code to handle types of information that few plugins currently return.
+
+The following are candidates as data-types for plugins to return (such as `:version`, `:string`, `:firmware`, etc) as it may be useful to separate them from results in `:string=>` :
+
+* `:os=>`
+  * 18 instances of `":string=>\"OS:"` in `plugins/*`
+  * There's other plugins which return the data without the "OS:" prefix
+* `:hostname=>`
+  * Internal host name - not widely used
+* `:ip=>`
+  * Used for internal IP addresses and the IP plugin - not widely used
+* `:mac=>`
+  * MAC address - not widely used
+
+------------------------
+
 ### How should WhatWeb save/store webpages?
 
 add option to save html files and headers. optional folder.
@@ -274,9 +292,9 @@ For example:
 
 `$ ./whatweb --custom-plugin "{:version=>/<title>([^<]+)<\/title>/i,:regexp_offset=>0}" whatweb.net`
 
-This option allows WhatWeb to act as a powerful, threaded, grep-engine for HTTP(S).
+This option allows WhatWeb to act as a powerful, threaded, grep-powered platform for HTTP(S).
 
-Unfortunately the `--custom-plugin` option needs to be escaped and in some cases double-escaped as it parsed directly from the command-line. This results in a complicated and unreadable command line argument.
+Unfortunately the `--custom-plugin` option needs to be escaped and in some cases, such as `:regexp=>//`, needs to be double-escaped as it parsed directly from the command-line. This results in a complicated and unintuitive command line argument.
 
 Splitting each match method up into its own command line argument would help reduce the complexity :
 
@@ -292,3 +310,20 @@ option 3
 option 4
 --grep-text, --grep-regex, --grep-md5
 
+------------------------
+
+### Extract Injection Points
+
+Andre Gironda: i would love to see WhatWeb identify candidate insertion points for testing - especially marking insertion points that are user controllable HTML element attributes
+
+bcoles: any suggestions on how the results for candidates for insertion should be formatted?
+
+Andre Gironda: ProxMon and Casaba Watcher tools do it right - they are open-source
+
+bcoles: This could be achieved with a plugin. Something like :
+
+* GET params: split base_uri by ? then &
+  * Extract params from `/base_uri[^'"]+\?([^=]+)=([^&]+)/`
+* POST params: look for `<form>` and `<input>` and extract the id
+* Elements: grep for the GET param values and extract the relevant HTML element type
+  * Will most likely result in false positives unless non-default GET parameter values are sent
