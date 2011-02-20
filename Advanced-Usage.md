@@ -180,6 +180,16 @@ $ ./whatweb -a 1 example.com --log-xml scan.xml
 
 Then open `scan.xml` from the current working directory in your favorite browser.
 
+**MagicTree XML**
+
+WhatWeb can generate output which is compatible with the [[MagicTree|http://www.gremwell.com/what_is_magictree]] XML format using the `--log-magictree` command line option. For example:
+
+```bash
+$ ./whatweb -a 1 microsoft.com --log-magictree scan.xml
+```
+
+![$ ./whatweb -a 1 microsoft.com --log-magictree scan.xml](http://whatweb.net/magictree.jpg)
+
 **Logging to MongoDB**
 
 You need the Charset plugin which requires the gem 'rchardet' for proper operation. Be warned, this eats CPU which is why it is in the plugins-disabled folder.
