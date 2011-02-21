@@ -2,7 +2,7 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** yehgdotnet **
 
-cm3 cms - http://www.cm3cms.com/ (Largely found in .au)
+* cm3 cms - [[http://www.cm3cms.com/]](Largely found in .au)
 
 
 ***
