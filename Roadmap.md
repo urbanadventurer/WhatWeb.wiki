@@ -7,6 +7,8 @@ Note: The roadmap is brand new and still under development. For the moment it's 
 
 * [[Issue 36|https://github.com/urbanadventurer/WhatWeb/issues/issue/36]] - `new redirecting broken` error caused by meta refresh regex in ./whatweb
 * [[Issue 37|https://github.com/urbanadventurer/WhatWeb/issues/issue/37]] - Matches throwing `TypeError at ./lib/output.rb:36 - can't convert String into Array`
+* [[Issue 38|https://github.com/urbanadventurer/WhatWeb/issues/issue/38]] - Custom-Plugin, when defined, is not automatically added to the selected plugins
+* [[Issue 39|https://github.com/urbanadventurer/WhatWeb/issues/issue/39]] - XML and MagicTree XML is malformed when appended to a log file
 
 **Sweep and Clear Campaign**
 
