@@ -14,9 +14,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** bcoles **
 
-* MDPro
-* Seditio
-* Scoop
 * [[WSN Links|http://www.webmastersite.net/]]
 * [[WSN Gallery|http://www.webmastersite.net/]]
 * [[WSN Knowledge Base|http://www.webmastersite.net/]]
