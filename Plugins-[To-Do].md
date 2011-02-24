@@ -14,11 +14,6 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** bcoles **
 
-* [[Kandidat CMS|http://www.kan-studio.ru/]]
-* [[Pub-Me CMS|http://www.pub-me.com/]]
-* [[Ronny CMS|http://www.ronny-cms.ru/]]
-* [[RoSPORA|http://code.google.com/p/rospora/]]
-* [[phpLiterAdmin|http://code.google.com/p/phpliteradmin/]]
 * [[WSN Links|http://www.webmastersite.net/]]
 * [[WSN Gallery|http://www.webmastersite.net/]]
 * [[WSN Knowledge Base|http://www.webmastersite.net/]]
