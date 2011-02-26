@@ -62,7 +62,6 @@ These apps are mostly from bugtraq and exploit-db :
 * digiSHOP
 * Digger Solutions Newsletter Open Source
 * [[DM Filemanager|http://filemanager.dutchmonkey.com/]]
-* Dolphin
 * [[DZCP|http://www.dzcp.de/]]
 * [[Ecomat CMS|http://www.ecomat.ch/]]
 * Edgephp Clickbank Affiliate Marketplace
@@ -77,11 +76,7 @@ These apps are mostly from bugtraq and exploit-db :
 * iNet Online Community
 * [[infinix|http://sourceforge.net/projects/infinix/]]
 * [[IXXO Cart for Joomla|http://www.php-shop-system.com/]]
-* Lara
-* [[Micro CMS|http://www.micro-cms.com/]]
-* [[MetInfo|http://www.metinfo.cn/]]
 * MyCart
-* [[MyBB|http://www.mybb.com/]]
 * [[MultiPowUpload|http://www.element-it.com/]]
 * [[Novaboard|http://www.novaboard.net/]]
 * [[NinkoBB|http://ninkobb.com/]]
@@ -111,33 +106,9 @@ These apps are mostly from bugtraq and exploit-db :
 * ZeeNetworking
 * zf-cms
 * JBI CMS
-* MiniBB
 * JAF CMS
-* Site2Nite Business eListings
 * Online Work Order System (OWOS) Professional Edition
 * Comrie Software Pay Roll Time Sheet & Punch Card
-* Site2Ntite Vacation Rental (VRBO) Listings
-
-```ruby
-# 4 ShodanHQ results for WWW-Authenticate: Basic realm="GoogleDB"
-examples %w|
-62.241.56.221
-62.241.55.220
-82.210.35.116
-82.210.34.117
-|
-
-# Passive #
-def passive
-    m=[]
-
-    # WWW Authenticate Realm
-    m << { :name=> "WWW Authenticate Realm" } if @meta["www-authenticate"] =~ /Basic realm="GoogleDB"/
-
-    m
-
-end
-```
 
 **Hacker Safe Scans**
 
