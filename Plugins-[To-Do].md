@@ -14,6 +14,11 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** bcoles **
 
+* [[Tycoon CMS|http://sourceforge.net/projects/tycooncms/]]
+* [[Site2Nite|http://www.site2nite.com/]]
+* [[SugarCRM|http://www.sugarcrm.com/]]
+* Simploo CMS
+* PHPShop
 * [[WSN Links|http://www.webmastersite.net/]]
 * [[WSN Gallery|http://www.webmastersite.net/]]
 * [[WSN Knowledge Base|http://www.webmastersite.net/]]
