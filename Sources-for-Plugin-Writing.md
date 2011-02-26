@@ -40,7 +40,6 @@ These apps are mostly from bugtraq and exploit-db :
 
 * [[Swiftlet|http://swiftlet.org/]]
 * [[Helma|http://helma.org/]] (eg, www.pcapr.com)
-* [[Obcommerce|http://www.obcommerce.org/]]
 * AJ Article Persistent
 * AJ HYIP MERIDIAN
 * AJ HYIP PRIME
@@ -58,7 +57,6 @@ These apps are mostly from bugtraq and exploit-db :
 * BS Scripts Directory
 * [[Django|http://www.djangoproject.com/]]
 * [[DBHcms|http://www.drbenhur.com/]]
-* [[DeluxeBB|http://www.deluxebb.com/]]
 * digiSHOP
 * Digger Solutions Newsletter Open Source
 * [[DM Filemanager|http://filemanager.dutchmonkey.com/]]
@@ -81,7 +79,6 @@ These apps are mostly from bugtraq and exploit-db :
 * [[Novaboard|http://www.novaboard.net/]]
 * [[NinkoBB|http://ninkobb.com/]]
 * [[OrangeHRM|http://www.orangehrm.com/]]
-* [[Pecio CMS|http://www.pecio-cms.com/]]
 * [[PageDirector CMS|http://www.customerparadigm.com/index/17/pageDirector.php]]
 * PHP auctions
 * PHP Lowbids
