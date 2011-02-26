@@ -38,36 +38,27 @@ If you discover that an application on this list is extremely outdated, does not
 
 These apps are mostly from bugtraq and exploit-db :
 
-* [[Swiftlet|http://swiftlet.org/]]
-* [[Helma|http://helma.org/]] (eg, www.pcapr.com)
 * AJ Article Persistent
 * AJ HYIP MERIDIAN
 * AJ HYIP PRIME
 * Allomani - Super Multimedia
 * Angel LMS
 * Azaronline Design
-* [[BaconMap|http://http://baconmap.nmsu.edu/]]
 * Bilder Upload Script
-* [[BlogBird|http://www.blogbird.nl/]]
-* [[BloofoxCMS|http://bloofox.com/]]
 * BS Auction
 * BS Auto Classifieds 
 * BS Classifieds Ads
 * BS Events Directory
 * BS Scripts Directory
-* [[Django|http://www.djangoproject.com/]]
 * [[DBHcms|http://www.drbenhur.com/]]
 * digiSHOP
 * Digger Solutions Newsletter Open Source
 * [[DM Filemanager|http://filemanager.dutchmonkey.com/]]
 * [[DZCP|http://www.dzcp.de/]]
-* [[Ecomat CMS|http://www.ecomat.ch/]]
 * Edgephp Clickbank Affiliate Marketplace
 * eoCMS
 * E-Php Content Management System
 * eLouai's Force Download Script
-* [[Energine|http://energine.org/]]
-* [[Entrans|http://entrans.sourceforge.net/]]
 * Expression CMS
 * Free PHP photo gallery script
 * IBM Bladecenter Management
