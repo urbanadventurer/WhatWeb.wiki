@@ -88,7 +88,6 @@ These apps are mostly from bugtraq and exploit-db :
 * [[OrangeHRM|http://www.orangehrm.com/]]
 * [[Pecio CMS|http://www.pecio-cms.com/]]
 * [[PageDirector CMS|http://www.customerparadigm.com/index/17/pageDirector.php]]
-* PHPShop
 * PHP auctions
 * PHP Lowbids
 * PHP Coupon Script
@@ -100,15 +99,9 @@ These apps are mostly from bugtraq and exploit-db :
 * Pre Web Host System
 * Pre Multi-Vendor Shopping Malls
 * PTCPay
-* [[Seo Panel|http://www.seopanel.in/]]
 * [[Simpli Easy (AFC Simple) Newsletter|http://scubadivingcalculators.com/simpli-easy-newsletter.php]]
 * Simple Document Management System
-* [[Simple Forum PHP|http://www.simpleforumphp.com/]] [[demo|http://www.simpleforumphp.com/demo_forum.php]]
-* Simploo CMS
 * [[TFTgallery|http://prdownloads.sourceforge.net/tftgallery/]]
-* [[Site2Nite|http://www.site2nite.com/]]
-* [[SugarCRM|http://www.sugarcrm.com/]]
-* [[Tycoon CMS|http://sourceforge.net/projects/tycooncms/]]
 * [[W-Agora|http://www.w-agora.com/en/demos.php]]
 * Wiccle Web Builder CMS / iWiccle CMS Community Builder
 * YPNinc JokeScript
@@ -120,13 +113,10 @@ These apps are mostly from bugtraq and exploit-db :
 * JBI CMS
 * MiniBB
 * JAF CMS
-* SweetRice CMS
 * Site2Nite Business eListings
 * Online Work Order System (OWOS) Professional Edition
 * Comrie Software Pay Roll Time Sheet & Punch Card
 * Site2Ntite Vacation Rental (VRBO) Listings
-* MetInfo
-* [[Xnova Legacies|http://www.xnova-ng.org/]]
 
 ```ruby
 # 4 ShodanHQ results for WWW-Authenticate: Basic realm="GoogleDB"
