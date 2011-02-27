@@ -57,13 +57,9 @@ These apps are mostly from bugtraq and exploit-db :
 * eoCMS
 * E-Php Content Management System
 * eLouai's Force Download Script
-* Expression CMS
 * Free PHP photo gallery script
 * IBM Bladecenter Management
 * iNet Online Community
-* [[IXXO Cart for Joomla|http://www.php-shop-system.com/]]
-* MyCart
-* [[MultiPowUpload|http://www.element-it.com/]]
 * [[PageDirector CMS|http://www.customerparadigm.com/index/17/pageDirector.php]]
 * PHP auctions
 * PHP Lowbids
@@ -75,7 +71,6 @@ These apps are mostly from bugtraq and exploit-db :
 * Pre SoftClones Marketing Management System
 * Pre Web Host System
 * Pre Multi-Vendor Shopping Malls
-* PTCPay
 * [[Simpli Easy (AFC Simple) Newsletter|http://scubadivingcalculators.com/simpli-easy-newsletter.php]]
 * Simple Document Management System
 * Wiccle Web Builder CMS / iWiccle CMS Community Builder
