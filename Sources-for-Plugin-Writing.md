@@ -50,11 +50,9 @@ These apps are mostly from bugtraq and exploit-db :
 * BS Classifieds Ads
 * BS Events Directory
 * BS Scripts Directory
-* [[DBHcms|http://www.drbenhur.com/]]
 * digiSHOP
 * Digger Solutions Newsletter Open Source
 * [[DM Filemanager|http://filemanager.dutchmonkey.com/]]
-* [[DZCP|http://www.dzcp.de/]]
 * Edgephp Clickbank Affiliate Marketplace
 * eoCMS
 * E-Php Content Management System
@@ -63,13 +61,9 @@ These apps are mostly from bugtraq and exploit-db :
 * Free PHP photo gallery script
 * IBM Bladecenter Management
 * iNet Online Community
-* [[infinix|http://sourceforge.net/projects/infinix/]]
 * [[IXXO Cart for Joomla|http://www.php-shop-system.com/]]
 * MyCart
 * [[MultiPowUpload|http://www.element-it.com/]]
-* [[Novaboard|http://www.novaboard.net/]]
-* [[NinkoBB|http://ninkobb.com/]]
-* [[OrangeHRM|http://www.orangehrm.com/]]
 * [[PageDirector CMS|http://www.customerparadigm.com/index/17/pageDirector.php]]
 * PHP auctions
 * PHP Lowbids
@@ -84,8 +78,6 @@ These apps are mostly from bugtraq and exploit-db :
 * PTCPay
 * [[Simpli Easy (AFC Simple) Newsletter|http://scubadivingcalculators.com/simpli-easy-newsletter.php]]
 * Simple Document Management System
-* [[TFTgallery|http://prdownloads.sourceforge.net/tftgallery/]]
-* [[W-Agora|http://www.w-agora.com/en/demos.php]]
 * Wiccle Web Builder CMS / iWiccle CMS Community Builder
 * YPNinc JokeScript
 * YPNinc PHP Realty Script
