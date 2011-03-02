@@ -31,6 +31,10 @@ New to WhatWeb?
 News
 -----------------------
 
+**February 2011**
+
+* [[WhatWeb has been integrated into VulnIT 3.0|http://www.vulnit.com/en/vulnitWatch.php]]
+
 **December 2010**
 
 * WhatWeb added to [[VulnerabilityAssessment.co.uk|http://www.vulnerabilityassessment.co.uk/whatweb.htm]]
