@@ -24,6 +24,7 @@ Here's a list of sources for applications which require fingerprinting :
 
 * [[http://php.opensourcecms.com]]
 * [[http://www.free-php.net/free-php-scripts/]]
+* [[http://www.hlrnet.com/intcms.htm]]
 * [[https://secure.wikimedia.org/wikipedia/en/wiki/List_of_content_management_systems]]
 * [[http://www.microsoft.com/web/gallery/]]
 * [[http://webxadmin.free.fr/article/jsp-cms-list-1032.php]]
@@ -34,7 +35,7 @@ Here's a list of sources for applications which require fingerprinting :
 
 **Web Applications**
 
-If you discover that an application on this list is extremely outdated, does not have any examples on the internet or the source is not publicly available then please remove it.
+If you discover that an application on this list is extremely outdated, does not have any examples on the internet and the source is not publicly available then please remove it.
 
 These apps are mostly from bugtraq and exploit-db :
 
@@ -59,7 +60,6 @@ These apps are mostly from bugtraq and exploit-db :
 * eLouai's Force Download Script
 * Free PHP photo gallery script
 * IBM Bladecenter Management
-* iNet Online Community
 * [[PageDirector CMS|http://www.customerparadigm.com/index/17/pageDirector.php]]
 * PHP auctions
 * PHP Lowbids
@@ -71,7 +71,6 @@ These apps are mostly from bugtraq and exploit-db :
 * Pre SoftClones Marketing Management System
 * Pre Web Host System
 * Pre Multi-Vendor Shopping Malls
-* [[Simpli Easy (AFC Simple) Newsletter|http://scubadivingcalculators.com/simpli-easy-newsletter.php]]
 * Simple Document Management System
 * Wiccle Web Builder CMS / iWiccle CMS Community Builder
 * YPNinc JokeScript
