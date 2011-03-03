@@ -14,6 +14,11 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 ** bcoles **
 
+* Bhosted.net CMS
+* Bitrix Intranet
+* Bitrix CMS
+* Bitrix Site Manager
+* ReFlex-CMS
 * [[WSN Links|http://www.webmastersite.net/]]
 * [[WSN Gallery|http://www.webmastersite.net/]]
 * [[WSN Knowledge Base|http://www.webmastersite.net/]]
@@ -21,4 +26,3 @@ These applications are currently allocated for fingerprinting and plugin develop
 * [[WSN Classifieds|http://www.webmastersite.net/]]
 * [[WSN Directory|http://www.webmastersite.net/]]
 * [[WSN Software Directory|http://www.webmastersite.net/]]
-
