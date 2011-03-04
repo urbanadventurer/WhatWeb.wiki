@@ -5,7 +5,8 @@ These plugins are currently allocated for updating.
 ** yehgdotnet **
 
 * WWW-Authenticate [ http://www.shodanhq.com/?q=upgrade%3A ]
-
+* juniper netscreen  
+    - add url_admin (/dana-na/auth/url_admin/welcome.cgi) - IVE admin URL leakage (there is only one result in google; shodanhq - 0 results)
 ____________________________________________________________________________
 
 ### Plugin Errors and Crashes
@@ -169,29 +170,6 @@ http://194.245.135.17/ [200] HTTP-Headers[connection: close,content-type: text/h
 Here is a list of plugins and sites that cause them to crash for unknown reasons.
 
 ```text
-ERROR: Plugin CSS failed for http://kirtsy.com. the scheme https does not accept registry part: youdata_adgets.s3.amazonaws.com (or bad hostname?)
-ERROR: Plugin CSS failed for http://www.pe.com/. the scheme https does not accept registry part: youdata_adgets.s3.amazonaws.com (or bad hostname?)
-ERROR: Plugin CSS failed for http://www.i4u.com/. the scheme http does not accept registry part: static_1.i4u.com (or bad hostname?)
-ERROR: Plugin CSS failed for http://bisnis.com. the scheme http does not accept registry part: 202.158.38.162css (or bad hostname?)
-ERROR: Plugin CSS failed for http://thebloggess.com. the scheme https does not accept registry part: youdata_adgets.s3.amazonaws.com (or bad hostname?)
-ERROR: Plugin CSS failed for http://eventioz.com. the scheme http does not accept registry part: eventioz_production.s3.amazonaws.com (or bad hostname?)
-ERROR: Plugin CSS failed for http://iransportspress.com. the scheme chrome does not accept registry part: skype_ff_toolbar_win (or bad hostname?)
-ERROR: Plugin CSS failed for http://www.realufos.net/. the scheme http does not accept registry part: .webs.com (or bad hostname?)
-ERROR: Plugin CSS failed for http://godesi.com. the scheme http does not accept registry part: godesi_final (or bad hostname?)
-ERROR: Plugin CSS failed for http://www.voitureelectrique.net/. the scheme http does not accept registry part: 2708_voitureelectrique.cachecentric.net (or bad hostname?)
-ERROR: Plugin CSS failed for http://smartsituation.com. the scheme http does not accept registry part: smartsituation.comPZ_JQUERY_UI_CSS_URL (or bad hostname?)
-ERROR: Plugin CSS failed for http://tntmd.com. the scheme chrome does not accept registry part: skype_ff_toolbar_win (or bad hostname?)
-ERROR: Plugin CSS failed for http://www.fumed.com/. the scheme http does not accept registry part: 2708_0001.cachecentric.net (or bad hostname?)
-ERROR: Plugin CSS failed for http://consultoriawsipuerto.com. the scheme chrome does not accept registry part: skype_ff_toolbar_win (or bad hostname?)
-ERROR: Plugin CSS failed for http://growonline.biz. the scheme chrome does not accept registry part: skype_ff_toolbar_win (or bad hostname?)
-ERROR: Plugin CSS failed for http://www.globfreelance.com/. the scheme chrome does not accept registry part: skype_ff_toolbar_win (or bad hostname?)
-ERROR: Plugin CSS failed for http://weblite.com.au. the scheme chrome does not accept registry part: skype_ff_toolbar_win (or bad hostname?)
-ERROR: Plugin CSS failed for http://www.comparequotes.net.au/. the scheme chrome does not accept registry part: skype_ff_toolbar_win (or bad hostname?)
-ERROR: Plugin CSS failed for http://wsimarketingeninternet.com. the scheme chrome does not accept registry part: skype_ff_toolbar_win (or bad hostname?)
-ERROR: Plugin CSS failed for http://vashareklama.com. the scheme http does not accept registry part: $site (or bad hostname?)
-ERROR: Plugin CSS failed for http://futbolopolis.pl. the scheme http does not accept registry part: futbolopolis.plmodulesmod_jw_srfrtmplcompact (or bad hostname?)
-ERROR: Plugin CSS failed for http://tinnitusmasker.com. the scheme chrome does not accept registry part: skype_ff_toolbar_win (or bad hostname?)
-ERROR: Plugin CSS failed for http://www.outracoisa.com.br/. the scheme http does not accept registry part: www.outracoisa.com.brMY_THEME_URL (or bad hostname?)
 ERROR: Plugin WordPress failed for http://www.ce4arab.com/vba/. the scheme http does not accept registry part: www..com (or bad hostname?)
 ERROR: Plugin WordPress failed for http://www.letsmix.com/. the scheme http does not accept registry part: toniumlive_letsmix_blog.s3.amazonaws.com (or bad hostname?)
 ERROR: Plugin WordPress failed for http://www.voitureelectrique.net/. the scheme http does not accept registry part: 2708_voitureelectrique.cachecentric.net (or bad hostname?)
