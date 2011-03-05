@@ -41,6 +41,7 @@ Here's a list of sources for applications which require fingerprinting :
 
 **Hardware**
 
+* [[http://www.http-stats.com/WWW-Authenticate]]
 * [[http://fhscanhttplibrary.googlecode.com/svn/!svn/bc/70/HTTPCore/trunk/release/KnownRouters.ini]]
 * [[http://fhscanhttplibrary.googlecode.com/svn-history/r70/HTTPCore/trunk/release/RouterAuth.ini]]
 
