@@ -167,7 +167,7 @@ http://194.245.135.17/ [200] HTTP-Headers[connection: close,content-type: text/h
 
 **Plugin Errors**
 
-Here is a list of plugins and sites that cause them to crash for unknown reasons.
+The Wordpress plugin crashes while attempting to fingerprint the following URLs:
 
 ```text
 ERROR: Plugin WordPress failed for http://www.ce4arab.com/vba/. the scheme http does not accept registry part: www..com (or bad hostname?)
@@ -175,3 +175,13 @@ ERROR: Plugin WordPress failed for http://www.letsmix.com/. the scheme http does
 ERROR: Plugin WordPress failed for http://www.voitureelectrique.net/. the scheme http does not accept registry part: 2708_voitureelectrique.cachecentric.net (or bad hostname?)
 ERROR: Plugin WordPress failed for http://www.fumed.com/. the scheme http does not accept registry part: 2708_0001.cachecentric.net (or bad hostname?)
 ```
+
+This issue appears to be due to a lack of support for `_` characters in subdomains in the ruby URL handling, as evidenced by:
+
+```$ ./whatweb http://2708_0001.cachecentric.net/
+http://2708_0001.cachecentric.net/ ERROR: the scheme http does not accept registry part: 2708_0001.cachecentric.net (or bad hostname?)```
+
+```$ ./whatweb http://0001.cachecentric.net/ --debug
+http://0001.cachecentric.net/ [403] RackCorp-CDN[1.0.4][OS:Linux][Apache or Nginx], IP[124.158.19.21], Title[403 Forbidden], HTTPServer[rackcorpcdn/1.0.4], Country[AU]```
+
+The wordpress plugin errors when passing the URL while attempting to determine if "wp_content" strings are contained within relative URLs.
