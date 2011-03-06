@@ -41,7 +41,13 @@ Here's a list of sources for applications which require fingerprinting :
 
 **Hardware**
 
+* [[http://www.http-stats.com/Server]]
 * [[http://www.http-stats.com/WWW-Authenticate]]
+* [[http://www.shodanhq.com/browse/tag/scada]]
+* [[http://www.shodanhq.com/browse/tag/cisco]]
+* [[http://www.shodanhq.com/browse/tag/gateway]]
+* [[http://www.shodanhq.com/browse/tag/router]]
+* [[http://www.shodanhq.com/browse/tag/webcam]]
 * [[http://fhscanhttplibrary.googlecode.com/svn/!svn/bc/70/HTTPCore/trunk/release/KnownRouters.ini]]
 * [[http://fhscanhttplibrary.googlecode.com/svn-history/r70/HTTPCore/trunk/release/RouterAuth.ini]]
 
@@ -56,16 +62,18 @@ Some config files are available at the URLs listed below. Plugins have already b
 
 From `server:` HTTP header. Separate plugins for ease of maintainability and cleaner output. Plugins for many HTTP servers have already been written.
 
+* [[http://www.http-stats.com/Server]]
+* [[http://www.http-stats.com/Web-Server-Software-Full]]
+* [[http://www.shodanhq.com/?q=server]]
 * [[http://fhscanhttplibrary.googlecode.com/svn/!svn/bc/70/HTTPCore/trunk/release/Webservers.ini]]
 * [[http://fhscanhttplibrary.googlecode.com/svn/!svn/bc/70/HTTPCore/trunk/release/KnownWebservers.ini]]
-
-See [[ShodanHQ|http://www.shodanhq.com/?q=server%3A]] and [[http-stats.com|http://www.http-stats.com/Web-Server-Software-Full]] for more examples.
-
 
 **Third-Party Addons**
 
 Separate plugins for ease of maintainability and cleaner output.
 
+* [[http://trends.builtwith.com/javascript/]]
+* [[http://trends.builtwith.com/widgets/]]
 * Analytics ( Yahoo ..)
 * CaptCha (Recaptcha, ..etc)
 * Video Players (Youtube, Vimeo, ...etc)
