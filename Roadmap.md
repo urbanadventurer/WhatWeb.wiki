@@ -9,8 +9,6 @@ Note: The roadmap itself is brand new and still under development.
 
 **Updates**
 
-* Update plugin architecture to accept `:offset=>x` in place of `:regexp_offset=>x`. Additionally `:offset=>x` should be optional and default to `:offset=>0` if it is not present. `Progress: 0%`
-  * Update all plugins to reflect these changes. `Progress: 0%` - This update is script-able and can be completed at any point in time before the next stable release
 
 **Features**
 
