@@ -1,9 +1,9 @@
 Get the Source
 ----------------------
 
-* [[WhatWeb 0.4.6 Development Build|http://github.com/urbanadventurer/WhatWeb/archives/master]]
-* [[WhatWeb 0.4.5|http://www.morningstarsecurity.com/downloads/whatweb-0.4.5.tar.gz]] - August 17th 2010
-
+* [[WhatWeb 0.4.5|http://www.morningstarsecurity.com/downloads/whatweb-0.4.5.tar.gz]] - Stable - August 17th 2010
+* [[WhatWeb 0.4.6-dev|http://github.com/urbanadventurer/WhatWeb/archives/master]] - Development Build
+* [[WhatWeb 0.4.6-dev-unstable|http://github.com/bcoles/WhatWeb/archives/master]] - Unstable Development Build
 
 Source Archive
 -------------------
