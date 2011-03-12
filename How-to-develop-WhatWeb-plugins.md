@@ -1,6 +1,6 @@
 How to develop WhatWeb plugins
 =================================================
-by Andrew Horton aka urbanadventurer. MorningStar Security http://www.morningstarsecurity.com/
+by Andrew Horton aka urbanadventurer. MorningStar Security [[http://www.morningstarsecurity.com/]]
 This is a live document and is often updated.
 
 
@@ -60,8 +60,8 @@ Most plugins have a primary aim which is to identify a type of system based on s
 Secondary aims include:
 
 * Detect version, return in :version, :model, :firmware
-* Detect modules, return in :module or :modules
-* Detect usernames, return in :account or :accounts
+* Detect modules, return in :module
+* Detect usernames, return in :account
 
 Some plugins do not have the aim to identify a specific type of system. Instead they try to give information that can be used to identify unanticipated systems or can be used for all types of websites. Some examples are:
 
@@ -204,9 +204,15 @@ Line 18 contains the pattern to match. It is a regular expression but could be a
 * :ghdb - Google Hacking Database. This is a google-like query that supports a few parameters.
 * :md5 - MD5 hash of the webpage
 * :tagpattern - A pattern of the HTML tags
-* :version - If set to a regular expression it extracts the version information, if set to a string, it returns the version.
+* :version - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
+* :string - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
+* :filepath - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
+* :account - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
+* :module - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
+* :model - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
+* :firmware - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
 
-The parameters supported by ghdb are:
+The parameters supported by `:ghdb` are:
 
     * inurl: - the following string is in the URL
     * intitle: - the following string is between the <title> </title> tags
