@@ -389,66 +389,70 @@ By Googling for "silverstripe showcase" I found the official community showcase 
 Googling for "webdesign portfolio silverstripe" found some web designers with links to SilverStripe websites.
 
 The portfolio at http://smartplugsdesign.com/portfolio/ contains the following SilverStripe sites:
-    http://www.lisamarieelliott.com/
-    http://www.moonlitekustoms.com/
-    http://www.textiprints.com/
-    http://www.intandemtheatre.org/
-    http://www.stillrunnin.com/
-    http://www.enamaine.org/
+```
+http://www.lisamarieelliott.com/
+http://www.moonlitekustoms.com/
+http://www.textiprints.com/
+http://www.intandemtheatre.org/
+http://www.stillrunnin.com/
+http://www.enamaine.org/
+```
 
 The best source of samples is the community showcase because it contains a variety of websites made by different webdesigners and the websites are included in the portfolio over a period of time. Websites created over a wide period of time are useful as samples because they will run different versions of the SilverStripe software. There are 98 portfolio pages so I collected samples from pages 1, 25, 50, 75 and 98.
 
 The samples collected from the community portfolio:
-    http://www.holistichealth.com/
-    http://www.verus.com.tr/
-    http://www.latenightdisco.com/
-    http://www.arprostatecancer.org/
-    http://www.cavendishimaging.com/
-    http://beatone.co.uk/
-    http://www.loguitos.com/
-    http://www.easycash4life.com/
-    http://www.gsbc.edu/
-    http://www.bradyinc.com/
-    http://www.monjasantner.de/
-    http://www.robert80.de/
-    http://customcanvas.fritzandandre.com/
-    http://www.idee-cruises.de/
-    http://www.maklerservice-greiz.de/
-    http://www.kitesurfnelson.co.nz/
-    http://www.moto-racepaint.com/
-    http://www.hutmacherin.com/
-    http://www.fuel.ie/silverstripe
-    http://www.infinitestillness.ie/ss
-    http://www.peterpanvakantieclub.nl/
-    http://www.chapmansurfboards.com/
-    http://www.fairtradenap.net/
-    http://www.benpearce.co.nz/
-    http://www.wend.nl/
-    http://www.resoba.com/
-    http://maungataniwha.co.nz/
-    http://www.gyo.co.nz/
-    http://www.firstgalaxies.org/
-    http://www.clockwork.co.nz/
-    http://www.upstreamgroup.com/
-    http://www.moerakihavenmotel.co.nz/
-    http://www.thelightboxdesigns.com/
-    http://www.nadabakery.co.nz/
-    http://comtel.com.au/
-    http://victoriaoruwari.com/
-    http://www.demconvention.com/
-    http://www.whileyouwait.co.nz/
-    http://omb.cl/
-    http://www.executivemediasearch.com/
-    http://www.naciondnb.com/
-    http://www.thecelebritytruth.com/
-    http://www.frussian.com.ar/
-    http://unbounded.org/
-    http://www.rcaforum.org.nz/
-    http://charcoalinteriors.com.au/
-    http://www.rcaforum.org.nz/
-    http://www.andrewking.co.nz/
-    http://www.elijahlofgren.com/silverstripe/
-    http://www.silverstripe.com/
+```
+http://www.holistichealth.com/
+http://www.verus.com.tr/
+http://www.latenightdisco.com/
+http://www.arprostatecancer.org/
+http://www.cavendishimaging.com/
+http://beatone.co.uk/
+http://www.loguitos.com/
+http://www.easycash4life.com/
+http://www.gsbc.edu/
+http://www.bradyinc.com/
+http://www.monjasantner.de/
+http://www.robert80.de/
+http://customcanvas.fritzandandre.com/
+http://www.idee-cruises.de/
+http://www.maklerservice-greiz.de/
+http://www.kitesurfnelson.co.nz/
+http://www.moto-racepaint.com/
+http://www.hutmacherin.com/
+http://www.fuel.ie/silverstripe
+http://www.infinitestillness.ie/ss
+http://www.peterpanvakantieclub.nl/
+http://www.chapmansurfboards.com/
+http://www.fairtradenap.net/
+http://www.benpearce.co.nz/
+http://www.wend.nl/
+http://www.resoba.com/
+http://maungataniwha.co.nz/
+http://www.gyo.co.nz/
+http://www.firstgalaxies.org/
+http://www.clockwork.co.nz/
+http://www.upstreamgroup.com/
+http://www.moerakihavenmotel.co.nz/
+http://www.thelightboxdesigns.com/
+http://www.nadabakery.co.nz/
+http://comtel.com.au/
+http://victoriaoruwari.com/
+http://www.demconvention.com/
+http://www.whileyouwait.co.nz/
+http://omb.cl/
+http://www.executivemediasearch.com/
+http://www.naciondnb.com/
+http://www.thecelebritytruth.com/
+http://www.frussian.com.ar/
+http://unbounded.org/
+http://www.rcaforum.org.nz/
+http://charcoalinteriors.com.au/
+http://www.rcaforum.org.nz/
+http://www.andrewking.co.nz/
+http://www.elijahlofgren.com/silverstripe/
+http://www.silverstripe.com/
+```
 
 This may seem like a large number of samples to collect but I assume that some of these websites will no longer be running SilverStripe or may no longer exist at all.
 
@@ -458,22 +462,28 @@ Using Search Engines
 
 Introduction
 ------------
-Google-dorks are strings that can be used with Google to discover specific systems. There is an extensive database of google-dorks in the Google Hacking Database hosted at http://www.hackersforcharity.org/ghdb/.
+Google-dorks are strings that can be used with Google to discover specific systems. There is an extensive database of google-dorks in the Google Hacking Database:
 
-    Example: “Powered by Vsns Lemon” intitle:”Vsns Lemon”
+```
+http://www.hackersforcharity.org/ghdb/
+http://www.exploit-db.com/google-dorks/
+```
+
+`Example: "Powered by Vsns Lemon" intitle:"Vsns Lemon"`
 
 Using search engines to discover samples with google-dorks must not be the sole method used as these websites do not represent all sites on the internet running the system you are searching for. This method suffers from a selection bias. Webmasters have an incentive to remove the identifying strings discovered by google-dorks to reduce it's discoverability by malicious hackers.
 
-Some WordPress installations include the text in the footer "Powered by WordPress" while this makes an excellent string to search for to find some installations, most WordPress sites do not include this string.
+Some WordPress installations include the text in the footer `Powered by WordPress` while this makes an excellent string to search for to find some installations, most WordPress sites do not include this string.
 
 
 SilverStripe example
 --------------------
-First I searched for known google-dorks for SilverStripe by googling for "silverstripe google dork" and "silverstripe google hacking".
+First I searched for known google-dorks for SilverStripe by googling for `"silverstripe google dork"` and `"silverstripe google hacking"`.
 
 We won't know how to search for SilverStripe sites until we analyze some of the sample sites. Note that Google doesn't index html fragments, instead it just indexes words, titles, and urls.
 
-I pick one sample to check, www.cavendishimaging.com. By reading the HTML source code I notice that the following line is included: <meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
+I pick one sample to check, `www.cavendishimaging.com`. By reading the HTML source code I notice that the following line is included: `<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >`
+
 This positively identifies the site is made with SilverStripe but this content won't be indexed by google. At first glance nothing else on the page looks as though it can identify it was made with SilverStripe.
 
 
@@ -482,17 +492,19 @@ Forums for website development with the cms:
 
 Webdesign forums often have links to websites provided by the web designers. Some of these websites will be of lower quality than found in a portfolio and some will also be in the default setup. Such websites would not be included in an offical portfolio.
 
-By Googling for "silverstripe webdesign forum" I found the official SilverStripe Forum: http://silverstripe.org/connect-with-other-silverstripe-members/show/256356
+By Googling for `"silverstripe webdesign forum"` I found the official SilverStripe Forum: http://silverstripe.org/connect-with-other-silverstripe-members/show/256356
 
 Some website samples collected from the forum are:
-    http://hungryhearts.no
-    http://weonline.in
-    http://belitsky.info/work/hartmann
-    http://kunstforum.as/
-    http://www.choidoco.com/demo/
-    http://www.tobychampion.co.uk/
-    http://www.silverstripe.org.pl/
 
+```
+http://hungryhearts.no
+http://weonline.in
+http://belitsky.info/work/hartmann
+http://kunstforum.as/
+http://www.choidoco.com/demo/
+http://www.tobychampion.co.uk/
+http://www.silverstripe.org.pl/
+```
 
 
 5. Anaylze samples
@@ -502,73 +514,74 @@ I need to analyze the samples I have collected to find similarities that can be 
 
 In step 2 I collected 62 SilverStripe samples. I assume that some of these websites are incorrectly listed as SilverStripe so I will keep that in mind.
 
-    http://beatone.co.uk/
-    http://belitsky.info/work/hartmann
-    http://charcoalinteriors.com.au/
-    http://comtel.com.au/
-    http://customcanvas.fritzandandre.com/
-    http://hungryhearts.no
-    http://kunstforum.as/
-    http://maungataniwha.co.nz/
-    http://omb.cl/
-    http://unbounded.org/
-    http://victoriaoruwari.com/
-    http://weonline.in
-    http://www.andrewking.co.nz/
-    http://www.arprostatecancer.org/
-    http://www.benpearce.co.nz/
-    http://www.bradyinc.com/
-    http://www.cavendishimaging.com/
-    http://www.chapmansurfboards.com/
-    http://www.choidoco.com/demo/
-    http://www.clockwork.co.nz/
-    http://www.demconvention.com/
-    http://www.easycash4life.com/
-    http://www.elijahlofgren.com/silverstripe/
-    http://www.enamaine.org/
-    http://www.executivemediasearch.com/
-    http://www.fairtradenap.net/
-    http://www.firstgalaxies.org/
-    http://www.frussian.com.ar/
-    http://www.fuel.ie/silverstripe
-    http://www.gsbc.edu/
-    http://www.gyo.co.nz/
-    http://www.holistichealth.com/
-    http://www.hutmacherin.com/
-    http://www.idee-cruises.de/
-    http://www.infinitestillness.ie/ss
-    http://www.intandemtheatre.org/
-    http://www.kitesurfnelson.co.nz/
-    http://www.latenightdisco.com/
-    http://www.lisamarieelliott.com/
-    http://www.loguitos.com/
-    http://www.maklerservice-greiz.de/
-    http://www.moerakihavenmotel.co.nz/
-    http://www.monjasantner.de/
-    http://www.moonlitekustoms.com/
-    http://www.moto-racepaint.com/
-    http://www.naciondnb.com/
-    http://www.nadabakery.co.nz/
-    http://www.peterpanvakantieclub.nl/
-    http://www.rcaforum.org.nz/
-    http://www.resoba.com/
-    http://www.robert80.de/
-    http://www.silverstripe.com/
-    http://www.silverstripe.org.pl/
-    http://www.stillrunnin.com/
-    http://www.textiprints.com/
-    http://www.thecelebritytruth.com/
-    http://www.thelightboxdesigns.com/
-    http://www.tobychampion.co.uk/
-    http://www.upstreamgroup.com/
-    http://www.verus.com.tr/
-    http://www.wend.nl/
-    http://www.whileyouwait.co.nz/
-
+```
+http://beatone.co.uk/
+http://belitsky.info/work/hartmann
+http://charcoalinteriors.com.au/
+http://comtel.com.au/
+http://customcanvas.fritzandandre.com/
+http://hungryhearts.no
+http://kunstforum.as/
+http://maungataniwha.co.nz/
+http://omb.cl/
+http://unbounded.org/
+http://victoriaoruwari.com/
+http://weonline.in
+http://www.andrewking.co.nz/
+http://www.arprostatecancer.org/
+http://www.benpearce.co.nz/
+http://www.bradyinc.com/
+http://www.cavendishimaging.com/
+http://www.chapmansurfboards.com/
+http://www.choidoco.com/demo/
+http://www.clockwork.co.nz/
+http://www.demconvention.com/
+http://www.easycash4life.com/
+http://www.elijahlofgren.com/silverstripe/
+http://www.enamaine.org/
+http://www.executivemediasearch.com/
+http://www.fairtradenap.net/
+http://www.firstgalaxies.org/
+http://www.frussian.com.ar/
+http://www.fuel.ie/silverstripe
+http://www.gsbc.edu/
+http://www.gyo.co.nz/
+http://www.holistichealth.com/
+http://www.hutmacherin.com/
+http://www.idee-cruises.de/
+http://www.infinitestillness.ie/ss
+http://www.intandemtheatre.org/
+http://www.kitesurfnelson.co.nz/
+http://www.latenightdisco.com/
+http://www.lisamarieelliott.com/
+http://www.loguitos.com/
+http://www.maklerservice-greiz.de/
+http://www.moerakihavenmotel.co.nz/
+http://www.monjasantner.de/
+http://www.moonlitekustoms.com/
+http://www.moto-racepaint.com/
+http://www.naciondnb.com/
+http://www.nadabakery.co.nz/
+http://www.peterpanvakantieclub.nl/
+http://www.rcaforum.org.nz/
+http://www.resoba.com/
+http://www.robert80.de/
+http://www.silverstripe.com/
+http://www.silverstripe.org.pl/
+http://www.stillrunnin.com/
+http://www.textiprints.com/
+http://www.thecelebritytruth.com/
+http://www.thelightboxdesigns.com/
+http://www.tobychampion.co.uk/
+http://www.upstreamgroup.com/
+http://www.verus.com.tr/
+http://www.wend.nl/
+http://www.whileyouwait.co.nz/
+```
 
 Read the source of a couple of samples
 --------------------------------------
-Select at random 2 or 3 websites and read the HTML source carefully. Look for anything that isn't generic or anything that you wouldn't find on any website. Good places to scrutinise are headers, footers, url structures, filenames of javascript libraries and css files, and div naming schemes.
+Select at random 2 or 3 websites and read the HTML source carefully. Look for anything that isn't generic or anything that you wouldn't find on any website. Good places to scrutinise are headers, footers, URL structures, filenames of javascript libraries and CSS files, and div naming schemes.
 
 A fast visual inspection only identifies the meta generator tag:
 `<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >`
@@ -578,15 +591,15 @@ A 2nd sample shows the following tag which includes a version number.
 
 I also notice the URL format of some images is interesting, eg. `"/assets/galleries/cakes/_resampled/Banner-Nada-090.jpg"`
 
-The div id names appear generic, eg. `<div id="BgContainer">, <div id="Footer"> and <div class="footerTop">`. At this stage they aren't interesting because I expect these div names to change with themes.
+The div id names appear generic, eg. `<div id="BgContainer">`, `<div id="Footer">` and `<div class="footerTop">`. At this stage they aren't interesting because I expect these div names to change with themes.
 
 
 Collect HTML and HTTP headers from samples
 ------------------------------------------
-Make a separate folder for the plugin you are analyzing. I will make the folder, plugin-development/tests/silverstripe/
+Make a separate folder for the plugin you are analyzing. I will make the folder, `plugin-development/tests/silverstripe/`
 
 ```text
-    $ cd whatweb-0.4/plugin-development/tests
+    $ cd whatweb-0.4.6/plugin-development/tests
     $ mkdir silverstripe
     $ cd silverstripe
 ```
