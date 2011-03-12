@@ -46,6 +46,8 @@ Here's a list of sources for applications which require fingerprinting :
 * [[http://www.shodanhq.com/?q=AVR_Small_Webserver]]
 * [[http://www.shodanhq.com/?q=MiniServ]]
 * [[http://www.shodanhq.com/?q=Mbedthis-AppWeb]]
+* [[http://www.shodanhq.com/?q=Auther: Steven Wu]]
+* [[http://www.shodanhq.com/?q=WindWeb -realm]]
 * [[http://www.shodanhq.com/browse/tag/scada]]
 * [[http://www.shodanhq.com/browse/tag/cisco]]
 * [[http://www.shodanhq.com/browse/tag/gateway]]
@@ -63,7 +65,7 @@ Some config files are available at the URLs listed below. Plugins have already b
 
 **Web Servers**
 
-From `server:` HTTP header. Separate plugins for ease of maintainability and cleaner output. Plugins for many HTTP servers have already been written.
+HTTP `server:` header. Separate plugins for ease of maintainability and cleaner output. Plugins for many HTTP servers have already been written.
 
 * [[http://www.http-stats.com/Server]]
 * [[http://www.http-stats.com/Web-Server-Software-Full]]
