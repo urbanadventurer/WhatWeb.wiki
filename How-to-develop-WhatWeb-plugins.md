@@ -145,8 +145,6 @@ The list of variable names that can be declared in a plugin in this manner are:
 * examples
 * matches
 
-[[Page Name]]
-
 ```ruby
 5. # hard to identify
 6. #<a href="http://drupal.org"><img src="/dagboek/misc/powered-black-80x15.png" alt="Powered by Drupal, an open source content management system" title="Powered by Drupal, an open source content management system" width="80" height="15" /></a> </div>
@@ -206,7 +204,7 @@ Line 18 contains the pattern to match. It is a regular expression but could be a
 * :ghdb - Google Hacking Database. This is a google-like query that supports a few parameters.
 * :md5 - MD5 hash of the webpage
 * :tagpattern - A pattern of the HTML tags
-* :version - If set to a regular expression it extracts the version information, if set to a string, it returns the version. More about this later.
+* :version - If set to a regular expression it extracts the version information, if set to a string, it returns the version.
 
 The parameters supported by ghdb are:
 
@@ -1933,6 +1931,7 @@ Match Pattern 3 - 3 CSS files, layouts.css, typography.css and form.css
 
 Review the examples you have collected and decide on what type of match is best suited.
 
+```
     <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/layout.css?m=1266347738" />
     <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/typography.css?m=1266347623" />
     <link rel="stylesheet" type="text/css" href="http://www.textiprints.com/themes/textiprints/css/form.css?m=1247030621" />
@@ -1940,11 +1939,12 @@ Review the examples you have collected and decide on what type of match is best 
     <link rel="stylesheet" href="/themes/firstgalaxies/css/layout.css" type="text/css">
     <link rel="stylesheet" href="/themes/firstgalaxies/css/typography.css" type="text/css">
     <link rel="stylesheet" href="/themes/firstgalaxies/css/form.css" type="text/css">
+```
 
 I decided earlier to give this pattern a certainty of 75% because using this set of filenames for CSS files is considered best practice. I also discovered an example where the typography.css file wasn't included. I chose to not match that because three names in order is a more likely unique match.
 
 A regular expression is the best choice to match match these three css files in order:
-    /<link[^>]*stylesheet[^>]*layout.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*typography.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*form.css[^>]*>/
+`/<link[^>]*stylesheet[^>]*layout.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*typography.css[^>]*>[^<]*<link[^>]*stylesheet[^>]*form.css[^>]*>/`
 
 Including this regular expression gives us the following matches array in our plugin. Notice how a comma is included after the first match.
 
@@ -2011,19 +2011,23 @@ Match Pattern 4 - image assets url structure
 
 Review the examples you have collected and decide on what type of match is best suited.
 
-    <img src="/assets/magazine/sr6/toc/_resampled/croppedimage220165-02-Two Vietnam Vets.jpg" alt="" />
-    <img class="left noborder" src="/assets/Uploads/services/icons/fundraisers-icon.jpg" alt="Fundraisers Icon" />
+```html
+<img src="/assets/magazine/sr6/toc/_resampled/croppedimage220165-02-Two Vietnam Vets.jpg" alt="" />
+<img class="left noborder" src="/assets/Uploads/services/icons/fundraisers-icon.jpg" alt="Fundraisers Icon" />
+```
 
 This match is best found with a regular expression.
 
 Earlier I thought it didn't appear to be a unique match but a google query for "/assets/ _resampled/" returned almost entirely SilverStripe websites. I'm giving this pattern a certainty of 75% because I found at least 1 non-SilverStripe example with Google.
 
-The following regular expression will work, <img src="/assets/[^/]+/_resampled/[^"]+.jpg" . In plain english this is read as
-    <img src="/assets/anything but a slash/_resampled/anything but double quotes.jpg"
+The following regular expression will work, <img src="/assets/[^/]+/_resampled/[^"]+.jpg" . In plain english this is read as:
+
+`<img src="/assets/anything but a slash/_resampled/anything but double quotes.jpg"`
 
 Our plugin matches array now looks like:
 
-    matches [
+```ruby
+matches [
     {:name=>"meta generator tag",
     :certainty=>100,
     :regexp=>/<meta name="generator"[^>]*content="SilverStripe/},
@@ -2035,7 +2039,8 @@ Our plugin matches array now looks like:
     {:name=>"<img src="/assets/something/_resampled/something.jpg"",
     :certainty=>75,
     :regexp=>/<img src="/assets/[^/]+/_resampled/[^"]+.jpg"/}
-    ]
+]
+```
 
 Next I tested the plugin to confirm that it matches some of the samples.
 
@@ -2045,59 +2050,61 @@ Test the plugin against all the examples
 
 Test the plugin against all the example websites to test how effectively it idenfies them. Instead of testing against the saved HTML files I will test against the example URLs in the plugin so that the match that checks the cookies will work.
 
-    $ ./whatweb -psilverstripe -e
-    http://unbounded.org/ [200] SilverStripe
-    http://charcoalinteriors.com.au/ [200]
-    http://customcanvas.fritzandandre.com/ [200] SilverStripe
-    http://beatone.co.uk/ [200] SilverStripe
-    http://maungataniwha.co.nz/ [200] probably SilverStripe
-    http://hungryhearts.no [200] SilverStripe
-    http://www.benpearce.co.nz/ [200]
-    http://victoriaoruwari.com/ [200] SilverStripe
-    http://www.arprostatecancer.org/ [200]
-    http://weonline.in [200] SilverStripe
-    http://www.choidoco.com/demo/ [200] SilverStripe
-    http://www.cavendishimaging.com/ [200] SilverStripe
-    http://www.bradyinc.com/ [200] SilverStripe
-    http://www.clockwork.co.nz/ ERROR: Socket error getaddrinfo: Name or service not known
-    http://www.chapmansurfboards.com/ [200] SilverStripe
-    http://www.fairtradenap.net/ [200] probably SilverStripe
-    http://www.executivemediasearch.com/ [404]
-    http://www.fuel.ie/silverstripe [301]
-    http://www.firstgalaxies.org/ [200] SilverStripe
-    http://www.fuel.ie/silverstripe/ [200] SilverStripe
-    http://www.enamaine.org/ [200] SilverStripe
-    http://www.frussian.com.ar/ [200] SilverStripe
-    http://www.infinitestillness.ie/ss [301]
-    http://www.holistichealth.com/ [200] SilverStripe
-    http://www.gsbc.edu/ [200] SilverStripe
-    http://www.hutmacherin.com/ [301]
-    http://www.infinitestillness.ie/ss/ [200] SilverStripe
-    http://www.hutmacherin.com/start [200] probably SilverStripe
-    http://www.latenightdisco.com/ [200] SilverStripe
-    http://www.kitesurfnelson.co.nz/ [200] probably SilverStripe
-    http://www.intandemtheatre.org/ [200] SilverStripe
-    http://www.moerakihavenmotel.co.nz/ [200] SilverStripe
-    http://www.lisamarieelliott.com/ [200] SilverStripe
-    http://www.moonlitekustoms.com/ [200] SilverStripe
-    http://www.naciondnb.com/ ERROR: Socket error getaddrinfo: Name or service not known
-    http://www.maklerservice-greiz.de/ [200] SilverStripe
-    http://www.monjasantner.de/ [200] SilverStripe
-    http://www.nadabakery.co.nz/ [200] SilverStripe
-    http://www.rcaforum.org.nz/ [200] SilverStripe
-    http://www.moto-racepaint.com/ [200] SilverStripe
-    http://www.peterpanvakantieclub.nl/ [200] SilverStripe
-    http://www.robert80.de/ [200] SilverStripe
-    http://www.silverstripe.com/ [200] SilverStripe
-    http://www.stillrunnin.com/ [200] SilverStripe
-    http://www.textiprints.com/ [200] SilverStripe
-    http://www.thelightboxdesigns.com/ [200]
-    http://www.silverstripe.org.pl/ [200] SilverStripe
-    http://www.whileyouwait.co.nz/ [200] SilverStripe
-    http://www.tobychampion.co.uk/ [500]
-    http://www.wend.nl/ [200] SilverStripe
-    http://www.upstreamgroup.com/ [200] SilverStripe
-    http://www.verus.com.tr/ [200] SilverStripe
+```
+$ ./whatweb -psilverstripe -e
+http://unbounded.org/ [200] SilverStripe
+http://charcoalinteriors.com.au/ [200]
+http://customcanvas.fritzandandre.com/ [200] SilverStripe
+http://beatone.co.uk/ [200] SilverStripe
+http://maungataniwha.co.nz/ [200] probably SilverStripe
+http://hungryhearts.no [200] SilverStripe
+http://www.benpearce.co.nz/ [200]
+http://victoriaoruwari.com/ [200] SilverStripe
+http://www.arprostatecancer.org/ [200]
+http://weonline.in [200] SilverStripe
+http://www.choidoco.com/demo/ [200] SilverStripe
+http://www.cavendishimaging.com/ [200] SilverStripe
+http://www.bradyinc.com/ [200] SilverStripe
+http://www.clockwork.co.nz/ ERROR: Socket error getaddrinfo: Name or service not known
+http://www.chapmansurfboards.com/ [200] SilverStripe
+http://www.fairtradenap.net/ [200] probably SilverStripe
+http://www.executivemediasearch.com/ [404]
+http://www.fuel.ie/silverstripe [301]
+http://www.firstgalaxies.org/ [200] SilverStripe
+http://www.fuel.ie/silverstripe/ [200] SilverStripe
+http://www.enamaine.org/ [200] SilverStripe
+http://www.frussian.com.ar/ [200] SilverStripe
+http://www.infinitestillness.ie/ss [301]
+http://www.holistichealth.com/ [200] SilverStripe
+http://www.gsbc.edu/ [200] SilverStripe
+http://www.hutmacherin.com/ [301]
+http://www.infinitestillness.ie/ss/ [200] SilverStripe
+http://www.hutmacherin.com/start [200] probably SilverStripe
+http://www.latenightdisco.com/ [200] SilverStripe
+http://www.kitesurfnelson.co.nz/ [200] probably SilverStripe
+http://www.intandemtheatre.org/ [200] SilverStripe
+http://www.moerakihavenmotel.co.nz/ [200] SilverStripe
+http://www.lisamarieelliott.com/ [200] SilverStripe
+http://www.moonlitekustoms.com/ [200] SilverStripe
+http://www.naciondnb.com/ ERROR: Socket error getaddrinfo: Name or service not known
+http://www.maklerservice-greiz.de/ [200] SilverStripe
+http://www.monjasantner.de/ [200] SilverStripe
+http://www.nadabakery.co.nz/ [200] SilverStripe
+http://www.rcaforum.org.nz/ [200] SilverStripe
+http://www.moto-racepaint.com/ [200] SilverStripe
+http://www.peterpanvakantieclub.nl/ [200] SilverStripe
+http://www.robert80.de/ [200] SilverStripe
+http://www.silverstripe.com/ [200] SilverStripe
+http://www.stillrunnin.com/ [200] SilverStripe
+http://www.textiprints.com/ [200] SilverStripe
+http://www.thelightboxdesigns.com/ [200]
+http://www.silverstripe.org.pl/ [200] SilverStripe
+http://www.whileyouwait.co.nz/ [200] SilverStripe
+http://www.tobychampion.co.uk/ [500]
+http://www.wend.nl/ [200] SilverStripe
+http://www.upstreamgroup.com/ [200] SilverStripe
+http://www.verus.com.tr/ [200] SilverStripe
+```
 
 Most of the sites with a HTTP 301 status redirect to a page with a status of 200 and are identified as SilverStripe. Some sites are no longer active so I removed them from the examples list.
 
@@ -2108,29 +2115,33 @@ Extract version numbers
 -----------------------
 
 The meta generator tag sometimes contains version numbers which we want to detect.
-```text
-    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
-    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
-    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" />
-    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
-    #<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
-    #<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
-    #<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
+
 ```
+<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
+<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
+<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" />
+<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
+<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
+<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
+<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
+```
+
 To extract the version number I need to write some custom ruby code in the passive function.
 
-    if @body =~ /<meta name="generator"[^>]*content="SilverStripe [0-9\.]+/
-        v=@body.scan(/<meta name="generator"[^>]*content="SilverStripe ([0-9\.]+)/)[0].to_s
-        m << {:name=>"meta generator version", :certainty=>100, :version=>v }
-    end
+```ruby
+if @body =~ /<meta name="generator"[^>]*content="SilverStripe [0-9\.]+/
+    v=@body.scan(/<meta name="generator"[^>]*content="SilverStripe ([0-9\.]+)/)[0].to_s
+    m << {:name=>"meta generator version", :certainty=>100, :version=>v }
+end
+```
 
 Make sure that the regex patterns on the first two lines are the same.
 
-Alternatively, as of WhatWeb 0.4.6dev you can use:
+Alternatively, as of WhatWeb 0.4.6 you can use:
 
-	{ :version=>/<meta name="generator"[^>]*content="SilverStripe ([0-9\.]+)/, :version_regexp_offset=>0 },
+`{ :version=>/<meta name="generator"[^>]*content="SilverStripe ([0-9\.]+)/, :offset=>0 },`
 
-This code checks that the regular expression that has the SilverStripe version within the meta generator tag is in the HTML body. If so, it copies it into a variable called v then includes it in a hash which is put into the array of matches.
+This code checks that the regular expression that has the SilverStripe version within the meta generator tag is in the HTML body. If so, it copies it into a variable called `v` then includes it in a hash which is put into the array of matches.
 
 Testing the code shows that version numbers are being extracted. Note that if SilverStripe were to include letters after version number, eg. 2.3.5b that the letter wouldn't be recognised.
 ```text
@@ -2189,23 +2200,23 @@ We can see that only some websites include the version number in the meta genera
 
 The final plugin
 ----------------
-```text
-    Plugin.define "SilverStripe" do
-    author "Andrew Horton"
-    version "0.1"
-    description "SilverStripe is an opensource CMS written in PHP. It can run on Apache, IIS or lighthttpd. Homepage: http://www.silverstripe.com"
+```ruby
+Plugin.define "SilverStripe" do
+author "Andrew Horton"
+version "0.1"
+description "SilverStripe is an opensource CMS written in PHP. It can run on Apache, IIS or lighthttpd. Homepage: http://www.silverstripe.com"
 
-    examples %w|http://beatone.co.uk/ http://charcoalinteriors.com.au/ http://customcanvas.fritzandandre.com/ http://hungryhearts.no http://maungataniwha.co.nz/ http://unbounded.org/ http://victoriaoruwari.com/ http://weonline.in http://www.arprostatecancer.org/ http://www.benpearce.co.nz/ http://www.bradyinc.com/ http://www.cavendishimaging.com/ http://www.chapmansurfboards.com/ http://www.choidoco.com/demo/ http://www.enamaine.org/ http://www.executivemediasearch.com/ http://www.fairtradenap.net/ http://www.firstgalaxies.org/ http://www.frussian.com.ar/ http://www.fuel.ie/silverstripe http://www.gsbc.edu/ http://www.holistichealth.com/ http://www.hutmacherin.com/ http://www.infinitestillness.ie/ss http://www.intandemtheatre.org/ http://www.kitesurfnelson.co.nz/ http://www.latenightdisco.com/ http://www.lisamarieelliott.com/ http://www.maklerservice-greiz.de/ http://www.moerakihavenmotel.co.nz/ http://www.monjasantner.de/ http://www.moonlitekustoms.com/ http://www.moto-racepaint.com/ http://www.nadabakery.co.nz/ http://www.peterpanvakantieclub.nl/ http://www.rcaforum.org.nz/ http://www.robert80.de/ http://www.silverstripe.com/ http://www.silverstripe.org.pl/ http://www.stillrunnin.com/ http://www.textiprints.com/ http://www.thelightboxdesigns.com/ http://www.tobychampion.co.uk/ http://www.upstreamgroup.com/ http://www.verus.com.tr/ http://www.wend.nl/ http://www.whileyouwait.co.nz/ |
+examples %w|http://beatone.co.uk/ http://charcoalinteriors.com.au/ http://customcanvas.fritzandandre.com/ http://hungryhearts.no http://maungataniwha.co.nz/ http://unbounded.org/ http://victoriaoruwari.com/ http://weonline.in http://www.arprostatecancer.org/ http://www.benpearce.co.nz/ http://www.bradyinc.com/ http://www.cavendishimaging.com/ http://www.chapmansurfboards.com/ http://www.choidoco.com/demo/ http://www.enamaine.org/ http://www.executivemediasearch.com/ http://www.fairtradenap.net/ http://www.firstgalaxies.org/ http://www.frussian.com.ar/ http://www.fuel.ie/silverstripe http://www.gsbc.edu/ http://www.holistichealth.com/ http://www.hutmacherin.com/ http://www.infinitestillness.ie/ss http://www.intandemtheatre.org/ http://www.kitesurfnelson.co.nz/ http://www.latenightdisco.com/ http://www.lisamarieelliott.com/ http://www.maklerservice-greiz.de/ http://www.moerakihavenmotel.co.nz/ http://www.monjasantner.de/ http://www.moonlitekustoms.com/ http://www.moto-racepaint.com/ http://www.nadabakery.co.nz/ http://www.peterpanvakantieclub.nl/ http://www.rcaforum.org.nz/ http://www.robert80.de/ http://www.silverstripe.com/ http://www.silverstripe.org.pl/ http://www.stillrunnin.com/ http://www.textiprints.com/ http://www.thelightboxdesigns.com/ http://www.tobychampion.co.uk/ http://www.upstreamgroup.com/ http://www.verus.com.tr/ http://www.wend.nl/ http://www.whileyouwait.co.nz/ |
 
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" />
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
-    \#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
+#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" >
+#<meta name="generator" http-equiv="generator" content="SilverStripe 2.0 - http://www.silverstripe.com" />
+#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.0 - http://www.silverstripe.com" />
+#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" >
+#<meta name="generator" http-equiv="generator" content="SilverStripe 2.3.1 - http://www.silverstripe.com" />
+#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" >
+#<meta name="generator" http-equiv="generator" content="SilverStripe - http://www.silverstripe.com" />
 
-    matches [
+matches [
     {:name=>"meta generator tag",
     :certainty=>100,
     :regexp=>/<meta name="generator"[^>]*content="SilverStripe/}, #" I have included a comment with double quotes for the benefit of syntax hilighting in gedit
@@ -2217,21 +2228,22 @@ The final plugin
     {:name=>'<img src="/assets/something/_resampled/something.jpg"',
     :certainty=>75,
     :regexp=>/<img src="\/assets\/[^\/]+\/_resampled\/[^"]+.jpg"/} #"
-    ]
 
-    \# Set-Cookie: PastVisitor=1; expires=Wed, 02-Jun-2010 04:05:29 GMT; path=/
-    def passive
-        m=[]
-        m << {:name=>"PastVisitor Cookie"  } if @meta["set-cookie"] =~ /PastVisitor=[0-9]+.*/
+]
 
-        if @body =~ /<meta name="generator"[^>]*content="SilverStripe [0-9\.]+/
-            v=@body.scan(/<meta name="generator"[^>]*content="SilverStripe ([0-9\.]+)/)[0].to_s
-            m << {:name=>"meta generator version", :certainty=>100, :version=>v }
-        end
-        m
+# Set-Cookie: PastVisitor=1; expires=Wed, 02-Jun-2010 04:05:29 GMT; path=/
+def passive
+    m=[]
+    m << {:name=>"PastVisitor Cookie"  } if @meta["set-cookie"] =~ /PastVisitor=[0-9]+.*/
+
+    if @body =~ /<meta name="generator"[^>]*content="SilverStripe [0-9\.]+/
+        v=@body.scan(/<meta name="generator"[^>]*content="SilverStripe ([0-9\.]+)/)[0].to_s
+        m << {:name=>"meta generator version", :certainty=>100, :version=>v }
     end
+    m
+end
 
-    end
+end
 ```
 
 8. Closing Notes
