@@ -106,18 +106,6 @@ The incidence of error messages is:
 *      3  wrong number of arguments (0 for 1)ERROR
 ```
 
-**Broken HTTP Servers**
-
-The websites `firstcard.se` and `izo.cn` cause many plugins to crash because they return `HTTP 204 No Content` :
-
-```bash
-$ ./whatweb izo.cn -p plugins-disabled/http-headers.rb
-http://izo.cn [204] HTTP-Headers[cache-control: private,connection: close,content-length: 0,content-type: text/html; charset=GBK,date: Sun, 13 Mar 2011 23:12:56 GMT,server: Resin/3.1.5,set-cookie: JSESSIONID=abc2Y9fkxQuM0gW6MFX6s; path=/]
-
-$ ./whatweb firstcard.se -p plugins-disabled/http-headers.rb
-http://firstcard.se [204] HTTP-Headers[connection: close,content-length: 0,date: Sun, 13 Mar 2011 23:17:02 GMT,server: WebLogic Server,set-cookie: LBSESSIONID=r1933861559; path=/,via: 1.0 cache-a2.nordea.net:9945 (squid),x-cache: MISS from cache-a2.nordea.net,x-squid-error: ERR_CANNOT_FORWARD 11]
-```
-
 **HTML elements in the log file**
 
 HTML elements end up in the log file as a result of broken HTTP servers returning HTML source in the HTTP header or with no HTTP headers at all.
