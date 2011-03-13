@@ -75,15 +75,18 @@ Some plugins do not have the aim to identify a specific type of system. Instead 
 
 Methods to identify systems
 ---------------------------
-There are 4 main methods to identify a CMS or web application. They are:
+There are 4 main methods to identify a web application. They are:
 
 1. Matching patterns in the HTTP headers and HTML of a simple webpage request
 2. Testing for URLs and identifying patterns in the HTML
-3. Testing for URLs and recognising the MD5 hash of the HTML
+3. Testing for URLs and recognising the MD5 hash
 4. Testing for URLs and simply noting they exist or return an HTTP status 200 code.
 
 WhatWeb supports all 4 methods however the 1st method is the most useful in large scale scanning. It is also the most efficient by trading off knowledge for network bandwidth and time.
-Support for the first method is the most developed method within WhatWeb and is discussed in detail in this document. Future development of WhatWeb will add more user friendly support for methods 2 through 4 which come under the purview of aggressive plugins.
+
+Support for the first method is the most developed method within WhatWeb and is discussed in detail in this document.
+
+Future development of WhatWeb will add more user friendly support for methods 2 through 4 which come under the purview of aggressive plugins. Use of method 4 is discouraged in favor of method 3 due to mod_rewrite type behaviour where `200 OK` is returned even when the requested resource does not exist.
 
 
 Important files and folders
@@ -96,15 +99,16 @@ The important folders to plugins are:
 * plugin-development/tests/
 * plugins/
 
-All .rb files in the plugins/ folder are loaded by WhatWeb. To disable a plugin, move it into another folder or rename it to an extension that is not .rb.
+All `.rb` files in the `plugins/` folder are loaded by WhatWeb. To disable a plugin, move it into another folder or rename it to an extension that is not `.rb`.
 
 The plugin-development folder contains some tools that are *occasionally* useful in developing plugins.
 The tools are:
 
 * find-common-stuff - This searches for common strings among a set of HTML files
 * wget-list - This downloads a list of example websites
+* get-pattern - This generates a tag pattern from a given URL for use in a plugin
 
-The plugin-development/tests folder contains example webpages of CMS's to study. The wget-list will create two files for each example webpage. A .html file and a .meta file.
+The `plugin-development/tests` folder contains example webpages of CMS's to study. The wget-list will create two files for each example webpage. A .html file and a .meta file.
 
 
 
@@ -113,6 +117,9 @@ Anatomy of a plugin
 
 This is a typical plugin. It identifies the Drupal framework and it's split into sections and given line numbers.
 
+**Header**
+
+This section declares the plugin.
 
 ```ruby
 1. Plugin.define "Drupal" do
@@ -125,15 +132,17 @@ Line 1. has the name. This name can be referred to on the commandline in a case 
 
 For example, the following works:
 
-`$ ./whatweb -pdrupal www.example.com`
+`$ ./whatweb -p drupal www.example.com`
 
 Line 2. has the author. Just fill in your name between the double quotes.
+
 Line 3. contains the version number. It's up to you what number to choose.
+
 Line 4. Contains the description. This should contain a description of what the plugin identifies that anyone can understand. It can be many lines but must start and end with double quotes.
 
 Note that the author, version and description follow the format:
 
-field-name field-content
+`field-name field-content`
 
 On the left is the name of the variable and on the right, separated by a space is the value. This type of variable declaration isn't ruby code, it's specific to the plugins and only works for certain variable names.
 
@@ -144,6 +153,8 @@ The list of variable names that can be declared in a plugin in this manner are:
 * description
 * examples
 * matches
+
+**Examples**
 
 ```ruby
 5. # hard to identify
@@ -160,19 +171,23 @@ The list of variable names that can be declared in a plugin in this manner are:
 ```
 
 
-Lines 5 through to 11 are comments. Each commented line must begin with a # character and this is a standard ruby way to comment code.
+Lines 5 through to 11 are comments. Each commented line must begin with a `#` character as this is a standard ruby way to comment code.
 
 Line 14 is a list of example websites. The examples prefix of %w| means an array of elements separated by whitespace. The individual examples are URLs. If they are missing the http:// or https:// then http:// is assumed.
 
 If you prefer you can list the examples like this:
 
 ```ruby
-    examples %w|
-    http://www.example.com
-    http://www.example2.com
-    http://www.site.com/blah/
-    |
+examples %w|
+http://www.example.com
+http://www.example2.com
+http://www.site.com/blah/
+|
 ```
+
+**Matches**
+
+This section is a list of patterns to match against the webpage. Matches is an array and each element of the array is a hash and is surrounded by {} brackets. Notice that each pattern has a comma after it except for the last one. This is the normal ruby method of defining an array except that there is whitespace between matches and the content.
 
 ```ruby
 16. matches [
@@ -191,35 +206,38 @@ If you prefer you can list the examples like this:
 29. ]
 ```
 
-
-This section is a list of patterns to match against the webpage. Matches is an array and each element of the array is a hash and is surrounded by {} brackets. Notice that each pattern has a comma after it except for the last one. This is the normal ruby method of defining an array except that there is whitespace between matches and the content.
-
 Lines 17 through 18 define the first pattern.
+
 Line 17 defines the pattern name. The name can be anything that describes what it's matching. The pattern name is optional, if included it should be unique.
 
-Line 18 contains the pattern to match. It is a regular expression but could be any of the following list:
+Line 18 contains the pattern to match. It is a regular expression but could be any of the following:
 
 * :regexp - Regular Expression. Standard ruby regular expression surrounded by slashes.
 * :text - Simple string of text surrounded by " or ' quotes
 * :ghdb - Google Hacking Database. This is a google-like query that supports a few parameters.
-* :md5 - MD5 hash of the webpage
+  * inurl: - the following string is in the URL
+  * intitle: - the following string is between the <title> </title> tags
+  * filetype: - the following string is the file extension, eg. PDF, JPG, RB, etc.
+  * - the following string is not matched on the page
+* :md5 - MD5 hash of the requested page
 * :tagpattern - A pattern of the HTML tags
 * :version - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
+  * Used for reporting the version of the target software.
 * :string - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
+  * Used for reporting interesting information, such as URLs, software build dates or MAC addresses for embedded devices.
 * :filepath - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
+  * Used for reporting local file paths, usually revealed by system errors or configuration pages.
 * :account - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
+  * Used for reporting usernames, often discovered on login pages and member lists.
 * :module - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
+  * Used for reporting modules of the software, for example a webserver may have a ruby module or an embedded device may have a file sharing module.
 * :model - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
+  * Used for reporting the model of a device.
 * :firmware - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
-
-The parameters supported by `:ghdb` are:
-
-    * inurl: - the following string is in the URL
-    * intitle: - the following string is between the <title> </title> tags
-    * filetype: - the following string is the file extension, eg. PDF, JPG, RB, etc.
-    * - the following string is not matched on the page
+  * Used for reporting the firmware version of a device.
 
 The match used on Line 18 is regexp and the pattern is:
+
 `/<script type="text\/javascript" src="[^\"]*\/misc\/drupal.js[^\"]*"><\/script>/`
 
 The slash needs to be escaped with a backslash. That is why "text/javascript" is written as "text\/javascript". This is a standard ruby regular expression which differs slightly from regular expressions in other languages. To learn to write regular expressions visit http://rubular.com/ where you can copy & paste some HTML into the box then test out different regular expressions to see if they match.
@@ -227,7 +245,7 @@ The slash needs to be escaped with a backslash. That is why "text/javascript" is
 ```ruby
 38. def passive
 39. m=[]
-40. \#SESS 9795bcd4ea70e3f846e84f29f9491636 =6b74f8aff4bf7d34d181a6a380d1ec7b; expires=Tue, 15-Dec-2009 15:21:24 GMT; path=/; domain=.save-your-future.com
+40. #SESS 9795bcd4ea70e3f846e84f29f9491636 =6b74f8aff4bf7d34d181a6a380d1ec7b; expires=Tue, 15-Dec-2009 15:21:24 GMT; path=/; domain=.save-your-future.com
 41. m << {:name=>"SESS Drupal Cookie", :certainty=>75 } if @meta["set-cookie"] =~ /^SESS[a-z0-9]{32}=[a-z0-9]{32}/
 42. m
 43. end
@@ -294,18 +312,18 @@ Notice that above there are two lines to set cookies and below these are combine
 ```
 
 ### @cookies
-Don't use this.
+Don't use this yet.
 
 ### @status
 This is a number representing the HTTP status code.
-Some codes are: 200 = OK, 404 = Not Found
+Some codes are: 200 = OK, 403 = Forbidden, 404 = Not Found
 
 ### @base_uri
 This contains a URI object of the current page. 
 If the URI is http://www.reddit.com/r/netsec, the @base_uri.path returns "/r/netsec", @base_uri.host returns "www.reddit.com", @base_uri.port returns 80, and you can convert it to a string with @base_uri.to_s.
 
 ### @md5_sum
-This contains a hash of the webpage's HTML stored as a string. This is used to compare the a page has exactly the same content as another page. When scanning you may find many webpages that return the same page, using the md5 hash you can easily group these.
+This contains a md5 hash of the webpage source stored as a string. This is used to compare and confirm that a page has exactly the same content as another page. When scanning you may find many webpages that return the same page, using the md5 hash you can easily group these.
 
 You can verify the md5sum of page using curl:
 ```
@@ -330,8 +348,9 @@ The passive plugin on line 39 creates an empty array called m. On line 42 it ret
 
 Line 40 is a comment which contains a sample session cookie.
 
-Line 41 adds the hash to m if the @meta array element 'set-cookie' matches the regular expression /^SESS[a-z0-9]{32}=[a-z0-9]{32}/
-This regexp means a line that starts with SESS followed by 32 lowercase letters or numbers followed by the equals sign which is followed by 32 lowercase letters or numbers.
+Line 41 adds the hash to `m` if the `@meta` array element `set-cookie` matches the regular expression `/^SESS[a-z0-9]{32}=[a-z0-9]{32}/`
+
+This regexp means a line that starts with `SESS` followed by `32 lowercase letters or numbers` followed by the `equals sign` which is followed by `32 lowercase letters or numbers`.
 
 Line 44 ends the plugin which was started on line 1.
 
