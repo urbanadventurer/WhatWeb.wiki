@@ -135,15 +135,10 @@ bcoles: I've trialled categorizing the plugins to determine the easiest way to i
 Issues I faced while categorizing :
 
 * About 50 plugins (~10%) are in ./plugins/misc category
-
 * Should proxy servers go under ./plugins/misc or ./plugins/server? Should HTTP and Proxy servers be in separate directories?
-
 * ./plugins/vendor could perhaps be split into ./plugins/hosting and ./plugins/third-party, however ./plugins/client-side libraries are often third-party resources as well.
-
 * ./plugins/web-app is rather vague as a category. About 400 (~60%) plugins are in this category. Splitting this category results in duplication of content which is probably best solved with symlinks?
-
 * Do we need sub categories? Do we need more categories? Is that over specializing (I think it would be)?
-
 * Indecision - For example, where does WebDAV belong?
 
 
@@ -189,11 +184,7 @@ Curl supports these and it might make sense for WhatWeb to copy curl's command l
 
 A method, not necessarily a good one is to load WhatWeb with username and password combinations which it will try whenever it discovers a password prompt.
 
-bcoles: Using HTTP authorization for WWW-Authenticate would be nice for fingerprinting devices with default credentials. For example:
-
-* About 12,383 SHodanHQ results for `WWW-Authenticate: Basic realm="Default: admin/1234"`
-
-`admin:1234@target.com` usage would be ideal. Alternatively `--http-user` and `--http-pass` could be used.
+Using HTTP authorization would be nice for fingerprinting devices with default credentials. This belongs in aggression level 5 which has not yet been implemented.
 
 ------------------------
 
@@ -234,9 +225,6 @@ According to the WhatWeb design philosophy: avoid premature over-engineering. Do
 
 The following are candidates as data-types for plugins to return (such as `:version`, `:string`, `:firmware`, etc) as it may be useful to separate them from results in `:string=>` :
 
-* `:os=>`
-  * 18 instances of `":string=>\"OS:"` in `plugins/*`
-  * There's other plugins which return the data without the "OS:" prefix
 * `:hostname=>`
   * Internal host name - not widely used
 * `:ip=>`
