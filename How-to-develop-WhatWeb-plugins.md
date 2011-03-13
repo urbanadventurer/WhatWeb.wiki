@@ -218,7 +218,7 @@ Line 18 contains the pattern to match. It is a regular expression but could be a
   * inurl: - the following string is in the URL
   * intitle: - the following string is between the <title> </title> tags
   * filetype: - the following string is the file extension, eg. PDF, JPG, RB, etc.
-  * - the following string is not matched on the page
+  * `-` the following string is not matched on the page
 * :md5 - MD5 hash of the requested page
 * :tagpattern - A pattern of the HTML tags
 * :version - If set to a regular expression it extracts and returns the string, if set to a string, it returns the string.
