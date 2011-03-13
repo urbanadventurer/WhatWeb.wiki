@@ -108,43 +108,14 @@ The incidence of error messages is:
 
 **Broken HTTP Servers**
 
-The websites `firstcard.se` and `izo.cn` cause many plugins to crash. For example:
+The websites `firstcard.se` and `izo.cn` cause many plugins to crash because they return `HTTP 204 No Content` :
 
-```text
-ERROR: Plugin sX-Shop failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin sabros.us failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin samPHPweb failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin syntaxCMS failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin vbPortal failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin webbackdoor failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin wpQuiz failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin xGB failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-ERROR: Plugin zFeeder failed for http://firstcard.se. undefined method `include?' for nil:NilClass
-http://firstcard.se [204] probably 360-Web-Manager, Aardvark-Topsites-PHP, Cookies[LBSESSIONID], Country[SE], probably DUclassified, probably FluentNET, HTTPServer[WebLogic Server], IP[62.13.0.68], probably JGS-Portal, probably Liferay, maybe PHP-Link-Directory, probably PHP-Shell, probably PHPraid, maybe Squid-Web-Proxy-Cache, probably TCMS, probably Trac, UncommonHeaders[x-squid-error], VSNSLemon, Via-Proxy[1.0 cache-b2.nordea.net:9945 (squid)], probably WoW-Raid-Manager, probably boastMachine, probably phpFreeChat, probably phpPgAdmin, probably phpinfo, probably uPortal
-```
+```bash
+$ ./whatweb izo.cn -p plugins-disabled/http-headers.rb
+http://izo.cn [204] HTTP-Headers[cache-control: private,connection: close,content-length: 0,content-type: text/html; charset=GBK,date: Sun, 13 Mar 2011 23:12:56 GMT,server: Resin/3.1.5,set-cookie: JSESSIONID=abc2Y9fkxQuM0gW6MFX6s; path=/]
 
-The plugins error because `firstcard.se:80` and `izo.cn:80` do not serve HTTP traffic - in fact it stays alive while serving nothing at all :
-
-```text
-$ netcat firstcard.se 80
-GET / HTTP/1.0
-
-
-USER * 0 :user
-
-HELO
-
-HELP
-
-?
-
-Q
-
-QUIT
-EXIT
-LOGIN
-
-^C
+$ ./whatweb firstcard.se -p plugins-disabled/http-headers.rb
+http://firstcard.se [204] HTTP-Headers[connection: close,content-length: 0,date: Sun, 13 Mar 2011 23:17:02 GMT,server: WebLogic Server,set-cookie: LBSESSIONID=r1933861559; path=/,via: 1.0 cache-a2.nordea.net:9945 (squid),x-cache: MISS from cache-a2.nordea.net,x-squid-error: ERR_CANNOT_FORWARD 11]
 ```
 
 **HTML elements in the log file**
