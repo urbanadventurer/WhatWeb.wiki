@@ -13,18 +13,20 @@
              ,-|`.            _,'/       )    ) ,' ,'
             (  :`.`-..____..=:.-':     .     _,' ,'
              `,'\ ``--....-)='    `._,  \  ,') _ '``._
-          _.-/ _ `.       (_)      /     )' ; / \ \`
+          _.-/ _ `.       (_)      /     )' ; / \ \-.'
+         `--(   `-:`.     `' ___..'  _,-'   |/   '.)
+             `-. `.`.``-----``--,  .'
+                /'.\\''       ,',');
+                   `         (/  (/
 
 ```
 [[ASCII art stolen from r33b.net|http://r33b.net/]]
 
 Have you ever wanted to target your exploits more efficiently? Ever wanted to engage in stealthy, large-scale internet scanning? Ever wanted to write a data-mining script for a web service? Ever wanted to parse local or remote files through several regular expressions and generate a tidy, grep-able report? Ever lost a web-app on your network because the only admin was hit by a bus during the install? Ever wanted to write and distribute a simple HTTP GET application but became overwhelmed with the amount of error-checking, escaping, encoding, HTTP authorization, HTML parsing and error-logging required for what is essentially a really simple task? Bored? Write a WhatWeb plugin!
 
-Be sure to check out the [[Plugins [TO-DO]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]] list of applications which have already been allocated to a developer for fingerprinting.
+Be sure to check out the [[Plugins [TO-DO]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]] page for a list of applications which have already been allocated to a developer for fingerprinting.
 
-**Web Applications**
-
-Here's a list of sources for applications which require fingerprinting :
+### Web Applications
 
 * [[http://php.opensourcecms.com]]
 * [[http://www.free-php.net/free-php-scripts/]]
@@ -38,7 +40,7 @@ Here's a list of sources for applications which require fingerprinting :
 * [[ExploitDB|http://www.exploit-db.com/]]
 * [[OWASP Favicon Database Project|http://www.owasp.org/index.php/Category:OWASP_Favicon_Database_Project]]
 
-**Hardware**
+### Hardware
 
 * [[http://www.http-stats.com/Server]]
 * [[http://www.http-stats.com/WWW-Authenticate]]
@@ -63,9 +65,7 @@ Some config files are available at the URLs listed below. Plugins have already b
 * [[http://www.opus1.com/nac/lv08configs/|http://www.opus1.com/nac/lv08configs/]]
 * [[http://www.opus1.com/nac/ny06configs/|http://www.opus1.com/nac/ny06configs/]]
 
-**Web Servers**
-
-HTTP `server:` header. Separate plugins for ease of maintainability and cleaner output. Plugins for many HTTP servers have already been written.
+### Web Servers
 
 * [[http://www.http-stats.com/Server]]
 * [[http://www.http-stats.com/Web-Server-Software-Full]]
@@ -73,13 +73,12 @@ HTTP `server:` header. Separate plugins for ease of maintainability and cleaner 
 * [[http://fhscanhttplibrary.googlecode.com/svn/!svn/bc/70/HTTPCore/trunk/release/Webservers.ini]]
 * [[http://fhscanhttplibrary.googlecode.com/svn/!svn/bc/70/HTTPCore/trunk/release/KnownWebservers.ini]]
 
-**Third-Party Addons**
+### Third-Party Addons
 
-Separate plugins for ease of maintainability and cleaner output.
-
-* [[http://trends.builtwith.com/javascript/]]
-* [[http://trends.builtwith.com/widgets/]]
 * Analytics ( Yahoo ..)
+* JavaScript Libraries (Google API, Yahoo API, etc)
 * CaptCha (Recaptcha, ..etc)
 * Video Players (Youtube, Vimeo, ...etc)
 * Widgets (addthis,..etc)
+* [[http://trends.builtwith.com/javascript/]]
+* [[http://trends.builtwith.com/widgets/]]
