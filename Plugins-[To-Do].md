@@ -14,10 +14,3 @@ These applications are currently allocated for fingerprinting and plugin develop
 * Bitrix Intranet
 * Bitrix CMS
 * Bitrix Site Manager
-* [[WSN Links|http://www.webmastersite.net/]]
-* [[WSN Gallery|http://www.webmastersite.net/]]
-* [[WSN Knowledge Base|http://www.webmastersite.net/]]
-* [[WSN Forum|http://www.webmastersite.net/]]
-* [[WSN Classifieds|http://www.webmastersite.net/]]
-* [[WSN Directory|http://www.webmastersite.net/]]
-* [[WSN Software Directory|http://www.webmastersite.net/]]
