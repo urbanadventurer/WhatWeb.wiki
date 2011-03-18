@@ -26,19 +26,23 @@ License: MIT
 
 [[http://whatweb.net/|http://whatweb.net/]]
 
+**Developers**
 
-**Community**
+* Andrew Horton
+* Brendan Coles
 
-Thank you to the following people who have contributed plugins to WhatWeb.
+**Contributors**
 
-* [[Brendan Coles|http://github.com/bcoles/]] (WhatWeb Developer)
+Thank you to the following people who have contributed to WhatWeb.
+
 * Emilio Casbas
 * Louis Nyffenegger
 * [[Patrik Wallström|http://github.com/pawal]]
-* Caleb Anderson
+* [[Caleb Anderson|https://github.com/dirtyfilthy]]
 * Tonmoy Saikia
 * [[Aung Khant|http://github.com/yehgdotnet]]
 * Erik Inge Bolsø
 * [[nk@dsigned.gr|https://github.com/nikosk]]
 * Michal Ambroz for writing the Makefile and Man pages, not plugins.
+* Gremwell for improving the MagicTree logging
 
