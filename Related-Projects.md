@@ -9,13 +9,20 @@ An extremely simplistic comparison between WhatWeb and a few other open source w
 * [[HTTP Server Type|http://sourceforge.net/projects/httptype/]]
 * [[Simple HTTP Scanner|http://sourceforge.net/projects/shttpscanner/]]
 * [[1st SEO Meta Extractor|http://www.brothersoft.com/1st-seo-meta-extractor-41192.html]]
-* [[multi-threaded scanner for webdav-enabled servers|http://www.pentestit.com/2009/05/20/source-code-perl-multithreaded-scanner-webdavenabled-servers/]]
 
 **Similar Tools**
 
+**[[hscan|http://mastercj.net/blog/e/2/hscan_v0.1/]]**
+
+hscan is a multithreaded http scanner, written in perl by MasterCJ. It fingerprints web servers/devices, tries very simple dictionary password attacks and identifies some common web apps. It is designed to be easy to use, add data to and update. Unlike WhatWeb, hscan fingerprints using only the HTTP `server` header which can be spoofed, however it works as described for embedded devices.
+
+**[[multi-threaded scanner for webdav-enabled servers|http://www.pentestit.com/2009/05/20/source-code-perl-multithreaded-scanner-webdavenabled-servers/]]**
+
+This little perl script finds WebDAV enabled servers by sending a HTTP `options` requests and checking for WebDAV options. WhatWeb on the other hand will return the WebDAV version if `WebDAV` is present in the HTTP `server` header.
+
 **[[Metoscan|http://www.securiteam.com/tools/5CP0O20IAK.html]]**
 
-WhatWeb enumerates the allowed HTTP methods by passively checking for the `Allow:` HTTP header, where as [[Metoscan|http://www.securiteam.com/tools/5CP0O20IAK.html]] works by testing a URL and checking the responses for the different probes.
+WhatWeb enumerates the allowed HTTP methods by passively checking for the HTTP `allow` header, where as [[Metoscan|http://www.securiteam.com/tools/5CP0O20IAK.html]] works by testing a URL and checking the responses for the different probes.
 
 **[[inspathx|http://code.google.com/p/inspathx/]]**
 
