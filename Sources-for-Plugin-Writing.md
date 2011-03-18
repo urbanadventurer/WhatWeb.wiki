@@ -28,17 +28,20 @@ Be sure to check out the [[Plugins [TO-DO]|http://github.com/urbanadventurer/Wha
 
 ### Web Applications
 
-* [[http://php.opensourcecms.com]]
-* [[http://www.free-php.net/free-php-scripts/]]
-* [[http://www.hlrnet.com/intcms.htm]]
-* [[https://secure.wikimedia.org/wikipedia/en/wiki/List_of_content_management_systems]]
-* [[http://www.microsoft.com/web/gallery/]]
-* [[http://webxadmin.free.fr/article/jsp-cms-list-1032.php]]
-* [[http://www.builtwith.com]] & [[http://trends.builtwith.com/]]
-* [[http://seclists.org/pen-test/2006/Jan/att-210/cookie_fingerprinting.txt]]
-* [[Powered Sites|http://poweredsites.org/]]
-* [[ExploitDB|http://www.exploit-db.com/]]
+* [[HTTP headers|http://devfiles.myopera.com/articles/554/httpheaders-url.htm]]
+* [[MetaGenerator.info|http://www.metagenerator.info/top-50.html]]
+* [[OpenSourceCMS.com|http://php.opensourcecms.com]]
+* [[PoweredSites.org|http://poweredsites.org/]]
+* [[ExploitDB - Web Applications|http://www.exploit-db.com/webapps/]]
 * [[OWASP Favicon Database Project|http://www.owasp.org/index.php/Category:OWASP_Favicon_Database_Project]]
+* [[BuiltWith.com|http://www.builtwith.com]]
+* [[BuiltWith.com - Trends|http://trends.builtwith.com/]]
+* [[Free-Php.net|http://www.free-php.net/free-php-scripts/]]
+* [[Wikipedia - List of Content Management Systems|https://secure.wikimedia.org/wikipedia/en/wiki/List_of_content_management_systems]]
+* [[HLRnet.com - List of Content Management Systems|http://www.hlrnet.com/intcms.htm]]
+* [[CMS Matrix|http://www.cmsmatrix.org/|
+* [[Microsoft.com - Windows Web App Gallery|http://www.microsoft.com/web/gallery/]]
+* [[Java-Source.net - List of Open Source Java Content Management Systems|http://java-source.net/open-source/content-managment-systems]]
 
 ### Hardware
 
