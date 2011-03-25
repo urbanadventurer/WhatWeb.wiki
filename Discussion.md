@@ -231,6 +231,8 @@ The following are candidates as data-types for plugins to return (such as `:vers
   * Used for internal IP addresses and the IP plugin - not widely used
 * `:mac=>`
   * MAC address - not widely used
+* `:year=>`
+  * The age of an installation can often be roughly determined by the year(s) in copyright messages. Several plugins report the year.
 
 ------------------------
 
