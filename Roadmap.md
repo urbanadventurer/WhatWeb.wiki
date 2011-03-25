@@ -1,4 +1,4 @@
-The next release of WhatWeb will be version 0.4.6.
+The next release of WhatWeb will be version 0.4.7.
 
 Note: The roadmap itself is brand new and still under development.
 
@@ -20,7 +20,7 @@ This includes requests designed to discover weak access controls caused by misco
 
 * Update Cisco-IOS plugin to determine if the device requires authorization using `/level/[INTEGER]/exec/-` requests
 * Attempt login with default www-authorization credentials `basic|digest base64(user:pass)`
-
+* Allow plugins to set custom headers, such as `www-authenticate` and `cookies`
 
 **Categorization**
 
@@ -31,6 +31,7 @@ Categories:
 * client-side
 * framework
 * hardware
+* host
 * language
 * misc
 * server
@@ -74,5 +75,5 @@ category ["SCADA", "Device"]
 
 * Notes:
 
-  * "Host" category for IP and country plugins
-  * "Misc" category for log/config files
+  * Host category for IP and country plugins
+  * Misc category for log/config files
