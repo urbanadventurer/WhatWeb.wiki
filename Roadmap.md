@@ -57,12 +57,10 @@ Goals of categorisation:
 * Display and group by categories in logging/output:
 
 ```
-HTML-Elements
-http://example.com [200] Title
-http://example.com [200] Meta-Generator
-
-Server
-http://example.com [200] Apache
+http://example.com [200]
+HTML-Elements: Title, Meta-Generator, Script, Frame
+Server: Apache
+Web-App: Wordpress
 ```
 
 * Multiple categories for plugins:
@@ -72,8 +70,3 @@ http://example.com [200] Apache
 ```
 category ["SCADA", "Device"]
 ```
-
-* Notes:
-
-  * Host category for IP and country plugins
-  * Misc category for log/config files
