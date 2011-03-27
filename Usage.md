@@ -148,7 +148,7 @@ Verbose Output
 ./whatweb -v www.morningstarsecurity.com
 ```
 
-![./whatweb -v www.morningstarsecurity.com](http://www.morningstarsecurity.com/wp-content/uploads/2009/12/whatweb-verbose2.png)
+![./whatweb -v www.morningstarsecurity.com](http://www.morningstarsecurity.com/wp-content/uploads/2009/12/whatweb-verbose.png)
 ![./whatweb -v www.morningstarsecurity.com](http://www.morningstarsecurity.com/wp-content/uploads/2009/12/whatweb-verbose2.png)
 
 
