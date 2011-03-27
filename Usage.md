@@ -1,93 +1,122 @@
 Help
 -------------------------
 
+```
+.$$$     $.                                   .$$$     $.
+$$$$     $$. .$$$  $$$ .$$$$$$.  .$$$$$$$$$$. $$$$     $$. .$$$$$$$. .$$$$$$.
+$ $$     $$$ $ $$  $$$ $ $$$$$$. $$$$$ $$$$$$ $ $$     $$$ $ $$   $$ $ $$$$$$.
+$ `$     $$$ $ `$  $$$ $ `$  $$$ $$' $ `$ `$$ $ `$     $$$ $ `$      $ `$  $$$'
+$. $     $$$ $. $$$$$$ $. $$$$$$ `$  $. $  :' $. $     $$$ $. $$$$   $. $$$$$.
+$::$  .  $$$ $::$  $$$ $::$  $$$     $::$     $::$  .  $$$ $::$      $::$  $$$$
+$;;$ $$$ $$$ $;;$  $$$ $;;$  $$$     $;;$     $;;$ $$$ $$$ $;;$      $;;$  $$$$
+$$$$$$ $$$$$ $$$$  $$$ $$$$  $$$     $$$$     $$$$$$ $$$$$ $$$$$$$$$ $$$$$$$$$'
+
 WhatWeb - Next generation web scanner.
 Version 0.4.6 by Andrew Horton aka urbanadventurer from Security-Assessment.com
 Homepage: http://www.morningstarsecurity.com/research/whatweb
 
-Usage: whatweb [options] <URLs>
+Usage: whatweb [options] 
 
-<URLs>			Enter URLs or filenames. Use /dev/stdin to pipe HTML directly
+TARGET SELECTION:
+                  Enter URLs, filenames or nmap-format IP ranges.
+                        Use /dev/stdin to pipe HTML directly
+  --input-file=FILE, -i Identify URLs found in FILE, eg. -i /dev/stdin
+  --url-prefix          Add a prefix to target URLs
+  --url-suffix          Add a suffix to target URLs
+  --url-pattern         Insert the targets into a URL. Requires --input-file,
+                        eg. www.example.com/%insert%/robots.txt
+  --example-urls, -e    Add example URLs for each selected plugin to the target
+                        list. By default will add example URLs for all plugins.
 
---input-file=FILE, -i	Identify URLs found in FILE, eg. -i /dev/stdin
+AGGRESSION LEVELS:
+  --aggression, -a=LEVEL The aggression level controls the trade-off between
+                        speed/stealth and reliability. Default: 1
+                        Aggression levels are:
+        1 (Passive)     Make one HTTP request per target. Except for redirects.
+        2 (Polite)      Reserved for future use
+        3 (Aggressive)  Triggers aggressive plugin functions only when a
+                        plugin matches passively.
+        4 (Heavy)       Trigger aggressive functions for all plugins. Guess a
+                        lot of URLs like Nikto.
 
---aggression, -a
-            1 passive - on-page
-			2 polite - unimplemented
-			3 impolite - guess URLs when plugin matches
-			(smart, guess a few urls)
-			4 aggressive - guess URLs for every plugin
-			(guess a lot of urls like nikto)
+HTTP OPTIONS:
+  --user-agent, -U=AGENT Identify as AGENT instead of WhatWeb/0.4.6.
+  --user, -u= HTTP basic authentication
+  --header, -H          Add an HTTP header. eg "Foo:Bar". Specifying a default
+                        header will replace it. Specifying an empty value, eg.
+                        "User-Agent:" will remove the header.
+  --follow-redirect=WHEN Control when to follow redirects. WHEN may be `never',
+                        `http-only', `meta-only', `same-site', `same-domain'
+                        or `always'. Default: always
+  --max-redirects=NUM   Maximum number of contiguous redirects. Default: 10
 
---recursion, -r		Follow links recursively. Only follows links under the path (default: off)
+SPIDERING:
+  --recursion, -r       Follow links recursively. Only follow links under the
+                        path Default: off
+  --depth, -d           Maximum recursion depth. Default: 10
+  --max-links, -m       Maximum number of links to follow on one page
+                        Default: 250
+  --spider-skip-extensions Redefine extensions to skip.
+                        Default: zip,gz,tar,jpg,exe,png,pdf
 
---depth, -d		Maximum recursion depth (default: 10)
+PROXY:
+  --proxy                Set proxy hostname and port
+                        Default: 8080
+  --proxy-user           Set proxy user and password
 
---max-links, -m		Maximum number of links to follow on one page (default: 250)
+PLUGINS:
+  --plugins, -p         Comma delimited set of selected plugins. Default is all.
+                        Each element can be a directory, file or plugin name and
+                        can optionally have a modifier, eg. + or -
+                        Examples: +/tmp/moo.rb,+/tmp/foo.rb
+                        title,md5,+./plugins-disabled/
+                        ./plugins-disabled,-md5
+  --list-plugins, -l    List the plugins
+  --info-plugins, -I    Display information for all plugins. Optionally search
+                        with keywords in a comma delimited list.
+  --custom-plugin       Define a custom plugin called Custom-Plugin,
+                        Examples: ":text=>'powered by abc'"
+                        ":regexp=>/powered[ ]?by ab[0-9]/"
+                        ":ghdb=>'intitle:abc \"powered by abc\"'"
+                        ":md5=>'8666257030b94d3bdb46e05945f60b42'"
+                        "{:text=>'powered by abc'},{:regexp=>/abc [ ]?1/i}"
 
---spider-skip-extensions Redefine extensions to skip.
-			(default: zip,gz,tar,jpg,exe,png,pdf)
+LOGGING & OUTPUT:
+  --verbose, -v         Increase verbosity, use twice for plugin development.
+  --colour,--color=WHEN control whether colour is used. WHEN may be `never',
+                        `always', or `auto'
+  --log-brief=FILE      Log brief, one-line output
+  --log-verbose=FILE    Log verbose output
+  --log-xml=FILE        Log XML format
+  --log-json=FILE       Log JSON format
+  --log-json-verbose=FILE Log JSON Verbose format
+  --log-magictree=FILE  Log MagicTree XML format
+  --log-object=FILE     Log Ruby object inspection format
+  --log-mongo-database  Name of the MongoDB database
+  --log-mongo-collection Name of the MongoDB collection. Default: whatweb
+  --log-mongo-host      MongoDB hostname or IP address. Default: 0.0.0.0
+  --log-mongo-username  MongoDB username. Default: nil
+  --log-mongo-password  MongoDB password. Default: nil
+  --log-errors=FILE     Log errors
 
---list-plugins, -l	List the plugins
+PERFORMANCE & STABILITY:
+  --max-threads, -t     Number of simultaneous threads. Default: 25.
+  --open-timeout        Time in seconds. Default: 60
+  --read-timeout        Time in seconds. Default: 120
+  --wait=SECONDS        Wait SECONDS between connections
+                        This is useful when using a single thread.
 
---run-plugins, -p	Run comma delimited list of plugins. Default is all
+HELP & MISCELLANEOUS:
+  --help, -h            This help
+  --debug               Raise errors in plugins
+  --version             Display version information. (WhatWeb 0.4.6)
 
---info-plugins, -I	Display information for all plugins. Optionally search with keywords in a comma delimited list.
-
---example-urls, -e	Add example urls for each plugin to the target list
-
---colour=[WHEN],
-
---color=[WHEN]		control whether colour is used. WHEN may be 'never', 'always', or 'auto'
-
---log-full=FILE		Log verbose output
-
---log-brief=FILE	Log brief, one-line output
-
---log-xml=FILE		Log XML format
-
---log-json=FILE		Log JSON format
-
---log-json-verbose=FILE	Log JSON Verbose format
-
---log-errors=FILE	Log errors
-
---user-agent, -U	Identify as user-agent instead of WhatWeb/0.4.6.
-
---max-threads, -t	Number of simultaneous threads. Default is 25.
-
---no-redirect		Do not follow HTTP 3xx or meta-refresh redirects 
-
---proxy			<hostname[:port]> Set proxy hostname and port (default: 8080)
-
---proxy-user		<username:password> Set proxy user and password
-
---open-timeout		Time in seconds
-
---read-timeout		Time in seconds
-
---wait=SECONDS		Wait SECONDS between connections (combine with threads = 1).
-
---custom-plugin		Define a custom plugin call Custom,
-
-			Examples: ":text=>'powered by abc'"
-			":regexp=>/powered[ ]?by ab[0-9]/"
-			":ghdb=>'intitle:abc \"powered by abc\"'"
-			":md5=>'8666257030b94d3bdb46e05945f60b42'"
-			"{:text=>'powered by abc'},{:regexp=>/abc [ ]?1/i}"
-
---url-prefix		Add a prefix to target URLs
-
---url-suffix		Add a suffix to target URLs
-
---url-pattern		Insert the targets into a URL. Requires --input-file,
-			eg. www.example.com/%insert%/robots.txt 
-
---help, -h		This help
-
---verbose, -v		Increase verbosity, use twice for debugging.
-
---version		Display version information.
+EXAMPLE USAGE:
+  whatweb example.com
+  whatweb -v example.com
+  whatweb -a 3 example.com
+  whatweb 192.168.1.0/24
+```
 
 
 Example Usage
@@ -114,49 +143,34 @@ http://slashdot.org [200] X-Powered-By[Slash 2.005001], Google-Analytics[GA][320
 
 Verbose Output
 -------------------------
+
+```
 ./whatweb -v www.morningstarsecurity.com
+```
 
-www.morningstarsecurity.com/ [200]
-
-http://www.morningstarsecurity.com [200] WordPress[3.0.1], Google-API[ajax/libs/jquery/1.3.2/jquery.min.js ], Google-Analytics[GA][791888], HTTPServer[Apache], UncommonHeaders[x-pingback], JQuery[1.4.2], Title[MorningStar Security], MetaGenerator[WordPress 3.0.1], RSSFeed[http://www.morningstarsecurity.com/wp-content/themes/pyrmont-v2-white/style.css], MD5[59f20aef7452702787fff7ec46733501], Tag-Hash[2e45809b1f8a1ecf782757d8dbafbb08], Header-Hash[dba021c0aa225c8eede02c7dcc45b0d8], Footer-Hash[d0efcc9da7c8c45eb1e2ac5b8d5b354e]
-
-Footer-Hash                    => hash (string: d0efcc9da7c8c45eb1e2ac5b8d5b354e)
-
-Google-API                     => google javascript API (version: ajax/libs/jquery/1.3.2/jquery.min.js )
-
-Google-Analytics               => pageTracker = ...UA-123-1231 (string: GA,accounts: 791888)
-
-HTTPServer                     => server string (string: Apache)
-
-Header-Hash                    => hash (string: dba021c0aa225c8eede02c7dcc45b0d8)
-
-JQuery                         => script (version: 1.4.2)
-
-MD5                            => md5 hash of html (string: 59f20aef7452702787fff7ec46733501)
-
-MetaGenerator                  => meta generator tag (string: WordPress 3.0.1)
-
-RSSFeed                        => rss link type, rss link (string: http://www.morningstarsecurity.com/wp-content/themes/pyrmont-v2-white/style.css)
-
-Tag-Hash                       => tag pattern hash (string: 2e45809b1f8a1ecf782757d8dbafbb08)
-
-Title                          => page title (string: MorningStar Security)
-
-UncommonHeaders                => headers (string: x-pingback)
-
-WordPress                      => wp-content (certainty: 75), meta generator tag (version: 3.0.1), Relative /wp-content/ link
-
+![./whatweb -v www.morningstarsecurity.com](http://www.morningstarsecurity.com/wp-content/uploads/2009/12/whatweb-verbose2.png)
+![./whatweb -v www.morningstarsecurity.com](http://www.morningstarsecurity.com/wp-content/uploads/2009/12/whatweb-verbose2.png)
 
 
 Log Output
 -------------------------
-There are currently 6 types of log output. They are:
-	--log-brief=FILE	Log brief, one-line output. Default output.
-	--log-full=FILE		Log verbose output (might be removed in future)
-	--log-xml=FILE		Log XML format
-	--log-json=FILE		Log JSON format
-	--log-json-verbose=FILE	Log JSON Verbose format
-	--log-errors=FILE	Log errors. This is usually printed to the screen in red.
+The following types of logging are supported:
+
+```
+–log-brief=FILE Brief, one-line, greppable format
+–log-verbose=FILE Verbose
+–log-xml=FILE XML format. XSL stylesheet is provided
+–log-json=FILE JSON format
+–log-json-verbose=FILE JSON verbose format
+–log-magictree=FILE MagicTree XML format
+–log-object=FILE Ruby object inspection format
+–log-mongo-database Name of the MongoDB database
+–log-mongo-collection Name of the MongoDB collection. Default: whatweb
+–log-mongo-host MongoDB hostname or IP address. Default: 0.0.0.0
+–log-mongo-username MongoDB username. Default: nil
+–log-mongo-password MongoDB password. Default: nil
+–log-errors=FILE Log errors. This is usually printed to the screen in red.
+```
 
 You can output to multiple logs simultaneously by specifying multiple command line logging options.
 
