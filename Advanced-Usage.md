@@ -241,6 +241,8 @@ OR
 $ echo "/wp-content/themes/default/index.php,/wp-content/plugins/hello.php" | tr ',' '\n' | ./whatweb -a 1 --url-pattern example.com/%insert% --input-file /dev/stdin
 ```
 
+![echo "/wp-content/themes/default/index.php,/wp-content/plugins/hello.php" | tr ',' '\n' | ./whatweb --url-pattern http://www.consumidor.gov.ar/%insert% -i /dev/stdin](http://itsecuritysolutions.org/img/fpd.png)
+
 It is also possible to use [[inspathx|http://code.google.com/p/inspathx/]] plugins in WhatWeb using the `--url-pattern` argument.
 
 For example to run the `wordpress-3.0.4` inspathx plugin against `wordpress.com` :
