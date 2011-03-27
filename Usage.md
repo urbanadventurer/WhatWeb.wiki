@@ -163,6 +163,8 @@ The following types of logging are supported:
 
 You can output to multiple logs simultaneously by specifying multiple command line logging options.
 
+Read about MongoDB and MagicTree logging on the [[Advanced Usage|Advanced-Usage]] page.
+
 **Brief Logging.**
 
 Example usage: whatweb --brief-full b.log digg.com
@@ -269,3 +271,11 @@ Contents of x.log:
 		</plugin>
 	</target>
 	</log>
+
+**Error Logging**
+
+Please use this option and supply the log when submitting a bug report.
+
+```
+./whatweb –-log-errors=error.log www.example.com
+```
