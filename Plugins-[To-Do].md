@@ -7,6 +7,8 @@ These applications are currently allocated for fingerprinting and plugin develop
     - cookie pattern ( cm3session=AdminFullName=; path=/,cm3sessioncm3sidbackend=s8a9258136 )
     - version probable via inline js, error msg ( js: gstrLicenceVersion = 'v5.5.0'; gstrLicenceAdminVersion = '1b-p1' )
 
+* MyST Blogsite (vendor: http://myst-technology.com, eg. blog.cenzic.com)
+
 ***
 
 ** bcoles **
