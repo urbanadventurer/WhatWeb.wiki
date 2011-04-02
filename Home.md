@@ -34,6 +34,7 @@ News
 **March 2011**
 
 * [[WhatWeb 0.4.6 released on March 25th 2011|http://www.morningstarsecurity.com/downloads/whatweb-0.4.6.tar.gz]].
+* WhatWeb was used to detect the software used by the Alexa top 1 million websites in [[HackerTarget.com's Web Tech Report 2011|http://hackertarget.com/whitepapers/web-tech-2011.pdf]].
 
 **February 2011**
 
