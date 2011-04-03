@@ -101,8 +101,8 @@ LOGGING & OUTPUT:
 
 PERFORMANCE & STABILITY:
   --max-threads, -t     Number of simultaneous threads. Default: 25.
-  --open-timeout        Time in seconds. Default: 60
-  --read-timeout        Time in seconds. Default: 120
+  --open-timeout        Time in seconds. Default: 15
+  --read-timeout        Time in seconds. Default: 30
   --wait=SECONDS        Wait SECONDS between connections
                         This is useful when using a single thread.
 
