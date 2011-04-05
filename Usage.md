@@ -12,7 +12,7 @@ $;;$ $$$ $$$ $;;$  $$$ $;;$  $$$     $;;$     $;;$ $$$ $$$ $;;$      $;;$  $$$$
 $$$$$$ $$$$$ $$$$  $$$ $$$$  $$$     $$$$     $$$$$$ $$$$$ $$$$$$$$$ $$$$$$$$$'
 
 WhatWeb - Next generation web scanner.
-Version 0.4.6 by Andrew Horton aka urbanadventurer from Security-Assessment.com
+Version 0.4.7 by Andrew Horton aka urbanadventurer from Security-Assessment.com
 Homepage: http://www.morningstarsecurity.com/research/whatweb
 
 Usage: whatweb [options] 
@@ -40,7 +40,7 @@ AGGRESSION LEVELS:
                         lot of URLs like Nikto.
 
 HTTP OPTIONS:
-  --user-agent, -U=AGENT Identify as AGENT instead of WhatWeb/0.4.6.
+  --user-agent, -U=AGENT Identify as AGENT instead of WhatWeb/0.4.7.
   --user, -u= HTTP basic authentication
   --header, -H          Add an HTTP header. eg "Foo:Bar". Specifying a default
                         header will replace it. Specifying an empty value, eg.
@@ -109,7 +109,7 @@ PERFORMANCE & STABILITY:
 HELP & MISCELLANEOUS:
   --help, -h            This help
   --debug               Raise errors in plugins
-  --version             Display version information. (WhatWeb 0.4.6)
+  --version             Display version information. (WhatWeb 0.4.7)
 
 EXAMPLE USAGE:
   whatweb example.com
