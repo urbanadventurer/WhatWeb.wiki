@@ -1,16 +1,25 @@
-The next release of WhatWeb will be version 0.4.7.
+The next release of WhatWeb will be version 0.4.8.
 
 Note: The roadmap itself is brand new and still under development.
-
-**Features**
-
-* add sqlite3 support? bcoles: Does anyone else want this?
 
 **Fix Issues**
 
 Resolve these issues:
 
 * [[Issue 39|https://github.com/urbanadventurer/WhatWeb/issues/issue/39]] - Both XML and MagicTree XML output are malformed when appended to an existing log file.
+* [[Issue 42|https://github.com/urbanadventurer/WhatWeb/issues#issue/42]] - `-p` argument fails for plugin names when both names and paths are provided
+* [[Issue 43|https://github.com/urbanadventurer/WhatWeb/issues#issue/43]] - non-English ASCII characters cause a partial overwrite of some ouput data
+
+**MD5 Matches**
+
+More plugin md5 matches for static files. WAFP and BlindElephant style.
+
+**Logging**
+
+WhatWeb features Mongo database support however sqlite is much easier to set up.
+
+Does anyone want support for logging to sqlite3 databases? Please let us know your thoughts on how the data should be organized, such as table names, column names, etc.
+
 
 **Aggression Level Five**
 
