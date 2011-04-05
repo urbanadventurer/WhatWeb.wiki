@@ -28,7 +28,7 @@ WhatWeb enumerates the allowed HTTP methods by passively checking for the HTTP `
 
 Web application developers sometimes fail to add safe checks against authentications, file inclusion, etc which are prone to reveal possible sensitive information when those applications' URLs are directly requested. Sometimes, it's a clue to Local File Inclusion vulnerability.
 
-inpathx is a tool which uses a copy of an application's source tree to make requests for files in known locations and search for path inclusion error messages. Example output :
+inspathx is a tool which uses a copy of an application's source tree to make requests for files in known locations and search for path inclusion error messages. Example output :
 
 * [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_wp_.log]]
 * [[http://inspathx.googlecode.com/svn/trunk/sample_logs/localhost_mambo_.log]]
@@ -81,8 +81,11 @@ No feature overlap, fingerprints the HTTP Server.
 
 **[[Httprint|http://www.net-square.com/httprint/httprint_paper.html]]**
 
-[[http://www.darknet.org.uk/2007/09/httprint-v301-web-server-fingerprinting-tool-download/]]
+Fingerprints the HTTP Server.
 
+[[http://w3dt.net/tools/httprecon/]]
+[[http://www.net-square.com/httprint/httprint_paper.html]]
+[[http://www.darknet.org.uk/2007/09/httprint-v301-web-server-fingerprinting-tool-download/]]
 
 
 **[[THC's Amap|http://thc.org/thc-amap/]]**
@@ -96,9 +99,7 @@ A web front-end for WhatWeb/0.4.5-stable. Aggression is set to `passive` `1`. No
 
 
 **[[What's that web server running 1.0 (whatweb.exe)|http://www.spambutcher.com/whatweb.html]]**
-
-This shares the same name and goal but is shit. It ONLY uses the HTTP Server string. For example 'Apache/2.0.55 (Ubuntu) PHP/5.1.2'
-
+This shares the same name and goal as WhatWeb but ONLY uses the HTTP Server string. For example `Apache/2.0.55 (Ubuntu) PHP/5.1.2`. This is similar to hscan however hscan has a far superior fingerprint collection.
 
 
 **[[http-stats.com|http://www.http-stats.com/]]**
@@ -111,7 +112,6 @@ Lots of info about HTTP server headers.
 Stats of popularity of web stuff.
 
 
-
 **[[Shodan Computer Search Engine|http://www.shodanhq.com/]]**
 
-ShodanHQ returns the HTTP header, country and fingerprints some hardware devices. Full results requires registration.
+ShodanHQ maintains a database of HTTP headers for a huge number of public IP addresses. ShodanHQ allows you to search the database and returns the HTTP header and country for IP addresses with headers matching your query. Obtaining more than 10 results per query requires free registration, however this is limited to the first 50 results. Full results requires a payment of US$20.
