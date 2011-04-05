@@ -19,9 +19,9 @@ New to WhatWeb?
 ----------------------
 
 * **Download**
-  * [[WhatWeb 0.4.6|http://www.morningstarsecurity.com/downloads/whatweb-0.4.6.tar.gz]] - Stable - March 25th 2011
-  * [[WhatWeb 0.4.7-dev|http://github.com/urbanadventurer/WhatWeb/archives/master]] - Development Build
-  * [[WhatWeb 0.4.7-dev-unstable|http://github.com/bcoles/WhatWeb/archives/master]] - Unstable Development Build
+  * [[WhatWeb 0.4.7|http://www.morningstarsecurity.com/downloads/whatweb-0.4.7.tar.gz]] - Stable - March 25th 2011
+  * [[WhatWeb 0.4.8-dev|http://github.com/urbanadventurer/WhatWeb/archives/master]] - Development Build
+  * [[WhatWeb 0.4.8-dev-unstable|http://github.com/bcoles/WhatWeb/archives/master]] - Unstable Development Build
 * Check out the [[Features|Features]] which have earned WhatWeb community [[recognition|Credits]].
 * [[Learn what makes WhatWeb a next generation web scanner|https://github.com/urbanadventurer/WhatWeb/wiki/Related-Projects]].
 * Find out how to [[Install WhatWeb|Installation]], see the list of [[Plugins|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]] or find out about WhatWeb [[Usage|Usage]] and [[Advanced Usage|Advanced Usage]].
@@ -30,6 +30,10 @@ New to WhatWeb?
 
 News
 -----------------------
+
+**April 2011**
+
+* [[WhatWeb 0.4.7 released on April 5th 2011|http://www.morningstarsecurity.com/downloads/whatweb-0.4.7.tar.gz]].
 
 **March 2011**
 
