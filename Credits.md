@@ -1,9 +1,9 @@
-"[WhatWeb 0.4.5] Seems like a good update! Seems like this is an application that needs a permanent place in your tool arsenal." [[http://www.pentestit.com/2010/08/18/update-whatweb-v045/|http://www.pentestit.com/2010/08/18/update-whatweb-v045/]]
+"[WhatWeb 0.4.5] Seems like a good update! Seems like this is an application that needs a permanent place in your tool arsenal." [[PenTestIT.com|http://www.pentestit.com/2010/08/18/update-whatweb-v045/]]
 
-"With stealth-mode turned all the way up to 11 it's less intrusive than the Google crawler and eminently suitable for large scale internet scanning." [[http://www.vulnerabilityassessment.co.uk/whatweb.htm|http://www.vulnerabilityassessment.co.uk/whatweb.htm]]
+"With stealth-mode turned all the way up to 11 it's less intrusive than the Google crawler and eminently suitable for large scale internet scanning." [[VulnerabilityAssessment.co.uk|http://www.vulnerabilityassessment.co.uk/whatweb.htm]]
 
 "The tool WhatWeb needs to be added to any pen tester’s arsenal."
-[[http://blog.tevora.com/info/whatweb-tool-for-pen-testers/|http://blog.tevora.com/info/whatweb-tool-for-pen-testers/]]
+[[blog.tevora.com|http://blog.tevora.com/info/whatweb-tool-for-pen-testers/]]
 
 "[BlindElephant and WhatWeb] are handy tools for web site owners, penetration testers and vulnerability testing." [[HackerTarget.com|http://hackertarget.com/2010/09/hackertarget-com-online-blindelephant-and-whatweb-scanning/]]
 
