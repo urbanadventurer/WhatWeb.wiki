@@ -13,10 +13,8 @@
 * Result certainty awareness
 * Custom plugins defined on the command line
 
-
 Matches
 ---------------
-
 Matches are made with:
 
 * Text strings (case sensitive)
@@ -26,7 +24,7 @@ Matches are made with:
 * URL recognition
 * HTML tag patterns
 * Custom ruby code for passive and aggressive operations
-* and more... 
+
 
 Aggressive Plugins
 ---------------
