@@ -61,6 +61,7 @@ News
 **October 2010**
 
 * `Project milestone : 500 plugins!`
+* [[WhatWeb has been integrated into NodeZero|http://netinfinity.org/tools]].
 
 **September 2010**
 
