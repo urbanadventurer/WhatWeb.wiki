@@ -5,6 +5,8 @@
 "The tool WhatWeb needs to be added to any pen tester’s arsenal."
 [[http://blog.tevora.com/info/whatweb-tool-for-pen-testers/|http://blog.tevora.com/info/whatweb-tool-for-pen-testers/]]
 
+"[BlindElephant and WhatWeb] are handy tools for web site owners, penetration testers and vulnerability testing." [[HackerTarget.com|http://hackertarget.com/2010/09/hackertarget-com-online-blindelephant-and-whatweb-scanning/]]
+
 **Credits**
 
 Written by [[urbanadventurer|http://github.com/urbanadventurer]] aka Andrew Horton from [[Security-Assessment.com|http://www.Security-Assessment.com]]
