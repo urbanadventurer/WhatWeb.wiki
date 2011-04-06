@@ -1,7 +1,6 @@
 **WhatWeb**
 
 * [[Ruby 1.9 is not supported|https://github.com/urbanadventurer/WhatWeb/issues#issue/31]]
-* Don't use aggressive modes with website spidering as it will repeat the aggressive tests for each URL.
 * `:regexp` matches are case sensitive, you can make then case insensitive by appending `i`, eg. `/foobar/i` will match `FOObar`
 * The MD5 hashing algorithm is used not for its security but for its speed as a hashing algorithm, especially compared to SHA1
 * Redirects without valid certificates return `ERROR: EOF error end of file reached`
