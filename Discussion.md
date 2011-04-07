@@ -11,12 +11,12 @@ We've been tearing webpages apart and fingerprinting them piece by piece. We've 
 
 **Design Philosophy**
 
-* always use an intuitive interface. never force a user to choose an option when a default is better. the following command must always work: ./whatweb slashdot.org
-* never take choices away from the user. each automatic decision should be a default for a configurable option. examples: follow redirects.
-* avoid premature over-engineering. do not implement core code to handle types of information that few plugins currently return. allow plugins to return the information in generic formats such as :string instead. wait until many plugins are returning the same type of information, such as operating system, filepaths, versions, or modules before considering how to solve this problem in the core. premature over-engineering is the type of error that kills a project.
+* Always use an intuitive interface. never force a user to choose an option when a default is better. the following command must always work: `./whatweb slashdot.org`
+* Never take choices away from the user. Each automatic decision should be a default for a configurable option. examples: follow redirects.
+* Avoid premature over-engineering. do not implement core code to handle types of information that few plugins currently return. Allow plugins to return the information in generic formats such as :string instead. Wait until many plugins are returning the same type of information, such as operating system, filepaths, versions, or modules before considering how to solve this problem in the core. Premature over-engineering is the type of error that kills a project.
 * When a solution to a problem is inelegant then do not implement it in WhatWeb. Instead continue to meditate on the problem for as long as required. If you need a fast solution then hack up your own version of WhatWeb and do not introduce the patch into the core, I have done this many times.
-* whatweb must grow horizontally and vertically together. whatweb must be good at solving a type of problem before entering a new area. for example, whatweb must be competent at identifying a system before it starts becoming good at identifying versions of systems. if whatweb is known to be patchy in it's coverage this could kill the project. this is the rationale behind not implementing security checks yet. this also works with the unix philosophy of doing one thing but doing it really well.
-* breaking backwards compatibility is OK.
+* WhatWeb must grow horizontally and vertically together. WhatWeb must be good at solving a type of problem before entering a new area. for example, WhatWeb must be competent at identifying a system before it starts becoming good at identifying versions of systems. If WhatWeb is known to be patchy in it's coverage this could kill the project. this is the rationale behind not implementing security checks yet. This also works with the unix philosophy of doing one thing but doing it really well.
+* Breaking backwards compatibility is OK.
 
 **Multi-App plugins**
 
@@ -51,11 +51,9 @@ The problem is the WhatWeb output becomes a massive wall of text, even in `--log
 
 One way around this is by putting these types of plugins in a "plugin development" category and allowing the user to enable/disable certain categories.
 
-Alternatively you could suppress these plugins from the `--log-brief` mode but still write to the log file.
-
 For now most of these plugins are in the "plugins-disabled" directory.
 
-Another alternative solution is a new output format combined with plugin categories.
+One solution is a new output format combined with plugin categories (see below).
 
 ------------------------
 
@@ -132,6 +130,18 @@ option 2 works well for multiple categories when used with symlinks.
 
 bcoles: I've trialled categorizing the plugins to determine the easiest way to implement directory based categorization. I know I've dropped a few plugins in the wrong directories. If you want to meticulously re-categorize 500+ plugins then be my guest. Here's what I came up with : [[http://whatweb.net/plugins-categorized.zip]]
 
+Categories:
+
+    client-side
+    framework
+    hardware
+    host
+    language
+    misc
+    server
+    vendor
+    web-app
+
 Issues I faced while categorizing :
 
 * About 50 plugins (~10%) are in ./plugins/misc category
@@ -157,16 +167,22 @@ Many websites still use frames on intro pages. A --follow-frames option would al
 
 Should frames be followed by default?
 Should following off-site frames be ignored or be a configurable option?
-Andrew: this can be configured with  --follow-frames  off,on(on-site only),always
-Is using on for onsite a bad choice? the alternative is onsite instead of on.
 
+Andrew: this could be configured with `--follow-frames off,on(on-site only),always`
 
---follow-frames never,frame-only,iframe-only,same-site,same-domain,always (default: same-domain)
+Is using `on` for onsite a bad choice? the alternative is `onsite` instead of `on`
 
-** Follow Redirect
+`--follow-frames never,frame-only,iframe-only,same-site,same-domain,always (default: same-domain)`
 
---follow-redirect never,http-only,meta-only,same-site,same-domain,always (default: always)
+bcoles: It should function like the `--follow-redirect` option; that is:
 
+```
+--follow-frames=WHEN    Control when to follow frames. WHEN may be `never',
+                        `frame-only', `iframe-only', `same-site', `same-domain'
+                        or `always'. Default: never
+```
+
+I'm undecided on whether `never` or `same-site` is the best default.
 
 ------------------------
 ### How to scan websites that need authentication?
@@ -185,20 +201,6 @@ Curl supports these and it might make sense for WhatWeb to copy curl's command l
 A method, not necessarily a good one is to load WhatWeb with username and password combinations which it will try whenever it discovers a password prompt.
 
 Using HTTP authorization would be nice for fingerprinting devices with default credentials. This belongs in aggression level 5 which has not yet been implemented.
-
-------------------------
-
-### Perhaps escape `[ ]` brackets in output? (Status: Solved)
-
-For example, `<title>SMC[231] Console</title>` would currently return `Title[SMC[231] Console]` but perhaps the `[ ]` should be escaped with backslashes or URL encoded `Title[SMC%5B231%5D Console]`
-
-Andrew: The solution is to use the URL encoded version of the square brackets and all characters with an ASCII code of 1 to 31. This fixes output problems too.
-
-------------------------
-
-### Should :text=> matches be case insensitive? (Status: Solved)
-
-bcoles: Case insensitive matches are currently done with regex. Regex matches are slower than text matches, however making text matches case insensitive would require changing many of the text matches to regex. Text matches are case sensitive for this reason.
 
 ------------------------
 
