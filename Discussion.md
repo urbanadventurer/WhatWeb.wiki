@@ -282,7 +282,7 @@ Reduce barrier to entry for custom searching with WhatWeb and remove the need fo
 
 For example:
 
-`$ ./whatweb --custom-plugin "{:version=>/<title>([^<]+)<\/title>/i,:regexp_offset=>0}" whatweb.net`
+`$ ./whatweb --custom-plugin "{:string=>/<title>([^<]+)<\/title>/i}" whatweb.net`
 
 This option allows WhatWeb to act as a powerful, threaded, grep-powered platform for HTTP(S).
 
