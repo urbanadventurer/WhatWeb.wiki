@@ -4,6 +4,7 @@
 * `:regexp` matches are case sensitive, you can make then case insensitive by appending `i`, eg. `/foobar/i` will match `FOObar`
 * The MD5 hashing algorithm is used not for its security but for its speed as a hashing algorithm, especially compared to SHA1
 * Redirects without valid certificates return `ERROR: EOF error end of file reached`
+* Colored output is not supported in Windows.
 
 **Libraries**
 
