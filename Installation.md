@@ -1,3 +1,5 @@
+WhatWeb is cross-platform compatible and works in any Ruby 1.8.x environment including Windows, Mac OSX and Linux.
+
 Get the Source
 ----------------------
 
@@ -47,7 +49,7 @@ VulnerabilityAssessment.co.uk has written a small guide on [[installing WhatWeb 
 
 Install Ruby
 --------------------
-If you are using Debian or Ubuntu Linux you can use apt.
+If you are using Debian or Ubuntu Linux you can use `apt`.
 
 ```bash
 sudo apt-get install ruby ruby-dev libopenssl-ruby
@@ -97,5 +99,10 @@ sudo gem install rchardet
 Troubleshooting
 -------------------
 
-If you have any trouble ask us for help. Note that WhatWeb is not compatible with Ruby 1.9.
+If you have any trouble ask us for help.
 
+Note:
+
+* WhatWeb is not compatible with Ruby 1.9.
+* Colored output is not supported in Windows.
+* The `em-resolv-replace` gem is strongly recommended.
