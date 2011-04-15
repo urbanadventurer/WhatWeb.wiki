@@ -2,8 +2,12 @@ The next release of WhatWeb will be version 0.4.8. No release date is planned at
 
 The [[WhatWeb 0.4.8-dev build|https://github.com/urbanadventurer/WhatWeb/archives/master]] is available for the impatient.
 
-April - Implement aggressive md5 hash matches for version detection in popular open source software.
+**April**
 
-June 2011 - Freeze implementation of aggressive md5 hash matches for version detection in popular open source software.
+* Add plugins for client side scripts.
+* Update plugins with relevant Google dorks.
+* Update plugins with aggressive md5 hash matches for version detection.
 
-December 2011 - Complete categorization for plugin selection and plugin results output format.
+**December**
+
+* Complete categorization for plugin selection and plugin results output format.
