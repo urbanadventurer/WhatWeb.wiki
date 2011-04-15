@@ -136,6 +136,7 @@ Here is a set of categories from Wappalyzer:
 
 
 Some problems are: 
+
 * Encoding should be a plugin value, not a plugin
 * Ecommerce has a lot of CMS's
 * Blogs and CMS's have cross over, such as WordPress
@@ -246,6 +247,12 @@ bcoles: post can be achieved with custom ruby but POST request support would be 
 Andrew: No. Not yet at least. I want good coverage of plugins to identify systems first including aggressive plugins to detect exact version numbers.
 
 Plugins that test for vulnerabilities, if or when introduced, should be at a different aggression level, maybe 5. Exploiting full path disclosure, default credentials and weak access controls fit into this category.
+
+------------------------
+
+### Recursive Mode
+
+The anemone library does not support redirects, nor does it return cookies. It is also limited to extracting links from `<a href="*">` tags. It may be worth while to rewrite the anemone library at some point in the distant future.
 
 ------------------------
 
