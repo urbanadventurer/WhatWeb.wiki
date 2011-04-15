@@ -30,8 +30,8 @@ License: MIT
 
 **Developers**
 
-* Andrew Horton
-* Brendan Coles
+* [[Andrew Horton|http://www.morningstarsecurity.com/]]
+* [[Brendan Coles|http://www.itsecuritysolutions.org/]]
 
 **Contributors**
 
