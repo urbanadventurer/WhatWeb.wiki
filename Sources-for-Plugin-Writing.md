@@ -36,6 +36,7 @@ Be sure to check out the [[Plugins [TO-DO]|http://github.com/urbanadventurer/Wha
 * [[OWASP Favicon Database Project|http://www.owasp.org/index.php/Category:OWASP_Favicon_Database_Project]]
 * [[BuiltWith.com|http://www.builtwith.com]]
 * [[BuiltWith.com - Trends|http://trends.builtwith.com/]]
+* [[About.com Web Trends|http://webtrends.about.com/]]
 * [[Free-Php.net|http://www.free-php.net/free-php-scripts/]]
 * [[Wikipedia - List of Content Management Systems|https://secure.wikimedia.org/wikipedia/en/wiki/List_of_content_management_systems]]
 * [[HLRnet.com - List of Content Management Systems|http://www.hlrnet.com/intcms.htm]]
@@ -43,6 +44,7 @@ Be sure to check out the [[Plugins [TO-DO]|http://github.com/urbanadventurer/Wha
 * [[Microsoft.com - Windows Web App Gallery|http://www.microsoft.com/web/gallery/]]
 * [[Java-Source.net - List of Open Source Java Content Management Systems|http://java-source.net/open-source/content-managment-systems]]
 * [[Top CRM Software|http://www.crmsoftware360.com/]]
+* [[Wappalyzer stats|http://wappalyzer.com/stats/]]
 
 ### Hardware
 
@@ -62,13 +64,6 @@ Be sure to check out the [[Plugins [TO-DO]|http://github.com/urbanadventurer/Wha
 * [[http://fhscanhttplibrary.googlecode.com/svn/!svn/bc/70/HTTPCore/trunk/release/KnownRouters.ini]]
 * [[http://fhscanhttplibrary.googlecode.com/svn-history/r70/HTTPCore/trunk/release/RouterAuth.ini]]
 
-Some config files are available at the URLs listed below. Plugins have already been written for the Aruba and Nortel devices.
-
-* [[http://www.opus1.com/nac/lv06configs/|http://www.opus1.com/nac/lv06configs/]]
-* [[http://www.opus1.com/nac/lv07configs/|http://www.opus1.com/nac/lv07configs/]]
-* [[http://www.opus1.com/nac/lv08configs/|http://www.opus1.com/nac/lv08configs/]]
-* [[http://www.opus1.com/nac/ny06configs/|http://www.opus1.com/nac/ny06configs/]]
-
 ### Web Servers
 
 * [[http://www.http-stats.com/Server]]
@@ -86,3 +81,4 @@ Some config files are available at the URLs listed below. Plugins have already b
 * Widgets (addthis,..etc)
 * [[http://trends.builtwith.com/javascript/]]
 * [[http://trends.builtwith.com/widgets/]]
+
