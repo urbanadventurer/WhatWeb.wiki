@@ -4,7 +4,7 @@ Note to New Contributors
 Please read these guidelines before writing a plugin. All contributions are welcomed.
 
 1. Check for your target application on the [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]], [[Plugins [To Do]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]] and the [[Plugins [Pending]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[Pending]/]] pages.
-2. If you're a GitHub user and you don't find them, add them to this page so that others can see what you'll be doing.
+2. If you're a GitHub user and you don't find them, add them to [[this page|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]] so that others can see what you'll be doing.
 3. Check out [[Writing WhatWeb Plugins|https://github.com/urbanadventurer/WhatWeb/wiki/Writing-WhatWeb-Plugins]] for some plugin writing tips.
 4. Test your plugin(s) well against a wide range of targets. [[Google|http://google.com]] and [[ShodanHQ|http://www.shodanhq.com/]] are useful resources to find live targets for testing.
 5. If you're a GitHub user, add the application name to the [[Plugins [Pending]|https://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BPending%5D]] page for peer-testing and review.
@@ -30,6 +30,10 @@ A typical plugin looks like this:
 	version "0.2"
 	description "CMS http://plone.org"
 	examples %w| www.norden.org www.trolltech.com www.plone.net www.smeal.psu.edu|
+
+	dorks [
+	'"powered by plone"'
+	]
 
 	matches [
 	{:name=>"meta generator tag",
@@ -163,7 +167,7 @@ Although it's not foolproof, we can use this approach as a final pattern. This i
 
 **GHDB**
 
-If you port a GHDB match, use :ghdb. GHDB matches support the intitle, inurl, and filetype Google codes. For example:
+If you port a GHDB match, use `:ghdb`. GHDB matches support the `intitle`, `inurl`, and `filetype` Google codes. For example:
 
 ```ruby
 # A typical GHDB match looks like :
@@ -183,7 +187,6 @@ Resources
 * Search [[ShodanHQ|http://www.shodanhq.com/]] for example software with customer HTTP headers (server, set-cookie, x-powered-by, etc).
 * Search [[Google|http://www.google.com/]] for unique phrases, titles or URL structures.
 * Check for demonstration or showcase websites hosted by the vendor.
-* Check out [[http://php.opensourcecms.com]] for demo sites of PHP applications.
 
 
 Tips
@@ -191,7 +194,7 @@ Tips
 
 **More than one copy of WhatWeb**
 
-If you're editing a plugin and you have more than one copy of WhatWeb you'll need to change the name of the plugin in `Plugin.define` or else the plugin output will be overwritten by the output from the installed plugin.
+If you've installed WhatWeb and you're using a second copy of WhatWeb to develop or edit plugins then you'll need to change the name of the plugin in `Plugin.define` or else the plugin output will be overwritten by the output from the installed plugin.
 
 **Regex matches**
 
@@ -203,12 +206,12 @@ For the `href` parameter:
 
 For the `title` parameter:
 
-`/<a[\s]+title=['"]?this\/is\/a\/unique\/title\/to\/fingerprint\/['"]?[^>]*>/i`
+`/<a[\s]+title=['"]?this is a unique title to fingerprint['"]?[^>]*>/i`
 
 
 **Passive Matches**
 
-Passive matches in the `def passive` section require the same regex in both the @body regular expression and the @body.scan regular expression. For example:
+Passive matches in the `def passive` section require the same regex in both the `@body` regular expression and the `@body.scan` regular expression. For example:
 
 ```ruby
 	# Passive #
