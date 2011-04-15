@@ -108,11 +108,38 @@ Here is a set of categories from builtwith.com:
 * Software (operating systems)
 * Widgets
 
-Perhaps a way for us to define better categories is to discuss what is wrong with the builtwith approach.
+Here is a set of categories from Wappalyzer:
+
+* CMS
+* Message Boards
+* Database managers
+* Documentation tools
+* Widgets
+* Web shops
+* Photo galleries
+* Wikis
+* Hosting panels
+* Analytics
+* Blogs
+* JavaScript frameworks
+* Issue trackers
+* Video Players
+* Comment Systems
+* CAPTCHAs
+* Font scripts
+* Web frameworks
+* Miscellaneous
+* Editors
+* LMS
+* Web servers
+* Cache tools
+
+
 Some problems are: 
 * Encoding should be a plugin value, not a plugin
 * Ecommerce has a lot of CMS's
 * Blogs and CMS's have cross over, such as WordPress
+* Client-Side fits into a lot of categories, but should probably be kept separate
 
 Some notes are: The Analytics category could be included in JS but it's better to have it's own category.
 
@@ -148,7 +175,7 @@ Issues I faced while categorizing :
 * Should proxy servers go under ./plugins/misc or ./plugins/server? Should HTTP and Proxy servers be in separate directories?
 * ./plugins/vendor could perhaps be split into ./plugins/hosting and ./plugins/third-party, however ./plugins/client-side libraries are often third-party resources as well.
 * ./plugins/web-app is rather vague as a category. About 400 (~60%) plugins are in this category. Splitting this category results in duplication of content which is probably best solved with symlinks?
-* Do we need sub categories? Do we need more categories? Is that over specializing (I think it would be)?
+* Do we need sub-categories? Do we need more categories? Is that over specializing?
 * Indecision - For example, where does WebDAV belong?
 
 
@@ -163,7 +190,7 @@ Users can just grep for 200 or -v 404
 
 **Follow frames**
 
-Many websites still use frames on intro pages. A --follow-frames option would allow WhatWeb to grab these URLs instead of being stuck trying to fingerprint a HTML frameset.
+Many websites still use frames on intro pages. A `--follow-frames` option would allow WhatWeb to grab these URLs instead of being stuck trying to fingerprint a HTML frameset.
 
 Should frames be followed by default?
 Should following off-site frames be ignored or be a configurable option?
@@ -189,10 +216,10 @@ I'm undecided on whether `never` or `same-site` is the best default.
 
 Types of authentication to potentially support:
 
-* HTTP Basic Authentication
-* HTTP Digest Authentication
+* HTTP Basic Authentication - currently supported by `--header`
+* HTTP Digest Authentication - currently supported by `--header`
 * URL parameter with session token
-* HTTP Cookies
+* HTTP Cookies - currently supported by `--header`
 * SSL Certificate Support
 * HTTP Forms with passwords
 
@@ -217,7 +244,8 @@ bcoles: post can be achieved with custom ruby but POST request support would be 
 ### Should WhatWeb exploit vulnerabilities to test them?
 
 Andrew: No. Not yet at least. I want good coverage of plugins to identify systems first including aggressive plugins to detect exact version numbers.
-Plugins that test for vulnerabilities if or when introduced should be at a different aggression level, maybe 5.
+
+Plugins that test for vulnerabilities, if or when introduced, should be at a different aggression level, maybe 5. Exploiting full path disclosure, default credentials and weak access controls fit into this category.
 
 ------------------------
 
@@ -291,16 +319,16 @@ Unfortunately the `--custom-plugin` option needs to be escaped and in some cases
 Splitting each match method up into its own command line argument would help reduce the complexity :
 
 option 1
---custom-plugin-text, --custom-plugin-regex
+`--custom-plugin-text, --custom-plugin-regex`
 
 option 2
---find-text, --find-regex, --find-md5
+`--find-text, --find-regex, --find-md5`
 
 option 3
---match-text, --match-regex, --match-md5
+`--match-text, --match-regex, --match-md5`
 
 option 4
---grep-text, --grep-regex, --grep-md5
+`--grep-text, --grep-regex, --grep-md5`
 
 ------------------------
 
@@ -316,6 +344,6 @@ bcoles: This could be achieved with a plugin. Something like :
 
 * GET params: split base_uri by ? then &
   * Extract params from `/base_uri[^'"]+\?([^=]+)=([^&]+)/`
-* POST params: look for `<form>` and `<input>` and extract the id
+* POST params: The `./plugins-disabled/POST-Parameters.rb` plugin exists for this purpose
 * Elements: grep for the GET param values and extract the relevant HTML element type
   * Will most likely result in false positives unless non-default GET parameter values are sent
