@@ -45,6 +45,6 @@ Thank you to the following people who have contributed to WhatWeb.
 * [[Aung Khant|http://github.com/yehgdotnet]]
 * Erik Inge Bolsø
 * [[nk@dsigned.gr|https://github.com/nikosk]]
-* Michal Ambroz for writing the Makefile and Man pages, not plugins.
+* Michal Ambroz for writing the Makefile and Man pages
 * Gremwell for improving the MagicTree logging
 
