@@ -1,4 +1,4 @@
-* Over 1,00 plugins
+* Over 1,000 plugins
 * Control the trade off between speed/stealth and reliability
 * Plugins include example URLs
 * Performance tuning. Control how many websites to scan concurrently.
