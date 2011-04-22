@@ -46,6 +46,7 @@ Be sure to check out the [[Plugins [TO-DO]|http://github.com/urbanadventurer/Wha
 * [[Top CRM Software|http://www.crmsoftware360.com/]]
 * [[Wappalyzer stats|http://wappalyzer.com/stats/]]
 * [[Applied Stacks|http://www.appliedstacks.com/]]
+* [[The Unofficial Web Applications List|http://www.webapplist.com/]]
 
 ### Hardware
 
