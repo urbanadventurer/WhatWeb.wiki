@@ -9,6 +9,8 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 * MyST Blogsite (vendor: http://myst-technology.com, sig: X-Cache:	HIT from *****.myst-technology.com)
 
+* ADXStudio CMS (vendor: http://www.adxstudio.com/)
+
 ***
 
 ** bcoles **
