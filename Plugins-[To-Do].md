@@ -22,4 +22,5 @@ These applications are currently allocated for fingerprinting and plugin develop
 ** netagence **
 
 * Prestashop (French ECommerce CMS)
-* Dreamweaver (vendor: Adobe)
+* Dreamweaver (Web authoring and editing software from Adobe)
+* AdSense (Google's advertising platform)
