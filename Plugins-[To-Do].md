@@ -18,3 +18,8 @@ These applications are currently allocated for fingerprinting and plugin develop
 * Bitrix Intranet
 * Bitrix CMS
 * Bitrix Site Manager
+
+** netagence **
+
+* Prestashop (French ECommerce CMS)
+* Dreamweaver (vendor: Adobe)
