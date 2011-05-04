@@ -1,26 +1,21 @@
 These applications are currently allocated for fingerprinting and plugin development.
 
-** yehgdotnet **
+**yehgdotnet**
 
-* cm3 cms [[http://www.cm3cms.com/]]
+* [[cm3 cms|http://www.cm3cms.com/]]
     - Largely found in SME in .au , language: ASP, ASPX, URL Rewrite, robots.txt reveals
     - cookie pattern ( cm3session=AdminFullName=; path=/,cm3sessioncm3sidbackend=s8a9258136 )
     - version probable via inline js, error msg ( js: gstrLicenceVersion = 'v5.5.0'; gstrLicenceAdminVersion = '1b-p1' )
 
-* MyST Blogsite (vendor: http://myst-technology.com, sig: X-Cache:	HIT from *****.myst-technology.com)
+* [[MyST Blogsite|http://myst-technology.com]]
+    - sig: `X-Cache:	HIT from *****.myst-technology.com`
 
-* ADXStudio CMS (vendor: http://www.adxstudio.com/)
+* [[ADXStudio CMS|http://www.adxstudio.com/]]
 
 ***
 
-** bcoles **
+**netagence**
 
-* Bitrix Intranet
-* Bitrix CMS
-* Bitrix Site Manager
-
-** netagence **
-
-* Prestashop (French ECommerce CMS)
-* Dreamweaver (Web authoring and editing software from Adobe)
-* AdSense (Google's advertising platform)
+* [[Prestashop|http://www.prestashop.com/]] (French ECommerce CMS)
+* [[Dreamweaver|http://www.adobe.com/products/dreamweaver.html]] (Web authoring and editing software from Adobe)
+* [[AdSense|http://www.google.com.au/adsense/]] (Google's advertising platform)
