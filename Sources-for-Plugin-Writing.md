@@ -47,6 +47,8 @@ Be sure to check out the [[Plugins [TO-DO]|http://github.com/urbanadventurer/Wha
 * [[Wappalyzer stats|http://wappalyzer.com/stats/]]
 * [[Applied Stacks|http://www.appliedstacks.com/]]
 * [[The Unofficial Web Applications List|http://www.webapplist.com/]]
+* [[nedwolf.com Best Free Web Applications|http://nedwolf.com/Web-Applications.htm]]
+* [[The Freelancer’s Toolset|http://www.cogniview.com/convert-pdf-to-excel/post/the-freelancers-toolset-100-web-apps-for-everything-you-will-possibly-need/]]
 
 ### Hardware
 
