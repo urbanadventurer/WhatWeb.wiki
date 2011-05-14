@@ -261,8 +261,7 @@ Lines 38 through 43 defined the passive function. This function is called every 
 Functions are able to access the following variables:
 
 * @body - The HTML body
-* @meta - The HTTP Headers include cookies
-* @cookies - Cookies. Don't use this yet.
+* @meta - The HTTP Headers (including cookies)
 * @status - The HTTP status code. 200 is successful, 404 is not found.
 * @base_uri - The URL
 * @md5_sum - The MD5 hash of the page
@@ -310,9 +309,6 @@ Notice that above there are two lines to set cookies and below these are combine
  "pragma"=>"no-cache",
  "transfer-encoding"=>"chunked"}
 ```
-
-### @cookies
-Don't use this yet.
 
 ### @status
 This is a number representing the HTTP status code.
@@ -2289,7 +2285,7 @@ Please submit your plugins to andrew [at] morningstarsecurity.com to be included
 
 The best way to learn how to develop plugins is by reading the plugins bundled with WhatWeb.
 
-To learn and test regular expressions visit: http://rubular.com/
-WhatWeb homepage: http://www.morningstarsecurity.com/research/whatweb
+To learn and test regular expressions visit: [[http://rubular.com/]]
+WhatWeb homepage: [[http://www.morningstarsecurity.com/research/whatweb]]
 
-Visit MorningStar Security for the best Information Security news at http://www.morningstarsecurity.com/news
+Visit MorningStar Security for the best Information Security news at [[http://www.morningstarsecurity.com/news]]
