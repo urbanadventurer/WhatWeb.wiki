@@ -336,6 +336,16 @@ A tool to return CVE#/OSVDB#/bugtraq#/etc for know vulnerable software versions.
 
 ------------------------
 
+### Max File Size
+
+Set a maximum file size for remote files to stop WhatWeb getting "stuck" on huge files or streaming data.
+
+```
+--max-filesize=SIZE    Set the maximum allowed file size for remote files. Default: (1MB)
+```
+
+------------------------
+
 ### Extract Injection Points
 
 Andre Gironda: i would love to see WhatWeb identify candidate insertion points for testing - especially marking insertion points that are user controllable HTML element attributes
