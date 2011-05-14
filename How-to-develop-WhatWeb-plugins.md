@@ -32,8 +32,7 @@ Contents
 9. Resources
 
 
-1. Introduction to WhatWeb
-=================================================
+## 1. Introduction to WhatWeb
 
 WhatWeb lets you identify content management systems (CMS), blogging platforms, stats/analytics packages, javascript libraries, servers and more. When you visit a website in your browser the transaction includes many unseen hints about how the webserver is set up and what software is delivering the webpage. Some of these hints are obvious, eg. "Powered by XYZ" and others are more subtle. WhatWeb recognises these hints and reports what it finds.
 
@@ -42,8 +41,7 @@ WhatWeb has many plugins and needs community support to develop more. Plugins ca
 There are both passive and aggressive plugins, passive plugins use information on the page, in cookies and in the URL to identify the system. A passive request is as light weight as a simple GET / HTTP/1.1 request so it is suitable for large scale scanning of websites. Aggressive plugins guess URLs and request more files.
 
 
-2. Introduction to WhatWeb Plugins
-=================================================
+## 2. Introduction to WhatWeb Plugins
 
 Plugins are easy to write, you don't need to know ruby to make them but it helps.
 
@@ -153,6 +151,7 @@ The list of variable names that can be declared in a plugin in this manner are:
 * description
 * examples
 * matches
+* dorks
 
 **Examples**
 
@@ -359,8 +358,7 @@ Plugin functions can be:
 * shutdown
 
 
-3. Research background information
-=================================================
+## 3. Research background information
 
 Go to the homepage of the software or CMS you are researching and learn about it.
 
@@ -386,8 +384,7 @@ Using the information found I wrote the following plugin description:
 Advanced hint: If you intend to make an aggressive plugin then you may wish to download multiple versions of the software.
 
 
-4. Collect samples
-=================================================
+## 4. Collect samples
 
 Your website samples should be representative of all SilverStripe installations. Take care not to just collect samples that are recently developed. Try to collect samples from a variety of sources and with a range of configurations.
 
@@ -526,8 +523,7 @@ http://www.silverstripe.org.pl/
 ```
 
 
-5. Anaylze samples
-=================================================
+## 5. Anaylze samples
 
 I need to analyze the samples I have collected to find similarities that can be used to identify these websites as SilverStripe. First I will search for identifying features in the webpages and HTTP headers.
 
@@ -1609,8 +1605,8 @@ The pattern appears in only 13 of the samples. At first it doesn't appear to be 
 
 
 
-6. Review of unique patterns identified
-=======================================
+## 6. Review of unique patterns identified
+
 
 Pattern 1 - Meta generator tag
 -------------------------------
@@ -1689,8 +1685,7 @@ At first it doesn't appear to be a very unique match but a google query for "/as
 I will give this pattern a certainty of 75% because I found at least 1 non-SilverStripe example with Google.
 
 
-7. Write the plugin
-=======================================
+## 7. Write the plugin
 
 Build on the plugin template
 ---------------------------------------
@@ -2267,8 +2262,7 @@ end
 end
 ```
 
-8. Closing Notes
-=======================================
+## 8. Closing Notes
 
 I have shown you the process of how to write a simple WhatWeb plugin. The most important part of the process is the complete research that happens before writing any matches.
 
@@ -2280,8 +2274,7 @@ Please submit your plugins to andrew [at] morningstarsecurity.com to be included
 
 
 
-9. Resources
-=======================================
+## 9. Resources
 
 The best way to learn how to develop plugins is by reading the plugins bundled with WhatWeb.
 
