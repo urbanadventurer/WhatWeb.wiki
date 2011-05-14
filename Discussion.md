@@ -294,6 +294,48 @@ option 4
 
 ------------------------
 
+### Graphical User Interface
+
+A GUI would be nice. Options:
+
+* Add GUI to WhatWeb (Ruby) and launch with command line option `--gui`
+* Add GUI to WhatWeb (Ruby) and provide two branches: CLI and GUI
+* Write a separate application (wrapper). Using Ruby would make sense.
+
+bcoles: I'm concerned that using a wrapper will be slow. That said, I've written a threaded GUI wrapper in C# for use on Windows systems as a working proof of concept. Contact me if you would like a copy. Keep in mind that is a proof of concept only and suffers from the following flaws:
+* you cannot select plugins (all enabled plugins are run by default)
+* logging is limited to brief-logging
+* scanning local files is buggy (Windows file paths are not escaped properly)
+
+------------------------
+
+### Addons
+
+Addons in the `./addons` directory allow users to extend WhatWeb. These tools have been kept separate for several reasons:
+
+* This helps us keep unsupported features out of the core until they have been thoroughly tested.
+* It follows the UNIX philosophy: do one thing and do it well.
+* It assists in preventing premature over-engineering.
+
+The following are potential addons which might be worth writing.
+
+**build-report**
+
+A tool to build a report file. Use XML+XSL format?
+
+* Could include (fav)icons for different software.
+* CVE#/OSDVB#/bugtraq#/etc optional.
+* Allow report generation based on grouping:
+  * this URL matches these plugins, or
+  * this plugin matches these URLs
+
+
+**passive-vuln-detection**
+
+A tool to return CVE#/OSVDB#/bugtraq#/etc for know vulnerable software versions.
+
+------------------------
+
 ### Extract Injection Points
 
 Andre Gironda: i would love to see WhatWeb identify candidate insertion points for testing - especially marking insertion points that are user controllable HTML element attributes
