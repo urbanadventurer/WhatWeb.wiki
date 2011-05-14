@@ -1,4 +1,4 @@
-Suggestions, feature requests and discussion go here.
+Suggestions, feature requests and discussion go here. See the [[TODO|To-Do]] page for features which have not yet been implemented.
 
 ------------------------
 
@@ -22,7 +22,7 @@ We've been tearing webpages apart and fingerprinting them piece by piece. We've 
 
 We're at a fork in the road on this one. On one side, we can fingerprint each application individually and write a plugin for each one. On the other we can incorporate many different applications of the same type into one plugin, for example all third party javascript libraries.
 
-bcoles: This isn't really a design issue so much. I'm in favor of categorizing plugins rather than combining multiple applications into a single plugin. I'd rather see output `Google-Analytics[713526426]` than `Third-Party-Library[Google-Analytics[713526426]]`
+bcoles: I'm in favor of categorizing plugins rather than combining multiple applications into a single plugin. I'd rather see output `Google-Analytics[713526426]` than `Third-Party-Library[Google-Analytics[713526426]]`
 
 Exceptions:
 
@@ -34,9 +34,6 @@ It also acceptable to write plugins which return different models for hardware. 
 
 We now have numerous plugins which return a file path from the source of an HTML element. For example,
 
-* Meta-Refresh
-* Meta-Author
-* Meta-Generator
 * Redirect-Location
 * Frame
 * RSS-Feed
@@ -51,7 +48,7 @@ The problem is the WhatWeb output becomes a massive wall of text, even in `--log
 
 One way around this is by putting these types of plugins in a "plugin development" category and allowing the user to enable/disable certain categories.
 
-For now most of these plugins are in the "plugins-disabled" directory.
+For now most of these plugins are in the `./plugins-disabled` directory.
 
 One solution is a new output format combined with plugin categories (see below).
 
@@ -59,9 +56,7 @@ One solution is a new output format combined with plugin categories (see below).
 
 ### Categories
 
-Should plugins be categorized? If so, should they be layered?:
-
-Aung Khant: It would be great if WhatWeb supported scanning by categories in the future.
+Should plugins be categorized? If so, should they be layered (ie, sub-categories)?:
 
 * Server
 * Language
@@ -219,7 +214,7 @@ Plugins that test for vulnerabilities, if or when introduced, should be at a dif
 
 ### Recursive Mode
 
-The anemone library does not support redirects, nor does it return cookies. It is also limited to extracting links from `<a href="*">` tags. It may be worth while to rewrite the anemone library at some point in the distant future.
+The anemone library does not support redirects. It is also limited to extracting links from `<a href="*">` tags. It may be worth while to rewrite the anemone library at some point in the distant future.
 
 ------------------------
 
@@ -242,33 +237,26 @@ The following are candidates as data-types for plugins to return (such as `:vers
 
 ### How should WhatWeb save/store webpages?
 
-add option to save html files and headers. optional folder.
-how to save the files?
+Add option to save HTTP response (HTML + HTTP headers).
 
-option 1 (hostnames backwards by TLD, IPs forwards by octet)
-for login.yahoo.com and 208.51.4.1 u get:
-com/yahoo/login/head and  download/com/yahoo/login/body
-208/51/4/1/head and 208/51/4/1/body
+* option 1 (hostnames backwards by TLD, IPs forwards by octet)
+  * `login.yahoo.com` becomes: `com/yahoo/login/head` and `download/com/yahoo/login/body`
+  * `208.51.4.1` becomes: `208/51/4/1/head` and `208/51/4/1/body`
 
-option 2 (url, dots become -, every special char not allowed in a filename is converted to something? )
-login-yahoo-com_index-html.head
-login-yahoo-com_index-html.body
+* option 2 (md5 hash of url, this is kind of brutal)
+  * `9e107d9d372bb6826bd81d3542a419d6.head`
+  * `9e107d9d372bb6826bd81d3542a419d6.body`
 
-option 3 (md5 hash of url, this is kind of brutal)
-9e107d9d372bb6826bd81d3542a419d6.head
-9e107d9d372bb6826bd81d3542a419d6.body
+* option 3 (URL encode every special character after the hostname. should dots remain dots?)
+  * `login.yahoo.com%2findex.html.head`
+  * `login.yahoo.com%2findex.html.body`
 
-option 4 (URL encode every special character after the hostname. should dots remain dots?)
-login.yahoo.com%2findex.html.head
-login.yahoo.com%2findex.html.body
-
-thoughts...:
-large sets - splitting the hostnames across directories  (option 1)
-small sets - one directory for all hosts (keep the dots)
-URL encode every special character for the path
-
-
-There should also be options for saving to DBs like gridfs, etc
+Thoughts:
+* WhatWeb now supports reading HTTP headers + HTML content from a single local file so it's probably not necessary to separate the two.
+* large sets - splitting the hostnames across directories  (option 1)
+* small sets - one directory for all hosts (keep the dots)
+* URL encode every special character for the path
+* Store files in optional folder? There should also be options for saving to DBs like gridfs, sqlite, etc
 
 ------------------------
 
