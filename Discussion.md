@@ -179,39 +179,6 @@ Issues I faced while categorizing :
 * Do we need sub-categories? Do we need more categories? Is that over specializing?
 * Indecision - For example, where does WebDAV belong?
 
-
-------------------------
-
-### Command Line Options
-
-
-**Suppress 404s**
-
-Users can just grep for 200 or -v 404
-
-**Follow frames**
-
-Many websites still use frames on intro pages. A `--follow-frames` option would allow WhatWeb to grab these URLs instead of being stuck trying to fingerprint a HTML frameset.
-
-Should frames be followed by default?
-Should following off-site frames be ignored or be a configurable option?
-
-Andrew: this could be configured with `--follow-frames off,on(on-site only),always`
-
-Is using `on` for onsite a bad choice? the alternative is `onsite` instead of `on`
-
-`--follow-frames never,frame-only,iframe-only,same-site,same-domain,always (default: same-domain)`
-
-bcoles: It should function like the `--follow-redirect` option; that is:
-
-```
---follow-frames=WHEN    Control when to follow frames. WHEN may be `never',
-                        `frame-only', `iframe-only', `same-site', `same-domain'
-                        or `always'. Default: never
-```
-
-I'm undecided on whether `never` or `same-site` is the best default.
-
 ------------------------
 ### How to scan websites that need authentication?
 
