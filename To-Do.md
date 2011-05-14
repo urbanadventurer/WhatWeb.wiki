@@ -10,6 +10,19 @@ Resolve these issues:
 
 Implement aggressive md5 hash matches for version detection in popular open source software. WAFP and BlindElephant style.
 
+
+**Follow frames**
+
+Many websites still use frames on intro pages. A `--follow-frames` option would allow WhatWeb to grab these URLs instead of being stuck trying to fingerprint a HTML frameset.
+
+```
+--follow-frames=WHEN    Control when to follow frames. WHEN may be `never',
+                        `frame-only', `iframe-only', `same-site', `same-domain'
+                        or `always'. Default: never
+```
+
+Should frames be followed by default? Should following off-site frames be ignored or be a configurable option? Would `never` or `same-site` be the best default?
+
 **Logging**
 
 WhatWeb features Mongo database support however sqlite is much easier to set up.
@@ -29,35 +42,13 @@ This includes requests designed to discover weak access controls caused by misco
 
 **Categorization**
 
-bcoles: I've trialled categorizing the plugins to determine the easiest way to implement directory based categorization. I know I've dropped a few plugins in the wrong directories. If you want to meticulously re-categorize 500+ plugins then be my guest. Here's what I came up with : [[http://whatweb.net/plugins-categorized.zip]]
-
-Categories:
-
-* client-side
-* framework
-* hardware
-* host
-* language
-* misc
-* server
-* vendor
-* web-app
-
-Issues I faced while categorizing :
-
-    * About 50 plugins (~10%) are in ./plugins/misc category
-    * Should proxy servers go under ./plugins/misc or ./plugins/server? Should HTTP and Proxy servers be in separate directories?
-    * ./plugins/vendor could perhaps be split into ./plugins/hosting and ./plugins/third-party, however ./plugins/client-side libraries are often third-party resources as well.
-    * ./plugins/web-app is rather vague as a category. About 400 (~60%) plugins are in this category. Splitting this category results in duplication of content which is probably best solved with symlinks?
-    * Do we need sub categories? Do we need more categories? Is that over specializing? I think it would be
-    * Indecision - For example, where does WebDAV belong?
+See the Categorization section on the [[Discussion|Discussion]] page for more information, including suggested category names.
 
 Goals of categorisation:
 
 * Run all plugins for a certain category:
 
 `./whatweb -c SCADA`
-
 
 * Display and group by categories in logging/output:
 
