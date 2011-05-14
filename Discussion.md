@@ -252,6 +252,7 @@ Add option to save HTTP response (HTML + HTTP headers).
   * `login.yahoo.com%2findex.html.body`
 
 Thoughts:
+
 * WhatWeb now supports reading HTTP headers + HTML content from a single local file so it's probably not necessary to separate the two.
 * large sets - splitting the hostnames across directories  (option 1)
 * small sets - one directory for all hosts (keep the dots)
