@@ -36,11 +36,12 @@ News
 
 * `Project milestone : 1,000 plugins!`
 * [[WhatWeb 0.4.7 released on April 5th 2011|http://www.morningstarsecurity.com/downloads/whatweb-0.4.7.tar.gz]]
+* WhatWeb mentioned in [[BackTrack 4: Assuring Security by Penetration Testing|http://www.amazon.com/BackTrack-Assuring-Security-Penetration-Testing/dp/1849513945]] written by Shakeel Ali and Tedi Heriyanto.
 
 **March 2011**
 
 * [[WhatWeb 0.4.6 released on March 25th 2011|http://www.morningstarsecurity.com/downloads/whatweb-0.4.6.tar.gz]]
-* WhatWeb was used to detect the software used by the top 1 million websites (ranked by Alexa) in the [[HackerTarget.com|http://hackertarget.com/]] Web Tech Report 2011:
+* WhatWeb was used in the [[HackerTarget.com|http://hackertarget.com/]] Web Tech Report 2011:
   * [[Part 1|http://hackertarget.com/2011/03/web-tech-2011-report/]]
   * [[Part 2|http://hackertarget.com/2011/04/web-tech-2011-part-2/]]
 
@@ -66,6 +67,7 @@ News
 
 * `Project milestone : 500 plugins!`
 * [[WhatWeb has been integrated into NodeZero|http://netinfinity.org/tools]]
+* WhatWeb mentioned in the [[Scanning The Interwebs (Hunting for The Vulnerable Web Application)|http://www.hackerhalted.com/Portals/2/Presentation%20Archives/Scanning%20The%20Interwebs(Hunting%20for%20The%20Vulnerable%20Web%20Application-Sean%20Arries.pdf]] presentation by Sean Arries at Hacker Halted 2010.
 
 **September 2010**
 
