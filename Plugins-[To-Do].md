@@ -9,6 +9,7 @@ These applications are currently allocated for fingerprinting and plugin develop
 
 * [[MyST Blogsite|http://myst-technology.com]]
     - sig: `X-Cache:	HIT from *****.myst-technology.com`
+    - e.g. http://blog.cenzic.com
 
 * [[ADXStudio CMS|http://www.adxstudio.com/]]
 
