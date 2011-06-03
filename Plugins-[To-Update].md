@@ -7,6 +7,9 @@ These plugins are currently allocated for updating.
 * WWW-Authenticate [ http://www.shodanhq.com/?q=upgrade%3A ]
 * juniper netscreen  
     - add url_admin (/dana-na/auth/url_admin/welcome.cgi) - IVE admin URL leakage (there is only one result in google; shodanhq - 0 results)
+* [Umbraco CMS](http://umbraco.com/)
+   - There's already an Umbraco plugin. The regex could definitely be improved.
+
 ____________________________________________________________________________
 
 ### Plugin Errors and Crashes
