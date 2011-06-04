@@ -2,7 +2,7 @@
 
 These plugins are currently allocated for updating.
 
-** yehgdotnet **
+**yehgdotnet**
 
 * WWW-Authenticate [ http://www.shodanhq.com/?q=upgrade%3A ]
 * juniper netscreen  
@@ -16,9 +16,46 @@ ____________________________________________________________________________
 
 These problems have not yet been allocated to a developer to be resolved.
 
+**Wordpress**
+
+bcoles: The wordpress plugin currently iterates through links and checks whether they're relative by checking for `"/wp-content"` or `@base_uri + "/wp-content"`
+
+A cleaner solution would be using two regexps; one to compare `@body` to `"/wp-content"` and one to compare `@body` to `@base_uri + "/wp-content"`
+
+This avoids having to convert long strings or potentially incompatible strings into URI objects.
+
+```
+$ ./whatweb 186.202.17.207 --debug
+Exception `URI::InvalidURIError' at /usr/lib/ruby/1.8/uri/common.rb:436 - bad URI(is not URI?): http://www.tedxmataatlantica.com.br/wp-content/uploads/2011/05/Mata-AtlÃ¢ntica-195x110.jpg
+Exception `URI::InvalidURIError' at /usr/lib/ruby/1.8/uri/generic.rb:732 - bad URI(is not URI?): http://www.tedxmataatlantica.com.br/wp-content/uploads/2011/05/Mata-AtlÃ¢ntica-195x110.jpg
+ERROR: Plugin WordPress failed for http://186.202.17.207. bad URI(is not URI?): http://www.tedxmataatlantica.com.br/wp-content/uploads/2011/05/Mata-AtlÃ¢ntica-195x110.jpg
+Exception `URI::InvalidURIError' at ./whatweb:751 - bad URI(is not URI?): http://www.tedxmataatlantica.com.br/wp-content/uploads/2011/05/Mata-AtlÃ¢ntica-195x110.jpg
+/usr/lib/ruby/1.8/uri/generic.rb:732:in `merge': bad URI(is not URI?): http://www.tedxmataatlantica.com.br/wp-content/uploads/2011/05/Mata-AtlÃ¢ntica-195x110.jpg (URI::InvalidURIError)
+        from /usr/lib/ruby/1.8/uri/common.rb:522:in `join'
+        from /usr/lib/ruby/1.8/uri/common.rb:521:in `each'
+        from /usr/lib/ruby/1.8/uri/common.rb:521:in `join'
+        from ./plugins/wordpress.rb:63:in `passive'
+        from ./plugins/wordpress.rb:61:in `each'
+        from ./plugins/wordpress.rb:61:in `passive'
+        from ./lib/plugins.rb:134:in `x'
+        from ./whatweb:742:in `run_plugins'
+        from ./whatweb:717:in `each'
+        from ./whatweb:717:in `run_plugins'
+        from ./whatweb:1374
+        from ./whatweb:1253:in `initialize'
+        from ./whatweb:1253:in `new'
+        from ./whatweb:1253
+```
+
 **HTML elements in the log file**
 
-HTML elements end up in the log file as a result of broken HTTP servers returning HTML source in the HTTP header or with no HTTP headers at all.
+HTML elements end up in the log file for a few reasons, as a result of:
+
+* broken HTTP servers
+* PHP errors/warnings in HTML format in the `php warning` or `php error` HTTP header(s)
+* HTML in the `x-powered-by` HTTP header
+* no HTTP headers at all
+* maybe some SOAP/RPC services
 
 You can find a few examples on [[ShodanHQ|http://www.shodanhq.com/]] by searching for:
 
@@ -27,7 +64,7 @@ You can find a few examples on [[ShodanHQ|http://www.shodanhq.com/]] by searchin
 * `href -rackstar -netapp`
 * `-HTTP -SIP -FTP -400 html`
 
-These searches can yield some interesting results, for example :
+These searches sometimes yield interesting results, for example :
 
 ```
 $ ./whatweb -p plugins-disabled/http-headers.rb http://194.245.135.17/
