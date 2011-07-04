@@ -66,3 +66,9 @@ Web-App: Wordpress
 ```
 category ["SCADA", "Device"]
 ```
+
+* SSL Certificates
+ 
+  * Extract hostname from ssl certificates
+  * Should we test ciphers? Hmm.. probably not.
+
