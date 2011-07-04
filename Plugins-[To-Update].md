@@ -2,6 +2,12 @@
 
 These plugins are currently allocated for updating.
 
+**urbanadventurer**
+
+Outlook-Web-App.rb
+Check why there are false negatives for at least version 8.2.301.0. It could be a redirecting issue.
+____________________________________________________________________________
+
 **yehgdotnet**
 
 * WWW-Authenticate [ http://www.shodanhq.com/?q=upgrade%3A ]
