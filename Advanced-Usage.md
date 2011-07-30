@@ -67,6 +67,10 @@ Redefine extensions to skip. (default: zip,gz,tar,jpg,exe,png,pdf)
 WhatWeb Automation
 ------------------------------
 
+**Hunter**
+
+The hunter add-on for WhatWeb is located in the `./addons` directory. Hunter finds web applications with Google then fingerprints them with WhatWeb. [A demo video is available.](http://www.youtube.com/watch?v=LtEKTMi79ug)
+
 **Nmap**
 
 [[Nmap-to-WhatWeb|https://gist.github.com/798148]] (bash) and [[Tell-Me-Web|http://bl0g.yehg.net/2011/02/tool-tell-me-web-automating-whatweb.html]] (ruby) have been written to automate banner grabbing and web app fingerprinting. It takes Nmap standard output as input in stdin and parses it to WhatWeb for fingerprinting.
@@ -79,15 +83,15 @@ WhatWeb can be used to confirm the results of a google query. Any google crawler
 ./gggooglescan -v "powered by wordpress" | ./whatweb -i /dev/stdin --log-brief wordpress.log
 ```
 
-A few proof of concept bash scripts were written to demonstrate the simplicity with which WhatWeb can be automated in large-scale network scanning :
+A few simple proof of concept bash scripts were written to demonstrate the simplicity with which WhatWeb can be automated in large-scale network scanning :
 
-* Data Mine - [[mysql-mine|https://gist.github.com/785786]] - a simple script to mine mysql host & credentials from Google.
-* Data Mine - [[htpasswd-mine|https://gist.github.com/788551]] - a simple script to mine .htpasswd credentials from Google.
-* Data Mine - [[phpinfo-mine|https://gist.github.com/791666]] - a simple script to mine phpinfo() details from Google.
-* Data Mine - [[php-error-mine|https://gist.github.com/823841]] - a simple script to mine details from php errors from Google.
-* Locate Device - [[qnap-nas-mine|https://gist.github.com/796428]] - a simple script to locate and fingerprint QNAP-NAS devices from Google.
-* Locate Device - [[cisco-ip-phone-mine|https://gist.github.com/796445]] - a simple script to locate and fingerprint Cisco-IP-Phone devices from Google.
-* Defense - [[rfi-scanner-bot-mine|https://gist.github.com/796468]] - a simple script to locate and extract the command and control details from RFI-Scanner bot config files from Google.
+* Data Mine - [[mysql-mine|https://gist.github.com/785786]] - mine mysql host & credentials from Google.
+* Data Mine - [[htpasswd-mine|https://gist.github.com/788551]] - mine .htpasswd credentials from Google.
+* Data Mine - [[phpinfo-mine|https://gist.github.com/791666]] - mine phpinfo() details from Google.
+* Data Mine - [[php-error-mine|https://gist.github.com/823841]] - mine details from php errors from Google.
+* Locate Device - [[qnap-nas-mine|https://gist.github.com/796428]] - locate and fingerprint QNAP-NAS devices from Google.
+* Locate Device - [[cisco-ip-phone-mine|https://gist.github.com/796445]] - locate and fingerprint Cisco-IP-Phone devices from Google.
+* Defense - [[rfi-scanner-bot-mine|https://gist.github.com/796468]] - locate and extract the command and control details from RFI-Scanner bot config files from Google.
 
 
 Reconnaissance 
