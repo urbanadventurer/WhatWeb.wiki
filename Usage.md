@@ -12,7 +12,7 @@ $;;$ $$$ $$$ $;;$  $$$ $;;$  $$$     $;;$     $;;$ $$$ $$$ $;;$      $;;$  $$$$
 $$$$$$ $$$$$ $$$$  $$$ $$$$  $$$     $$$$     $$$$$$ $$$$$ $$$$$$$$$ $$$$$$$$$'
 
 WhatWeb - Next generation web scanner.
-Version 0.4.7 by Andrew Horton aka urbanadventurer from Security-Assessment.com
+Version 0.4.8 by Andrew Horton aka urbanadventurer from Security-Assessment.com
 Homepage: http://www.morningstarsecurity.com/research/whatweb
 
 Usage: whatweb [options] 
@@ -50,15 +50,6 @@ HTTP OPTIONS:
                         or `always'. Default: always
   --max-redirects=NUM   Maximum number of contiguous redirects. Default: 10
 
-SPIDERING:
-  --recursion, -r       Follow links recursively. Only follow links under the
-                        path Default: off
-  --depth, -d           Maximum recursion depth. Default: 10
-  --max-links, -m       Maximum number of links to follow on one page
-                        Default: 250
-  --spider-skip-extensions Redefine extensions to skip.
-                        Default: zip,gz,tar,jpg,exe,png,pdf
-
 PROXY:
   --proxy                Set proxy hostname and port
                         Default: 8080
@@ -89,6 +80,8 @@ LOGGING & OUTPUT:
   --log-verbose=FILE    Log verbose output
   --log-xml=FILE        Log XML format
   --log-json=FILE       Log JSON format
+  --log-sql-create=FILE Create SQL database tables
+  --log-json-verbose=FILE Log JSON Verbose format
   --log-json-verbose=FILE Log JSON Verbose format
   --log-magictree=FILE  Log MagicTree XML format
   --log-object=FILE     Log Ruby object inspection format
