@@ -27,8 +27,6 @@ Furthermore, change the useragent using the -U or --user-agent command line opti
 **Aggression**
 
 WhatWeb features several levels of aggression. By default the aggression level is set to `1 passive` which sends a single `HTTP GET` request.
- 
-Don't use aggressive modes with website `--recursion` spidering as it will repeat the tests and URL requests.
 
 `--aggression`, `-a`
 
@@ -37,39 +35,13 @@ Don't use aggressive modes with website `--recursion` spidering as it will repea
 * `3 impolite` - guess URLs when plugin matches (smart, guess a few urls)
 * `4 aggressive` - guess URLs for every plugin (guess a lot of urls like nikto)
 
-**Spidering**
-
-Default settings:
-
-`./whatweb target.com --aggression 1 --recursion --spider-skip-extensions zip,gz,tar,jpg,exe,png,pdf --max-links 250 --depth 10`
-
-`--aggression`, `-a`
-
-1 passive - on-page, 2 polite - unimplemented, 3 impolite - guess URLs when plugin matches (smart, guess a few urls), 4 aggressive - guess URLs for every plugin (guess a lot of urls like nikto)
-
-`--recursion`, `-r`
-
-Follow links recursively. Only follows links under the path (default: off)
-
-`--depth`, `-d`
-
-Maximum recursion depth (default: 10)
-
-`--max-links`, `-m`
-
-Maximum number of links to follow on one page (default: 250)
-
-`--spider-skip-extensions`
-
-Redefine extensions to skip. (default: zip,gz,tar,jpg,exe,png,pdf)
-
 
 WhatWeb Automation
 ------------------------------
 
 **Hunter**
 
-The hunter add-on for WhatWeb is located in the `./addons` directory. Hunter finds web applications with Google then fingerprints them with WhatWeb. [A demo video is available.](http://www.youtube.com/watch?v=LtEKTMi79ug)
+The hunter add-on for WhatWeb is located in the `./addons` directory. Hunter finds web applications with Google then fingerprints them with WhatWeb. Check out the [brief demo video](http://www.youtube.com/watch?v=LtEKTMi79ug)
 
 **Nmap**
 
