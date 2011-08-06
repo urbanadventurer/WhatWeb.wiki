@@ -2,7 +2,7 @@
 * Control the trade off between speed/stealth and reliability
 * Plugins include example URLs
 * Performance tuning. Control how many websites to scan concurrently.
-* Multiple log formats: Brief (greppable), Verbose (human readable), XML, JSON, MagicTree, RubyObject, MongoDB.
+* Multiple log formats: Brief (greppable), Verbose (human readable), XML, JSON, MagicTree, RubyObject, MongoDB, SQL.
 * Proxy support including TOR
 * Custom HTTP headers
 * Basic HTTP authentication
