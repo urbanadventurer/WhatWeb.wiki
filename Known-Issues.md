@@ -7,8 +7,8 @@
 
 **Libraries**
 
-* Anemone: The Anemone spider doesn't follow `HTTP 30x` and `meta refresh` redirects
-* Anemone: Timeout settings do not apply to the Anemone spider
+* WhatWeb <=0.4.7: Anemone: The Anemone spider doesn't follow `HTTP 30x` and `meta refresh` redirects
+* WhatWeb <=0.4.7: Anemone: Timeout settings do not apply to the Anemone spider
 * Net/HTTP: Non-standard HTTP headers abort the request, for example :
   - Shoutcast Administrator `ICY 200 OK`  `ICY 400 Server Full`
   - SOAPAction Required `HTTP/1.0 427 Unauthorized`
