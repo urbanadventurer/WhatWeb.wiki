@@ -14,4 +14,4 @@
   - SOAPAction Required `HTTP/1.0 427 Unauthorized`
   - SIP `SIP/2.0 200 OK`  `SIP/2.0 404 Not Found - Unable to dispatch to user 100 `
 * Net/HTTP: URLs with sub-domains which contain underscore characters will fail and return `ERROR: the scheme http does not accept registry part:` followed by the URL.
-* Net/HTTP: URLs containing multi-byte characters (non-English UTF-8 characters - umlaut, acute accent, etc) are not supported by the library.
+* Net/HTTP: URLs containing multi-byte characters (non-English UTF-8 characters - umlaut, acute accent, etc) are not supported by the library. Example: "http://a1.twimg.com/profile_images/65068764/æˆ‘çš„å¤´åƒ_normal.png";
