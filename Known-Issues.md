@@ -7,11 +7,14 @@
 
 **Libraries**
 
-* WhatWeb <=0.4.7: Anemone: The Anemone spider doesn't follow `HTTP 30x` and `meta refresh` redirects
-* WhatWeb <=0.4.7: Anemone: Timeout settings do not apply to the Anemone spider
 * Net/HTTP: Non-standard HTTP headers abort the request, for example :
   - Shoutcast Administrator `ICY 200 OK`  `ICY 400 Server Full`
   - SOAPAction Required `HTTP/1.0 427 Unauthorized`
   - SIP `SIP/2.0 200 OK`  `SIP/2.0 404 Not Found - Unable to dispatch to user 100 `
 * Net/HTTP: URLs with sub-domains which contain underscore characters will fail and return `ERROR: the scheme http does not accept registry part:` followed by the URL.
+
+
+Issues with WhatWeb <= 0.4.7 (current stable)
+* Anemone: The Anemone spider doesn't follow `HTTP 30x` and `meta refresh` redirects
+* Anemone: Timeout settings do not apply to the Anemone spider
 * Net/HTTP: URLs containing multi-byte characters (non-English UTF-8 characters - umlaut, acute accent, etc) are not supported by the library. Example: "http://a1.twimg.com/profile_images/65068764/æˆ‘çš„å¤´åƒ_normal.png";
