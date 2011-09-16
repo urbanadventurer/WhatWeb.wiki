@@ -83,7 +83,7 @@ sudo gem install json
 Provides logging to Mongo databases.
 
 ```bash
-sudo gem install bison
+sudo gem install bson
 sudo gem install bson_ext
 sudo gem install mongo
 ```
