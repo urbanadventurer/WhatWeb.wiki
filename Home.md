@@ -32,6 +32,10 @@ Most WhatWeb plugins are thorough and recognise a range of cues from subtle to o
 News
 -----------------------
 
+**November 2011**
+
+* `Project milestone : 1,500 plugins!`
+
 **July 2011**
 
 * WhatWeb was declared one of the best applications for web application fingerprinting in the [Web Application finger printing Methods/Techniques and Prevention](http://anantshri.info/articles/web_app_finger_printing.html) paper by [Anant Shrivastava](http://anantshri.info/)
