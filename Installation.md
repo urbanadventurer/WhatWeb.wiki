@@ -62,14 +62,6 @@ Optional, Recommended Dependencies
 WhatWeb degrades gracefully when these dependencies aren't available. Gems are ruby libraries.
 
 
-**Em-Resolv-Replace**
-
-Greatly improves speed with concurrent DNS resolution. This gem is strongly recommended.
-
-```bash
-sudo gem install em-resolv-replace
-```
-
 **JSON**
 
 Provides JSON format logging.
