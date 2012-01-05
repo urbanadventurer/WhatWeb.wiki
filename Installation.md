@@ -82,7 +82,7 @@ sudo gem install mongo
 
 **RChardet**
 
-Character set detection which is required for converting results to UTF-8. This is required for stable logging to MongoDB and JSON.
+Language character set detection. This is required for converting results to UTF-8, a dependency of logging to MongoDB. This slows performance.
 
 ```bash
 sudo gem install rchardet
