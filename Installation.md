@@ -97,4 +97,4 @@ Note:
 
 * WhatWeb is not compatible with Ruby 1.9.
 * Colored output is not supported in Windows.
-* The `em-resolv-replace` gem is strongly recommended.
+* Colour is designed for terminals with a black background
