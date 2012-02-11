@@ -20,16 +20,17 @@ Please [[try these plugins|http://github.com/yehgdotnet/whatweb-plugins]] and su
     - Largely found in SME in .au , language: ASP, ASPX, URL Rewrite, robots.txt reveals
     - cookie pattern ( cm3session=AdminFullName=; path=/,cm3sessioncm3sidbackend=s8a9258136 )
     - version probable via inline js, error msg ( js: gstrLicenceVersion = 'v5.5.0'; gstrLicenceAdminVersion = '1b-p1' )
+   https://github.com/yehgdotnet/whatweb-plugins/blob/master/new-plugins/cm3-cms.rb
 
 * [[MyST Blogsite|http://myst-technology.com]]
-    - sig: `X-Cache:	HIT from *****.myst-technology.com`
-    - e.g. http://blog.cenzic.com
+   https://github.com/yehgdotnet/whatweb-plugins/blob/master/new-plugins/myst-blogsite.rb
 
 * [[ADXStudio CMS|http://www.adxstudio.com/]]
+  https://github.com/yehgdotnet/whatweb-plugins/blob/master/new-plugins/adxstudio-cms.rb
 
 * [[Incapsula SaaS WAF |http://www.incapsula.com/]] 
-   - set-cookie:  incap_visid_32_965=utQmHiQAQDOwUGXxhKzYInL33k0AAAAA
-   - eg. http://pycgo7.05.incapdns.net/
+   https://github.com/yehgdotnet/whatweb-plugins/blob/master/new-plugins/Incapsula-WAF.rb
 
 *  [MRTG - Multi Router Traffic Grapher](http://oss.oetiker.ch/mrtg/)
   -e.g http://www.six.sk/mrtg/aggregated.html
+  https://github.com/yehgdotnet/whatweb-plugins/blob/master/new-plugins/mrtg.rb
