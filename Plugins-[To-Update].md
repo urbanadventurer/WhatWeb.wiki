@@ -2,6 +2,12 @@
 
 These plugins are currently allocated for updating.
 
+**bcoles**
+Synology-DiskStation
+It only matches one type of disk station. it doesn't match these:
+http://115.160.156.19:5000/ msl-france.com:5000/ thelorimers.co.uk/ manman.parttimelove.com/ https://bbcrlab-nas1.uwaterloo.ca:5001/ http://shmesb.mine.nu/ http://shmesb.mine.nu/photo/
+
+
 **urbanadventurer**
 
 Outlook-Web-App.rb
