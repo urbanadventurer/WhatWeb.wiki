@@ -57,3 +57,15 @@ category ["SCADA", "Device"]
   * Extract hostname from ssl certificates
   * Should we test ciphers? Hmm.. probably not.
 
+***
+
+**Plugins**
+
+These applications are currently allocated for fingerprinting and plugin development.
+
+**netagence**
+
+* [[Prestashop|http://www.prestashop.com/]] (French ECommerce CMS)
+
+* [[Dreamweaver|http://www.adobe.com/products/dreamweaver.html]] (Web authoring and editing software from Adobe)
+
