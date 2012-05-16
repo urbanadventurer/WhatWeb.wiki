@@ -88,7 +88,7 @@ News
 * WhatWeb 0.4.5 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during August 2010.
 * [[WhatWeb 0.4.5 released on August 17th 2010|http://www.morningstarsecurity.com/downloads/whatweb-0.4.5.tar.gz]]
 * A [[modsecurity rule for WhatWeb|http://updates.atomicorp.com/channels/rules/delayed/modsec/20_asl_useragents.conf]] has been added to AtomiCorp's rule set.
-  * Avoiding the rule is as easy as using the -U or --user-agent command line option.
+  * Avoiding the rule is as easy as using the `-U` or `--user-agent` command line option.
 
 **July 2010**
 
@@ -112,7 +112,7 @@ News
 * [[WhatWeb 0.4.1 released on 28th March 2010|http://www.morningstarsecurity.com/downloads/whatweb-0.4.1.tar.gz]]
 * [[WhatWeb 0.4 released on 14th March 2010|http://www.morningstarsecurity.com/downloads/whatweb-0.4.tar.gz]]
 * A [[Snort IDS rule for WhatWeb|http://article.gmane.org/gmane.comp.security.ids.snort.emerging-sigs/4262/match=whatweb]] has been created.
-  * Avoiding the rule is as easy as using the -U or --user-agent command line option.
+  * Avoiding the rule is as easy as using the `-U` or `--user-agent` command line option.
 
 **November 2009**
 
@@ -124,26 +124,9 @@ Development
 
 Read the [[RoadMap|Roadmap]] and developer [[Discussion|Discussion]] regarding the future of WhatWeb.
 
-**Core**
-
-* [[Open Issues|http://github.com/urbanadventurer/WhatWeb/issues]]
+* [[Open Issues|https://github.com/urbanadventurer/WhatWeb/issues]]
 * [[Known Issues|Known Issues]]
 * [[To Do|To-Do]]
-
-
-**Plugins**
-
-* [[Latest Plugins|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]]
-  * All plugins in the latest development build.
-* [[Plugins [Pending]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BPending%5D]]
-  * Plugins pending peer-review and testing.
-* [[Plugins [To Update]|https://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTo-Update%5D]]
-  * Plugins which could be improved or contain bugs.
-* [[Plugins [To Do]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]]
-  * Plugins allocated for development.
 * [[Resources for writing plugins|Sources-for-Plugin-Writing]]
-  * A list of applications not yet allocated for development and how to find live samples.
 * [[How to develop WhatWeb plugins|How to develop WhatWeb plugins]]
-  * An in depth guide to plugin development with examples and example code.
-* [[Plugin Development Tools|http://github.com/urbanadventurer/WhatWeb/tree/master/plugin-development/]]
-  * What they do and how to use them.
+* [[Plugin Development Tools|https://github.com/urbanadventurer/WhatWeb/tree/master/plugin-development/]]
