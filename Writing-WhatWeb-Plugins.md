@@ -3,12 +3,10 @@ Note to New Contributors
 
 Please read these guidelines before writing a plugin. All contributions are welcomed.
 
-1. Check for your target application on the [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]], [[Plugins [To Do]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]] and the [[Plugins [Pending]|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-[Pending]/]] pages.
-2. If you're a GitHub user and you don't find them, add them to [[this page|http://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BTO-DO%5D]] so that others can see what you'll be doing.
-3. Check out [[Writing WhatWeb Plugins|https://github.com/urbanadventurer/WhatWeb/wiki/Writing-WhatWeb-Plugins]] for some plugin writing tips.
-4. Test your plugin(s) well against a wide range of targets. [[Google|http://google.com]] and [[ShodanHQ|http://www.shodanhq.com/]] are useful resources to find live targets for testing.
-5. If you're a GitHub user, add the application name to the [[Plugins [Pending]|https://github.com/urbanadventurer/WhatWeb/wiki/Plugins-%5BPending%5D]] page for peer-testing and review.
-6. Submit your new plugins via [[email| horton.nz[at]gmail.com]] or [[forking|http://help.github.com/forking]] the project or via the [[Issues|http://github.com/urbanadventurer/WhatWeb/issues]] page.
+1. Check for your target application in the [[./plugins/|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]] directory.
+2. Check out [[Writing WhatWeb Plugins|https://github.com/urbanadventurer/WhatWeb/wiki/Writing-WhatWeb-Plugins]] for some plugin writing tips.
+3. Test your plugin(s) well against a wide range of targets. [[Google|http://google.com]] and [[ShodanHQ|http://www.shodanhq.com/]] are useful resources to find live targets for testing.
+4. Submit your new plugins via [[email| horton.nz[at]gmail.com]] or [[forking|http://help.github.com/forking]] the project or via the [[Issues|http://github.com/urbanadventurer/WhatWeb/issues]] page.
 
 
 Getting Started
