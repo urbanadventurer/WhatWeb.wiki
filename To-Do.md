@@ -2,6 +2,10 @@
 ### WhatWeb Core
 ***
 
+**Rewrite Plugin Writing Guide**
+Include basic examples. Slowly introduce features. 
+Provide tests to check that it works, ala rubykoans.
+
 **MD5 Matches**
 
 Implement aggressive md5 hash matches for version detection in popular open source software. WAFP and BlindElephant style.
