@@ -3,6 +3,7 @@
 ***
 
 **Rewrite Plugin Writing Guide**
+
 Include basic examples. Slowly introduce features. 
 Provide tests to check that it works, ala rubykoans.
 
