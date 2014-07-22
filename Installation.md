@@ -55,6 +55,11 @@ If you are using Debian or Ubuntu Linux you can use `apt`.
 sudo apt-get install ruby ruby-dev libopenssl-ruby
 ```
 
+For a Fedora-based system you can use `yum` or `dnf` to install the dependencies.
+
+```bash
+sudo dnf -y install ruby ruby-dev rubygems
+```
 
 Optional, Recommended Dependencies
 -------------------
