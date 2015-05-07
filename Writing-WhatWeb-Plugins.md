@@ -26,8 +26,8 @@ A typical plugin looks like this:
 	Plugin.define "Plone" do
 	author "Andrew Horton"
 	version "0.2"
-	description "CMS http://plone.org"
-	examples %w| www.norden.org www.trolltech.com www.plone.net www.smeal.psu.edu|
+	description "An open-source content management system (CMS) written in Python."
+	website "http://plone.org/"
 
 	dorks [
 	'"powered by plone"'
