@@ -32,6 +32,10 @@ Most WhatWeb plugins are thorough and recognise a range of cues from subtle to o
 News
 -----------------------
 
+**June 2016**
+
+* Lots has been happening and WhatWeb is still in active development. Check the ChangeLog.
+
 **November 2011**
 
 * `Project milestone : 1,500 plugins!`
