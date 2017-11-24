@@ -2282,3 +2282,10 @@ To learn and test regular expressions visit: [[http://rubular.com/]]
 WhatWeb homepage: [[http://www.morningstarsecurity.com/research/whatweb]]
 
 Visit MorningStar Security for the best Information Security news at [[http://www.morningstarsecurity.com/news]]
+
+## 10. Convert plugins from the old format to the new
+
+After version 0.5.0 plugins now define their name within the Plugin as a variable.
+
+``` sed -i -r "s#Plugin\.define\s+(\"[^\"]+\")\s+do#Plugin.define do\nname \1#" *.rb ```
+
