@@ -1,4 +1,4 @@
-WhatWeb is cross-platform compatible and works in any Ruby 1.x or 2.x environment including Windows, Mac OSX and Linux.
+WhatWeb is cross-platform compatible and works in any Ruby 2.x environment including Windows, Mac OSX and Linux.
 
 Get the Source
 ----------------------
@@ -65,14 +65,6 @@ Optional, Recommended Dependencies
 WhatWeb degrades gracefully when these dependencies aren't available. Gems are ruby libraries.
 
 
-**JSON**
-
-Provides JSON format logging.
-
-```bash
-sudo gem install json
-```
-
 **MongoDB**
 
 Provides logging to Mongo databases.
@@ -98,6 +90,6 @@ If you have any trouble ask us for help.
 
 Note:
 
-* WhatWeb is not compatible with Ruby 1.9.
+* WhatWeb is not compatible with Ruby 1.x.
 * Colored output is not supported in Windows.
 * Colour is designed for terminals with a black background
