@@ -1,17 +1,5 @@
 WhatWeb is unique however there are some web projects with the same goal of identifying a website.
 
-An extremely simplistic comparison between WhatWeb and a few other open source web application fingerprinting tools is available here : [[http://whatweb.net/fingerprinting.php]]
-
-**Complete Coverage**
-
-* [[fingerprint-http-cpanel|http://itsecuritysolutions.org/2010-02-06_fingerprint-http-cpanel/]]
-* [[What's that web server running 1.0 (whatweb.exe)|http://www.spambutcher.com/whatweb.html]]
-* [[HTTP Server Type|http://sourceforge.net/projects/httptype/]]
-* [[Simple HTTP Scanner|http://sourceforge.net/projects/shttpscanner/]]
-* [[1st SEO Meta Extractor|http://www.brothersoft.com/1st-seo-meta-extractor-41192.html]]
-
-**Similar Tools**
-
 **[[hscan|http://mastercj.net/blog/e/2/hscan_v0.1/]]**
 
 hscan is a multithreaded http scanner, written in perl by MasterCJ. It fingerprints web servers/devices, tries very simple dictionary password attacks and identifies some common web apps. It is designed to be easy to use, add data to and update. Unlike WhatWeb, hscan fingerprints using only the HTTP `server` header which can be spoofed, however it works as described for embedded devices.
@@ -74,23 +62,21 @@ Currently these plugins are in development state.
 Wordpress finger printer tool, plecost search and retrieve information about the plugins versions installed in Wordpress systems. It can analyze a single URL or perform an analysis based on the results indexed by Google. Additionally displays CVE code associated with each plugin, if there.
 
 
-**[[HTTPRecon|http://w3dt.net/tools/httprecon/]]**
-
-No feature overlap, fingerprints the HTTP Server.
-
-
-**[[Httprint|http://www.net-square.com/httprint/httprint_paper.html]]**
-
-Fingerprints the HTTP Server.
-
-[[http://w3dt.net/tools/httprecon/]]
-[[http://www.net-square.com/httprint/httprint_paper.html]]
-[[http://www.darknet.org.uk/2007/09/httprint-v301-web-server-fingerprinting-tool-download/]]
-
-
 **[[THC's Amap|http://thc.org/thc-amap/]]**
 
 This tool is an application fingerprint scanner which can identify an HTTP protocol server. It doesn't identify types of HTTP servers.
+
+
+**[[HTTP Server Type|http://sourceforge.net/projects/httptype/]]**
+
+
+**[[Simple HTTP Scanner|http://sourceforge.net/projects/shttpscanner/]]**
+
+
+**[[HTTPRecon|http://w3dt.net/tools/httprecon/]]**
+
+
+**[[Httprint|http://www.darknet.org.uk/2007/09/httprint-v301-web-server-fingerprinting-tool-download/]]**
 
 
 **[[WhatWeb.net|http://www.whatweb.net/]]**
@@ -115,3 +101,4 @@ Stats of popularity of web stuff.
 **[[Shodan Computer Search Engine|http://www.shodanhq.com/]]**
 
 ShodanHQ maintains a database of HTTP headers for a huge number of public IP addresses. ShodanHQ allows you to search the database and returns the HTTP header and country for IP addresses with headers matching your query. Obtaining more than 10 results per query requires free registration, however this is limited to the first 50 results. Full results requires a payment of US$20.
+
