@@ -12,7 +12,7 @@
 * Download:
   * [[WhatWeb 0.4.9|https://github.com/urbanadventurer/WhatWeb/releases/tag/v0.4.9]] - Stable - 23rd November 2017
   * [[WhatWeb 0.4.7|http://www.morningstarsecurity.com/downloads/whatweb-0.4.7.tar.gz]] - Old - April 5th 2011
-* Check out the [[Features|Features]] which have earned WhatWeb community [[recognition|Credits]].
+* Check out the [[Features|Features]].
 * [[Learn what makes WhatWeb a next generation web scanner|https://github.com/urbanadventurer/WhatWeb/wiki/Related-Projects]].
 * Find out how to [[Install WhatWeb|Installation]], see the list of [[Plugins|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]] or find out about WhatWeb [[Usage|Usage]] and [[Advanced Usage|Advanced Usage]].
 * Learn how you can [[contribute|https://github.com/urbanadventurer/WhatWeb/wiki/Writing-WhatWeb-Plugins]] to make WhatWeb better!
