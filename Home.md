@@ -10,9 +10,8 @@
 ```
 
 * Download:
-  * [[WhatWeb 0.4.7|http://www.morningstarsecurity.com/downloads/whatweb-0.4.7.tar.gz]] - Stable - April 5th 2011
-  * [[WhatWeb 0.4.8-dev|http://github.com/urbanadventurer/WhatWeb/archives/master]] - Development Build
-  * [[WhatWeb 0.4.8-dev-unstable|http://github.com/bcoles/WhatWeb/archives/master]] - Unstable Development Build
+  * [[WhatWeb 0.4.9|https://github.com/urbanadventurer/WhatWeb/releases/tag/v0.4.9]] - Stable - 23rd November 2017
+  * [[WhatWeb 0.4.7|http://www.morningstarsecurity.com/downloads/whatweb-0.4.7.tar.gz]] - Old - April 5th 2011
 * Check out the [[Features|Features]] which have earned WhatWeb community [[recognition|Credits]].
 * [[Learn what makes WhatWeb a next generation web scanner|https://github.com/urbanadventurer/WhatWeb/wiki/Related-Projects]].
 * Find out how to [[Install WhatWeb|Installation]], see the list of [[Plugins|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]] or find out about WhatWeb [[Usage|Usage]] and [[Advanced Usage|Advanced Usage]].
@@ -21,16 +20,19 @@
 
 What is WhatWeb?
 -----------------------
+WhatWeb identifies websites. Its goal is to answer the question, "What is that Website?". WhatWeb recognises web technologies including content management systems (CMS), blogging platforms, statistic/analytics packages, JavaScript libraries, web servers, and embedded devices. WhatWeb has over 1700 plugins, each to recognise something different. WhatWeb also identifies version numbers, email addresses, account IDs, web framework modules, SQL errors, and more.
 
-WhatWeb identifies websites. It's goal is to answer the question, "What is that Website?". WhatWeb recognises web technologies including content management systems (CMS), blogging platforms, statistic/analytics packages, JavaScript libraries, web servers, and embedded devices. WhatWeb has over 1000 plugins, each to recognise something different. WhatWeb also identifies version numbers, email addresses, account ID’s, web framework modules, SQL errors, and more.
+WhatWeb can be stealthy and fast, or thorough but slow. WhatWeb supports an aggression level to control the trade off between speed and reliability. When you visit a website in your browser, the transaction includes many hints of what web technologies are powering that website. Sometimes a single webpage visit contains enough information to identify a website but when it does not, WhatWeb can interrogate the website further. The default level of aggression, called 'stealthy', is the fastest and requires only one HTTP request of a website. This is suitable for scanning public websites. More aggressive modes were developed for use in penetration tests.
 
-WhatWeb can be stealthy and fast, or thorough but slow. WhatWeb supports an aggression level to control the trade off between speed and reliability. When you visit a website in your browser, the transaction includes many hints of what web technologies are powering that website. Sometimes a single webpage visit contains enough information to identify a website but when it does not, WhatWeb can interrogate the website further. The default level of aggression, called 'passive', is the fastest and requires only one HTTP request of a website. This is suitable for scanning public websites. More aggressive modes were developed for in penetration tests.
-
-Most WhatWeb plugins are thorough and recognise a range of cues from subtle to obvious. For example, most WordPress websites can be identified by the meta HTML tag, e.g. `<meta name="generator" content="WordPress 2.6.5">`, but a minority of WordPress websites remove this identifying tag but this does not thwart WhatWeb. The WordPress WhatWeb plugin has over 15 tests, which include checking the favicon, default installation files, login pages, and checking for `/wp-content/` within relative links.
+Most WhatWeb plugins are thorough and recognise a range of cues from subtle to obvious. For example, most WordPress websites can be identified by the meta HTML tag, e.g. '<meta name="generator" content="WordPress 2.6.5">', but a minority of WordPress websites remove this identifying tag but this does not thwart WhatWeb. The WordPress WhatWeb plugin has over 15 tests, which include checking the favicon, default installation files, login pages, and checking for "/wp-content/" within relative links.
 
 
 News
 -----------------------
+
+**September 2017**
+
+* [[WhatWeb 0.4.9|https://github.com/urbanadventurer/WhatWeb/releases/tag/v0.4.9]] released!
 
 **June 2016**
 
@@ -97,6 +99,7 @@ News
 **July 2010**
 
 * WhatWeb 0.4.4 was featured on [[Packetstorm Security|http://packetstormsecurity.org/]] during July 2010
+* [[WhatWeb has been integrated into BlackArch|https://blackarch.org/recon.html]]
 
 **June 2010**
 
