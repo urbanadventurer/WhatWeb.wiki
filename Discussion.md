@@ -347,6 +347,20 @@ Set a maximum file size for remote files to stop WhatWeb getting "stuck" on huge
 
 ------------------------
 
+~~**Follow frames**~~
+
+Many websites still use frames on intro pages. A `--follow-frames` option would allow WhatWeb to grab these URLs instead of being stuck trying to fingerprint a HTML frameset.
+
+```
+--follow-frames=WHEN    Control when to follow frames. WHEN may be `never',
+                        `frame-only', `iframe-only', `same-site', `same-domain'
+                        or `always'. Default: never
+```
+
+Should frames be followed by default? Should following off-site frames be ignored or be a configurable option? Would `never` or `same-site` be the best default?
+
+------------------------
+
 ### Extract Injection Points
 
 Andre Gironda: i would love to see WhatWeb identify candidate insertion points for testing - especially marking insertion points that are user controllable HTML element attributes
