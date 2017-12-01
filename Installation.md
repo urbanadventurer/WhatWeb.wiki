@@ -1,11 +1,9 @@
-WhatWeb is cross-platform compatible and works in any Ruby 1.8.x environment including Windows, Mac OSX and Linux.
+WhatWeb is cross-platform compatible and works in any Ruby 1.x or 2.x environment including Windows, Mac OSX and Linux.
 
 Get the Source
 ----------------------
 
-* [[WhatWeb 0.4.7|http://www.morningstarsecurity.com/downloads/whatweb-0.4.7.tar.gz]] - Stable - 5th April 2011
-* [[WhatWeb 0.4.8-dev|http://github.com/urbanadventurer/WhatWeb/archives/master]] - Development Build
-* [[WhatWeb 0.4.8-dev-unstable|http://github.com/bcoles/WhatWeb/archives/master]] - Unstable Development Build
+* [[WhatWeb 0.4.9|https://github.com/urbanadventurer/WhatWeb/archive/v0.4.9.tar.gz]] - Stable - 23rd November 2017
 
 Source Archive
 -------------------
