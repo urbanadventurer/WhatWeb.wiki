@@ -1,7 +1,0 @@
-Base:version 0.4.8. Unreleased 
-
-if my plugin have chinese string,
-{ :certainty=>75, :regexp=>/<title>显然RUBY对编码并不友好<\/title>/ },
-
-happend a error:
-ERROR: Plugin chinese_test failed for http://www.mlaes.com/. incompatible encoding regexp match (UTF-8 regexp with ASCII-8BIT string)
