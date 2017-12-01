@@ -1,3 +1,8 @@
+The next release of WhatWeb will be version 0.5.0. No release date is planned at this stage.
+
+The [[WhatWeb 0.5.0-dev branch|https://github.com/urbanadventurer/WhatWeb/tree/0.5.0-dev]] is available for the impatient.
+
+
 ***
 ### WhatWeb Core
 ***
@@ -66,47 +71,6 @@ category ["SCADA", "Device"]
   * Extract hostname from ssl certificates
   * Should we test ciphers? Hmm.. probably not.
 
-***
-### Plugins to do
-***
-
-These applications are currently allocated for fingerprinting and plugin development.
-
-**netagence**
-
-* [[Prestashop|http://www.prestashop.com/]] (French ECommerce CMS)
-
-* [[Dreamweaver|http://www.adobe.com/products/dreamweaver.html]] (Web authoring and editing software from Adobe)
-
-***
-### Plugins to update
-***
-
-These plugins are currently allocated for updating.
-
-**bcoles**
-
-Synology-DiskStation
-
-It only matches one type of disk station. it doesn't match these:
-http://115.160.156.19:5000/ msl-france.com:5000/ thelorimers.co.uk/ manman.parttimelove.com/ https://bbcrlab-nas1.uwaterloo.ca:5001/ http://shmesb.mine.nu/ http://shmesb.mine.nu/photo/
-
-
-**urbanadventurer**
-
-Outlook-Web-App.rb
-Check why there are false negatives for at least version 8.2.301.0. It could be a redirecting issue.
-____________________________________________________________________________
-
-**yehgdotnet**
-
-* WWW-Authenticate [ http://www.shodanhq.com/?q=upgrade%3A ]
-* juniper netscreen  
-    - add url_admin (/dana-na/auth/url_admin/welcome.cgi) - IVE admin URL leakage (there is only one result in google; shodanhq - 0 results)
-* [Umbraco CMS](http://umbraco.com/)
-   - There's already an Umbraco plugin. The regex could definitely be improved.
-
-____________________________________________________________________________
 
 ### Plugin Errors and Crashes
 
