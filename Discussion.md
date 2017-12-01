@@ -83,6 +83,8 @@ or
 * Common. Title, Subdomains, Uncommon-headers, X-Powered-By, Mailto
 * Hashes. Header-hash, footer-hash
 
+bcoles: Categories for plugins should be defined as an array of tags within the plugin file. Tagging is superior to categorization.
+
 I (Andrew) like the above categories best but it is far from complete. The first categories break down into an OSI-like set of layers nicely. The 'hardware devices' category should be considered covering all layers from the server to the JS library. The common category defines plugins that are common to all types of websites, not necessarily commonly found plugins. The hashes are kept separate from the common plugins as hashes are primarily used to discover common content after a scan and a user may wish to disable these.
 
 Here is a set of categories from builtwith.com:
@@ -140,39 +142,7 @@ Some problems are:
 Some notes are: The Analytics category could be included in JS but it's better to have it's own category.
 
 
-**How should categories for plugins be defined?**
 
-* option 1) define the category within the plugin's file
-* option 2) define the category by the directory it is within
-* option 3) a list of tags within the plugin file
-
-option 2 works well for multiple categories when used with symlinks.
-
-
-**Categorization Trial**
-
-bcoles: I've trialled categorizing the plugins to determine the easiest way to implement directory based categorization. I know I've dropped a few plugins in the wrong directories. If you want to meticulously re-categorize 500+ plugins then be my guest. Here's what I came up with : [[http://whatweb.net/plugins-categorized.zip]]
-
-Categories:
-
-    client-side
-    framework
-    hardware
-    host
-    language
-    misc
-    server
-    vendor
-    web-app
-
-Issues I faced while categorizing :
-
-* About 50 plugins (~10%) are in ./plugins/misc category
-* Should proxy servers go under ./plugins/misc or ./plugins/server? Should HTTP and Proxy servers be in separate directories?
-* ./plugins/vendor could perhaps be split into ./plugins/hosting and ./plugins/third-party, however ./plugins/client-side libraries are often third-party resources as well.
-* ./plugins/web-app is rather vague as a category. About 400 (~60%) plugins are in this category. Splitting this category results in duplication of content which is probably best solved with symlinks?
-* Do we need sub-categories? Do we need more categories? Is that over specializing?
-* Indecision - For example, where does WebDAV belong?
 
 ------------------------
 ### How to scan websites that need authentication?
