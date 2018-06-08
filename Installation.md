@@ -75,6 +75,12 @@ Execute bundler from the WhatWeb source folder to install dependencies defined i
 bundle install
 ```
 
+If you see an error about json gem version 1.8.3, execute the following command.
+
+```bash
+bundle update
+```
+
 
 
 
