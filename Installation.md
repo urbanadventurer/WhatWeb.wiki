@@ -113,9 +113,3 @@ Troubleshooting
 -------------------
 
 If you have any trouble ask us for help.
-
-Note:
-
-* WhatWeb is not compatible with Ruby 1.x.
-* Colored output is not supported in Windows.
-* Colour is designed for terminals with a black background
