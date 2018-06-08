@@ -31,8 +31,9 @@ Please note that these packages may not be up to date.
 
 WhatWeb is bundled with:
 
+* [[Kali Linux|https://tools.kali.org/web-applications/whatweb]] (The Most Popular Penetration Testing Distribution)
 * [[BackBox Linux|http://www.backbox.org/public/content/list-security-tools-available-backbox]] (Ubuntu Lucid Flexible Penetration Testing Distribution)
-* [[BackTrack|http://www.backtrack-linux.org/forums/tool-requests/2582-whatweb-website-fingerprinting.html]] (The Default Penetration Testing Distribution)
+* [[BackTrack|http://www.backtrack-linux.org/forums/tool-requests/2582-whatweb-website-fingerprinting.html]] (Penetration Testing Distribution that was later renamed Kali)
 * [[Blackbuntu Linux|http://www.blackbuntu.com/network-mapping]] (Ubuntu Penetration Testing Distribution)
 * [[PenToo|https://www.pentoo.ch/pentoo/browser/portage/trunk/net-analyzer/whatweb?rev=1701]] (Gentoo Penetrating Testing Distribution)
 * [[Node Zero Linux|http://netinfinity.org/tools]] (Ubuntu Penetration Testing Distribution)
