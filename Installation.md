@@ -60,6 +60,22 @@ sudo dnf -y install ruby ruby-dev rubygems
 ```
 
 
+Install Dependencies (For Version 0.5.0-dev and later)
+--------------------
+
+Install the bundler, the Ruby dependency manager.
+
+```bash
+gem install bundler
+```
+
+Execute bundler from the WhatWeb source folder to install dependencies defined in *Gemfile*.
+
+```bash
+bundle install
+```
+
+
 
 
 Optional, Recommended Dependencies
