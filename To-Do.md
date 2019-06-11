@@ -4,6 +4,10 @@ The [[WhatWeb 0.5.1-dev branch|https://github.com/urbanadventurer/WhatWeb/tree/0
 
 ***
 
+The current focus on development is refactoring the WhatWeb code-base into Modules.
+
+***
+
 **MD5 Matches**
 
 Implement aggressive md5 hash matches for version detection in popular open source software. WAFP and BlindElephant style.
