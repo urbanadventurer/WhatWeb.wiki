@@ -24,6 +24,13 @@ You can scan the URLs specified in list.txt.
 
 It is faster to just type -i than --input-list.
 
+## Pipe a list of URLs on STDIN
+
+```echo -e "facebook.com\ninstagram.com\ntwitter.com" | ./whatweb -i /dev/stdin```
+
+In this case we are using -i (--input-file) to read from a file but the file is /dev/stdin. This lets use pipe in URLs from another source.
+
+
 ## Verbose output
 
 If you want verbose output that describes what the plugins mean, use -v.
