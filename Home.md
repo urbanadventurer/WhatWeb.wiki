@@ -1,15 +1,7 @@
-```
-    .$$$     $.                                   .$$$     $.
-    $$$$     $$. .$$$  $$$ .$$$$$$.  .$$$$$$$$$$. $$$$     $$. .$$$$$$$. .$$$$$$.
-    $ $$     $$$ $ $$  $$$ $ $$$$$$. $$$$$ $$$$$$ $ $$     $$$ $ $$   $$ $ $$$$$$.
-    $ `$     $$$ $ `$  $$$ $ `$  $$$ $$' $ `$ `$$ $ `$     $$$ $ `$      $ `$  $$$'
-    $. $     $$$ $. $$$$$$ $. $$$$$$ `$  $. $  :' $. $     $$$ $. $$$$   $. $$$$$.
-    $::$  .  $$$ $::$  $$$ $::$  $$$     $::$     $::$  .  $$$ $::$      $::$  $$$$
-    $;;$ $$$ $$$ $;;$  $$$ $;;$  $$$     $;;$     $;;$ $$$ $$$ $;;$      $;;$  $$$$
-    $$$$$$ $$$$$ $$$$  $$$ $$$$  $$$     $$$$     $$$$$$ $$$$$ $$$$$$$$$ $$$$$$$$$'
-```
+![logo](https://www.morningstarsecurity.com/wp-content/uploads/2019/02/WhatWeb-Logo-800px.png "WhatWeb Logo")
 
 * Download:
+  * [[WhatWeb 0.5.0|https://github.com/urbanadventurer/WhatWeb/releases/tag/v0.5.0]] - Stable - 12th June 2019
   * [[WhatWeb 0.4.9|https://github.com/urbanadventurer/WhatWeb/releases/tag/v0.4.9]] - Stable - 23rd November 2017
   * [[WhatWeb 0.4.7|http://www.morningstarsecurity.com/downloads/whatweb-0.4.7.tar.gz]] - Old - April 5th 2011
 * Check out the [[Features|Features]].
@@ -40,6 +32,9 @@ Most WhatWeb plugins are thorough and recognise a range of cues from subtle to o
 
 News
 -----------------------
+**June 2019**
+
+* [[WhatWeb 0.5.0|https://github.com/urbanadventurer/WhatWeb/releases/tag/v0.5.0]] released!
 
 **September 2017**
 
