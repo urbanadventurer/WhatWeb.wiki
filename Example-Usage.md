@@ -86,5 +86,7 @@ We are reading a list of hostnames from the file plugin-development/alexa-top-10
 
 ```whatweb -i plugin-development/alexa-top-100.txt --url-suffix /crossdomain.xml -p crossdomain_xml```
 
+## More Examples
+
 If the type of usage you are seeking is not listed here then open an issue to ask for suggestions.
 
