@@ -2,7 +2,7 @@
 
 1. [[Installation|Installation]]
 1. [[Features|Features]]
-1. [[Usage|Usage]]
+1. [[Example Usage|Example Usage]]
 1. [[Advanced Usage|Advanced-Usage]]
 
 ## II - Development
