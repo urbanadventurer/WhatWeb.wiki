@@ -8,6 +8,11 @@ The current focus on development is refactoring the WhatWeb code-base into Modul
 
 ***
 
+
+** SSL Certificate Support **
+
+Let people specify an SSL/TLS certificate. 
+
 **MD5 Matches**
 
 Implement aggressive md5 hash matches for version detection in popular open source software. WAFP and BlindElephant style.
