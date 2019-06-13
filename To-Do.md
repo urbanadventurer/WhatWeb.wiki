@@ -9,7 +9,7 @@ The current focus on development is refactoring the WhatWeb code-base into Modul
 ***
 
 
-** SSL Certificate Support **
+**SSL Certificate Support**
 
 Let people specify an SSL/TLS certificate. 
 
