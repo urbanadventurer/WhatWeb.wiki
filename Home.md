@@ -1,7 +1,7 @@
 ![logo](https://www.morningstarsecurity.com/wp-content/uploads/2019/02/WhatWeb-Logo-800px.png "WhatWeb Logo")
 
 * Download:
-  * [[WhatWeb 0.5.2|https://github.com/urbanadventurer/WhatWeb/releases/tag/v0.5.2]] - Stable - 9th June 2020
+  * [[WhatWeb 0.5.3|https://github.com/urbanadventurer/WhatWeb/releases/tag/v0.5.2]] - Stable - 1st October 2020
   * [[WhatWeb 0.4.9|https://github.com/urbanadventurer/WhatWeb/releases/tag/v0.4.9]] - Stable - 23rd November 2017
   * [[WhatWeb 0.4.7|http://www.morningstarsecurity.com/downloads/whatweb-0.4.7.tar.gz]] - Old - April 5th 2011
 * Check out the [[Features|Features]].
@@ -32,6 +32,10 @@ Most WhatWeb plugins are thorough and recognise a range of cues from subtle to o
 
 News
 -----------------------
+**October 2020**
+
+* [[WhatWeb 0.5.3|https://github.com/urbanadventurer/WhatWeb/releases/tag/v0.5.3]] released!
+
 **June 2020**
 
 * [[WhatWeb 0.5.2|https://github.com/urbanadventurer/WhatWeb/releases/tag/v0.5.2]] released!
