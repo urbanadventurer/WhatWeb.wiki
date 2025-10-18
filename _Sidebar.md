@@ -1,3 +1,7 @@
+
+<img width="800" height="385" alt="WhatWeb Logo 800px" src="https://github.com/user-attachments/assets/04de907e-c24f-408a-abf3-64f91a7ad561" />
+
+
 ## I - Basics
 
 1. [[Installation|Installation]]
