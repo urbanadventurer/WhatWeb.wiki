@@ -28,7 +28,7 @@ Most WhatWeb plugins are thorough and recognise a range of cues from subtle to o
 "[BlindElephant and WhatWeb] are handy tools for web site owners, penetration testers and vulnerability testing." [[HackerTarget.com|http://hackertarget.com/2010/09/hackertarget-com-online-blindelephant-and-whatweb-scanning/]]
 
 
-News
+News (Not updated)
 -----------------------
 **October 2020**
 
