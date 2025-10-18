@@ -1,5 +1,3 @@
-![logo](https://www.morningstarsecurity.com/wp-content/uploads/2019/02/WhatWeb-Logo-800px.png "WhatWeb Logo")
-
 * Download:
   * [[WhatWeb 0.5.3|https://github.com/urbanadventurer/WhatWeb/releases/tag/v0.5.2]] - Stable - 1st October 2020
   * [[WhatWeb 0.4.9|https://github.com/urbanadventurer/WhatWeb/releases/tag/v0.4.9]] - Stable - 23rd November 2017
@@ -9,6 +7,7 @@
 * Find out how to [[Install WhatWeb|Installation]], see the list of [[Plugins|http://github.com/urbanadventurer/WhatWeb/tree/master/plugins/]] or find out about WhatWeb [[Usage|Usage]] and [[Advanced Usage|Advanced Usage]].
 * Learn how you can [[contribute|https://github.com/urbanadventurer/WhatWeb/wiki/Writing-WhatWeb-Plugins]] to make WhatWeb better!
 
+![logo](https://www.morningstarsecurity.com/wp-content/uploads/2019/02/WhatWeb-Logo-800px.png "WhatWeb Logo")
 
 What is WhatWeb?
 -----------------------
