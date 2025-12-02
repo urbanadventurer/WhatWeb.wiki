@@ -187,8 +187,6 @@ There are many tutorials on how to use WhatWeb on YouTube.
 
 Archangel Amael has written a [[quick guide to get Whatweb 0.4.2 going in Backtrack 4|http://archangelamael.blogspot.com/2010/04/install-whatweb-042-in-bt4.html]]
 
-VulnerabilityAssessment.co.uk has written a small guide on [[installing WhatWeb in Ubuntu|http://www.vulnerabilityassessment.co.uk/whatweb.htm]]
-
 
 # Historic Source Archive
 
